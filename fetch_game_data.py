@@ -16,6 +16,11 @@ STEAM_API_KEY = os.environ.get("STEAM_API_KEY", "")
 EVENT_NAME = os.environ.get("GITHUB_EVENT_NAME", "")
 TRIGGER_SOURCE = os.environ.get("TRIGGER_SOURCE", "")
 
+# Manual overrides (workflow_dispatch inputs)
+ONLY_APPIDS = [a for a in re.split(r"[\s,]+", os.environ.get("ONLY_APPIDS", "")) if a.isdigit()]
+CUSTOM_STEAM_IDS = [int(x) for x in re.split(r"[\s,]+", os.environ.get("CUSTOM_STEAM_IDS", "")) if x.isdigit()]
+FORCE_HIDDEN = os.environ.get("FORCE_HIDDEN", "").lower() in ("1", "true", "yes")
+
 # NEW: Detect GitHub Pages URL for fallback icon
 GITHUB_REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "")  # Format: "owner/repo"
 if GITHUB_REPOSITORY:
@@ -171,7 +176,9 @@ def load_top_owner_ids():
         return DEFAULT_OWNERS
 
 
-TOP_OWNER_IDS = load_top_owner_ids()
+TOP_OWNER_IDS = CUSTOM_STEAM_IDS or load_top_owner_ids()
+if CUSTOM_STEAM_IDS:
+    print(f"Using {len(CUSTOM_STEAM_IDS)} custom SteamID(s) for hidden achievement scraping")
 
 
 def get_changed_appids():
@@ -289,39 +296,107 @@ def load_achievements_file(folder):
     return None, None
 
 
+def normalize_name(name):
+    """Lowercase, unify quotes/dashes, collapse whitespace so API and page names match."""
+    name = (name or "").lower()
+    for a, b in (("\u2019", "'"), ("\u2018", "'"), ("\u201c", '"'), ("\u201d", '"'),
+                 ("\u2013", "-"), ("\u2014", "-"), ("\u00a0", " "), ("\u2122", ""), ("\u00ae", "")):
+        name = name.replace(a, b)
+    return re.sub(r"\s+", " ", name).strip()
+
+
+SCRAPE_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+    "Accept-Language": "en-US,en;q=0.9",
+}
+SCRAPE_COOKIES = {"Steam_Language": "english", "birthtime": "631152001", "mature_content": "1"}
+
+
 def scrape_hidden_achievements(appid, steam_id, achievement_names_map):
     try:
-        url = (
-            f"https://steamcommunity.com/profiles/{steam_id}/stats/{appid}/achievements"
-        )
+        url = f"https://steamcommunity.com/profiles/{steam_id}/stats/{appid}/achievements/?l=english"
         print(f"    → Trying profile {steam_id}...")
-        response = requests.get(url, timeout=15)
+        response = requests.get(url, headers=SCRAPE_HEADERS, cookies=SCRAPE_COOKIES, timeout=15)
         if response.status_code != 200:
             print(f"    ✗ Profile returned status {response.status_code}")
             return {}
 
         soup = BeautifulSoup(response.text, "html.parser")
+        rows = soup.find_all("div", class_="achieveRow")
+        if not rows:
+            title = soup.title.text.strip() if soup.title else "no title"
+            print(f"    ✗ No achievements visible (private profile/game details, or not owned). Page: '{title}', final URL: {response.url}")
+            return {}
+
         achievements = {}
-        for row in soup.find_all("div", class_="achieveRow"):
+        unmatched = []
+        for row in rows:
             name_elem = row.find("h3")
             desc_elem = row.find("h5")
             if not name_elem or not desc_elem:
                 continue
             display_name = name_elem.text.strip()
             description = desc_elem.text.strip()
-            api_name = achievement_names_map.get(display_name.lower())
+            api_name = achievement_names_map.get(normalize_name(display_name))
             if api_name and description:
-                achievements[api_name] = {
-                    "name": display_name,
-                    "description": description,
-                }
+                achievements[api_name] = {"name": display_name, "description": description}
+            elif description and not api_name:
+                unmatched.append(display_name)
 
-        if achievements:
-            print(f"    ✓ Matched {len(achievements)} achievement API names")
+        print(f"    → {len(rows)} rows on page, matched {len(achievements)}")
+        if unmatched:
+            print(f"    ⚠ Unmatched names (first 5): {unmatched[:5]}")
         return achievements
     except Exception as e:
         print(f"    ✗ Error: {e}")
         return {}
+
+
+_PLAYER_SERVICE_CACHE = {}
+
+
+def get_player_service_data(appid):
+    """IPlayerService/GetGameAchievements: full achievement list incl. hidden descriptions, icons,
+    percentages and groups. No API key needed. Cached per AppID."""
+    if appid in _PLAYER_SERVICE_CACHE:
+        return _PLAYER_SERVICE_CACHE[appid]
+    data = {}
+    try:
+        r = requests.get(
+            "https://api.steampowered.com/IPlayerService/GetGameAchievements/v1/",
+            params={"appid": appid, "language": "english"},
+            headers=SCRAPE_HEADERS,
+            timeout=15,
+        )
+        if r.ok:
+            data = r.json().get("response", {}) or {}
+            print(f"  ✓ PlayerService: {len(data.get('achievements', []))} achievements")
+        else:
+            print(f"  ⚠ PlayerService returned status {r.status_code}")
+    except Exception as e:
+        print(f"  ⚠ PlayerService error: {e}")
+    _PLAYER_SERVICE_CACHE[appid] = data
+    return data
+
+
+def player_service_group_names(ps_data):
+    names = {}
+    for g in ps_data.get("groups", []):
+        gid = g.get("groupid", 0)
+        if gid == 0 and not g.get("dlcappid"):
+            names[gid] = "Base Game"
+        else:
+            names[gid] = g.get("localized_name") or (f"DLC {g['dlcappid']}" if g.get("dlcappid") else f"Update {gid}")
+    return names
+
+
+def fetch_hidden_from_player_service(appid):
+    result = {}
+    for a in get_player_service_data(appid).get("achievements", []):
+        desc = (a.get("localized_desc") or "").strip()
+        if a.get("internal_name") and desc:
+            result[a["internal_name"]] = desc
+    return result
 
 
 def fetch_steam_store_info(appid):
@@ -372,38 +447,52 @@ def fetch_achievements(appid, existing_info, achievements_from_xml):
     achievement_names_map = {}
     achievements_info = {}
 
-    # ALWAYS fetch from SteamHunters to get Group Data (if possible)
-    # Even if we have an API key, the API key doesn't give us Groups/DLCs
-    sh_data = []
+    # 1. Primary source: IPlayerService/GetGameAchievements (no key, includes hidden descriptions + groups)
+    ps_data = get_player_service_data(appid)
+    ps_groups = player_service_group_names(ps_data)
+    ps_achievements = []
     steamhunters_data = {}
-    try:
-        print("  → Fetching extra data (groups) from SteamHunters...")
-        sh_data = asyncio.run(fetch_steamhunters_achievements(appid))
-        for item in sh_data:
-            steamhunters_data[item["name"]] = item
-    except Exception as e:
-        print(f"  ⚠ Could not fetch SteamHunters data: {e}")
+    for a in ps_data.get("achievements", []):
+        if not a.get("internal_name"):
+            continue
+        ps_achievements.append({
+            "name": a["internal_name"],
+            "displayName": a.get("localized_name") or a["internal_name"],
+            "description": a.get("localized_desc", ""),
+            "icon": re.sub(r"\.jpg$", "", a.get("icon", "")),
+            "icongray": re.sub(r"\.jpg$", "", a.get("icon_gray", "")),
+            "hidden": 1 if a.get("hidden") else 0,
+            "percent": a.get("player_percent_unlocked"),
+        })
+        steamhunters_data[a["internal_name"]] = {"group": ps_groups.get(a.get("groupid", 0), "Base Game")}
 
     try:
-        # 1. Prefer Steam API if Key exists
-        if STEAM_API_KEY:
-            response = requests.get(
-                f"https://api.steampowered.com/ISteamUserStats/GetSchemaForGame/v2/?key={STEAM_API_KEY}&appid={appid}",
-                timeout=10,
-            )
-            if response.ok:
-                achievements = (
-                    response.json()
-                    .get("game", {})
-                    .get("availableGameStats", {})
-                    .get("achievements", [])
-                )
-            else:
-                # Fallback to SH data if API fails
-                achievements = sh_data
+        if ps_achievements:
+            achievements = ps_achievements
         else:
-            # No API Key -> Use SteamHunters data
+            # 2. Fallbacks: SteamHunters (groups) + GetSchemaForGame (needs key)
+            sh_data = []
+            try:
+                print("  → Fetching extra data (groups) from SteamHunters...")
+                sh_data = asyncio.run(fetch_steamhunters_achievements(appid))
+                for item in sh_data:
+                    steamhunters_data[item["name"]] = item
+            except Exception as e:
+                print(f"  ⚠ Could not fetch SteamHunters data: {e}")
+
             achievements = sh_data
+            if STEAM_API_KEY:
+                response = requests.get(
+                    f"https://api.steampowered.com/ISteamUserStats/GetSchemaForGame/v2/?key={STEAM_API_KEY}&appid={appid}",
+                    timeout=10,
+                )
+                if response.ok:
+                    achievements = (
+                        response.json()
+                        .get("game", {})
+                        .get("availableGameStats", {})
+                        .get("achievements", [])
+                    ) or sh_data
 
         if not achievements and achievements_from_xml:
             print("  → Falling back to community XML achievements")
@@ -442,7 +531,7 @@ def fetch_achievements(appid, existing_info, achievements_from_xml):
             api_name = ach["name"]
             is_hidden = ach.get("hidden", 0) == 1
             display_name = ach.get("displayName", ach["name"])
-            achievement_names_map[display_name.lower()] = api_name
+            achievement_names_map[normalize_name(display_name)] = api_name
 
             # Base info
             achievements_info[api_name] = {
@@ -452,6 +541,11 @@ def fetch_achievements(appid, existing_info, achievements_from_xml):
                 "icongray": ach.get("icongray", ""),
                 "hidden": is_hidden,
             }
+            if ach.get("percent") not in (None, ""):
+                try:
+                    achievements_info[api_name]["percent"] = float(ach["percent"])
+                except (TypeError, ValueError):
+                    pass
 
             # Merge XML data if exists (often better descriptions)
             if api_name in achievements_from_xml:
@@ -468,8 +562,8 @@ def fetch_achievements(appid, existing_info, achievements_from_xml):
             else:
                 achievements_info[api_name]["group"] = "Base Game"
 
-            # Fallback for description from existing file
-            if not achievements_info[api_name]["description"]:
+            # Fallback for description from existing file (skipped for hidden ones when forcing a recheck)
+            if not achievements_info[api_name]["description"] and not (FORCE_HIDDEN and is_hidden):
                 old_desc = (
                     existing_info.get("achievements", {})
                     .get(api_name, {})
@@ -489,8 +583,12 @@ def fetch_achievements(appid, existing_info, achievements_from_xml):
 
 # --- Determine AppIDs to process --- #
 
+if ONLY_APPIDS:
+    appids = [a for a in ONLY_APPIDS if (appid_dir / a).is_dir()]
+    print(f"Processing selected game(s): {', '.join(appids) or 'none found'}")
+
 # FIXED: Process all games ONLY for scheduled runs or explicit manual trigger
-if EVENT_NAME == "schedule" or (EVENT_NAME == "workflow_dispatch" and TRIGGER_SOURCE == "manual"):
+elif EVENT_NAME == "schedule" or (EVENT_NAME == "workflow_dispatch" and TRIGGER_SOURCE == "manual"):
     appids = [f.name for f in appid_dir.iterdir() if f.is_dir() and f.name.isdigit()]
     print(f"Processing all {len(appids)} games (Reason: {EVENT_NAME} trigger with source: {TRIGGER_SOURCE or 'scheduled'})")
 
@@ -610,7 +708,17 @@ for appid in appids:
             f"  → Found {len(hidden_achievements)} hidden achievements without descriptions"
         )
         descriptions_found = 0
-        for steam_id in TOP_OWNER_IDS[:TOP_OWNER_LIMIT]:
+
+        # 1. Steam's own API (works without any profile)
+        for api_name, desc in fetch_hidden_from_player_service(appid).items():
+            if api_name in hidden_achievements and not game_info["achievements"][api_name]["description"]:
+                game_info["achievements"][api_name]["description"] = desc
+                descriptions_found += 1
+        missing = sum(1 for api in hidden_achievements if not game_info["achievements"][api]["description"])
+        print(f"    → After PlayerService: {descriptions_found}/{len(hidden_achievements)} found, {missing} missing")
+
+        # 2. Fallback: scrape profiles
+        for steam_id in (TOP_OWNER_IDS[:TOP_OWNER_LIMIT] if missing else []):
             scraped = scrape_hidden_achievements(appid, steam_id, achievement_names_map)
             for api_name, data in scraped.items():
                 if (
@@ -672,6 +780,14 @@ for appid in appids:
             old_percent = existing_info.get("achievements", {}).get(api_name, {}).get("percent")
             if old_percent is not None and "percent" not in game_info["achievements"][api_name]:
                 game_info["achievements"][api_name]["percent"] = old_percent
+
+    # Forced recheck: keep old descriptions for anything the scrape didn't find
+    if FORCE_HIDDEN:
+        for api in hidden_achievements:
+            if not game_info["achievements"][api]["description"]:
+                old = existing_info.get("achievements", {}).get(api, {}).get("description", "")
+                if old:
+                    game_info["achievements"][api]["description"] = old
 
     missing_file_path = base_path / "missing hidden achievements"
     still_missing_api_names = [
