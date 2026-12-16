@@ -1,97 +1,16 @@
 {
   "appid": "2958130",
   "name": "Jurassic World Evolution 3",
-  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/df39f8c59232633e8e01ab63313b095402bdd0d5/header.jpg?t=1770121149",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/e2ee818c1321037457a44e4868e16c0841be7e5e/header_alt_assets_1.jpg?t=1796728966",
   "achievements": {
-    "JWDatabase100": {
-      "name": "...You Could Predict Anything",
-      "description": "Complete 100% of the base game's Genome Library (Campaign)",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/6165c169102f8cd740bb7218b498ebfeed5f9dda.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/2794824db0b41d53a5dc1fbc937a8273dc8e0307.jpg",
+    "CompletePark1Objectives": {
+      "name": "You'll Never Get Him Out of Montana",
+      "description": "Complete all objectives in the Badlands (Campaign)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/1de478dd3f2db3e320b692c23064d6fa5a4e06ba.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/f78ac8fc4dbd88e309d0b51a651abf767aa753a7.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "4.8"
-    },
-    "5StarAllParks": {
-      "name": "A Golden Bust of Cabot Finch",
-      "description": "Achieve 5 Stars in every park of the main campaign",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/fc249f3f1d77d468ca0e0bf25c319245071c99da.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/50531b64a6062eae783254f80e48697c6adb90b9.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "6.6"
-    },
-    "JurassicDiffAzores": {
-      "name": "Azorean Excellence",
-      "description": "Beat the Azores Islands challenge on Jurassic Difficulty",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/adce21daf0373a569eb0b994e3a9879a90bb6959.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/c2ce6741bd8cbc0a4ea4a031782fa6c3ddab36a0.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "0.9"
-    },
-    "JurassicDiffClarkCounty": {
-      "name": "Clark County Commander",
-      "description": "Beat the Clark County challenge on Jurassic Difficulty",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/592078db9f8d58e9e1a64ec9035a8ab463d061e0.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/10e1fe071e02cf899472f58f7ca5b96ffef6c58c.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "1.3"
-    },
-    "CompletePark9Objectives": {
-      "name": "Designated Global Sanctuary",
-      "description": "Complete all objectives in the Dolomite Mountains (Campaign)",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/f89d131dcb80daa271d1a766c050796d042d3a75.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/b6dabd3b6617018a5861e4c7c760275bb8c941b2.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "9.6"
-    },
-    "JurassicDiffBadlands": {
-      "name": "Dig Deep",
-      "description": "Beat the Badlands challenge on Jurassic Difficulty",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/7c6c6f91a04807d0a245dfd5710f0ab375b590db.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/3d398837b688180520f7909d721b86833c6db9b7.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "1.1"
-    },
-    "HighValuePhotograph": {
-      "name": "Don't Get Cheap on Me",
-      "description": "Take a photograph worth $200,000",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/1fa46413a830ee9db658c0b76452e4304fef8255.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/4a97924012609f8673599522badefa0507f282aa.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "35.3"
-    },
-    "FinishtheCampaign": {
-      "name": "Extinction? No!",
-      "description": "Finish the main story",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/648bfce937923440f4cdd5aa2911667ba1d82117.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/4eed8b2e540dcac1842f9801d78113903a31ff18.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "11.0"
-    },
-    "Gen5Juvenile": {
-      "name": "Fifth Iteration",
-      "description": "Breed a 5th generation of dinosaur or reptile",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/68ee54520242a7976494ecc44e72807fd078ae76.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/3e522702490e121296f07e38cd30eb8a605d91ab.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "1.5"
-    },
-    "CompletePark6Objectives": {
-      "name": "Have a Safe and Enjoyable Stay",
-      "description": "Complete all objectives in Katsuyama (Campaign)",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/ac3e71f4ae076262bf68c8c52805f2846dd6ee41.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/b573c4dcb8e0007f8d254530136bdff6a71962f9.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "15.3"
+      "percent": "13.9",
+      "group": "Base Game"
     },
     "CompletePark2Objectives": {
       "name": "I Own an Island…",
@@ -99,161 +18,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/6b25cdfb794759c6d0821072b2b0350f516a11fb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/b04dfd57e6bf8551a9007bc814694a59e39ac7ad.jpg",
       "hidden": true,
-      "group": "Base Game",
-      "percent": "12.7"
-    },
-    "JWDatabase50": {
-      "name": "If You Knew Enough...",
-      "description": "Complete 50% of the base game's Genome Library (Campaign)",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/1bd9b5b4070fafedea6703d3614eb20b16019e43.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/624b128fe269ea295b5f8736d71181229f4d06d4.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "11.3"
-    },
-    "ReleaseTRex": {
-      "name": "Impact Tremor",
-      "description": "Release a Tyrannosaurus rex",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/9057e84279fa118a00b5acaa262453cb2448d328.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/e4fa04d475289dc4c07d3b164368622378febb4f.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "43.8"
-    },
-    "BuildLagoon": {
-      "name": "Include That In The Brochure",
-      "description": "Build a lagoon",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/7f7de6d9af3eb1df8f8b8df7915cc7f02f05317a.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/21d40d99ab6fa8ef1e481c9afdba74f968e5d278.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "54.2"
-    },
-    "JurassicDiffNusaTenggara": {
-      "name": "Indonesian Legend",
-      "description": "Beat the Nusa Tenggara Islands challenge on Jurassic Difficulty",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/350cdafbcbffb5c365a8152c5b59afeb356c4905.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/65e6392389e301c378992c0cf570f332d57aef6f.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "0.9"
-    },
-    "JurassicDiffKatsuyama": {
-      "name": "Logistics Master",
-      "description": "Beat the Katsuyama challenge on Jurassic Difficulty",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/19331e18ab15e004a8385346f791e9c2e60b30ae.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/c2244ad3c2cf1a670fb0740277851c28d6fa0896.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "0.9"
-    },
-    "DestroyHelicopter": {
-      "name": "Look Alive, Boys!",
-      "description": "Have a helicopter be destroyed",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/770688460fdc5d1d54a0e67049901a40788e9b64.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/49648538e5433a1f9027a40ca1a373675061f0ad.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "8.0"
-    },
-    "JurassicDiffSanAlbertus": {
-      "name": "Maltese Marvel",
-      "description": "Beat the San Albertus Island challenge on Jurassic Difficulty",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/59cad7e58e718b58b44c3f9136ec16c260eaa36a.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/8c0061ec8d2b1e1cbad23dad4e680b7e9d98840e.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "1.0"
-    },
-    "CompletePark10Objectives": {
-      "name": "Man-Made Cataclysmic Change",
-      "description": "Complete all objectives in Northern California (Campaign)",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/acf3e6db0d2b96e73f71ea91eefb63818b717f29.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/fc4105860f423bb148a77913835cb2816345ef6f.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "7.7"
-    },
-    "BreedJuvenile": {
-      "name": "Not Assets... But Animals!",
-      "description": "Breed a juvenile dinosaur or reptile",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/c3c746c93c4407f76709936ea66a9698f7e9b73b.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/7a4d5d8017fbc5430e3bfd8fcaf2c42f4cecbb61.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "82.9"
-    },
-    "JurassicDiffKuaii": {
-      "name": "Picture Perfect",
-      "description": "Beat the Kauai challenge on Jurassic Difficulty",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/86c5a0016a749cbffbcae76fb671645731e6a8a9.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/17a3bc9fa5156ab0355c96527cf0dd3f0dbfe735.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "1.0"
-    },
-    "VelociraptorNewAlpha": {
-      "name": "Raptors Got a New Alpha",
-      "description": "Have a Velociraptor win a fight to become alpha",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/16a6708256976fba68f165469d2fc444120647fb.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/961dcbeca1375262b301b92dc301f33bdc01d629.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "38.0"
-    },
-    "JurassicDiffDolomites": {
-      "name": "Scaled the Mountain",
-      "description": "Beat the Dolomite Mountains challenge on Jurassic Difficulty",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/8c52b71860881bd5af03267811137d6261eea629.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/32b18c16af2437c577ae6024fe2b9416fa6e0d0a.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "1.3"
-    },
-    "CompleteCampaignTechTree": {
-      "name": "Share Your Research with the World",
-      "description": "Unlock everything on the tech tree in the campaign",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/abd23cd6a0f714a81d39dcec8532f0a04e9291f9.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/923c84d73e0caf36a64922e91c4ba78c196b5f09.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "3.1"
-    },
-    "JurassicDiffSichuan": {
-      "name": "Sichuan Survivor",
-      "description": "Beat the Sichuan Basin challenge on Jurassic Difficulty",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/fe56deb4dc9e7aa4dec95b801baf9f72d34a0d4d.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/2c64343b7dadbab0aac718b9e2de6bb3dd5175de.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "1.1"
-    },
-    "CompletePark8Objectives": {
-      "name": "So Much Still to Learn",
-      "description": "Complete all objectives in The Azores Islands (Campaign)",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/3aac247f2657d1840d1bff529e1e892337253acf.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/5fc9ade08a223e413ed98e99a48cb1b68bcd09ce.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "11.4"
-    },
-    "CompletePark7Objectives": {
-      "name": "This Must Feel Exotic",
-      "description": "Complete all objectives in San Albertus Island (Campaign)",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/2e129e54be0e992627f936f8b25711c9aa3417e1.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/c17079545cbda052bd2dfe387b338b5c1f89dcc8.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "12.0"
-    },
-    "CompletePark5Objectives": {
-      "name": "Twenty-Seven Foot Neck",
-      "description": "Complete all objectives in the Sichuan Basin (Campaign)",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/1353abdc603009a9c6565a9729c4e60a9ffdc410.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/5813842573be8214792da5584187be21476e48f6.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "15.8"
+      "percent": "13.0",
+      "group": "Base Game"
     },
     "CompletePark3Objectives": {
       "name": "Welcome One, Welcome All",
@@ -261,26 +27,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/177e2ae34eee482ffecce15d648a1ad739010027.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/f2befda5620680b9dd7cd7e9b361a58e8f6f7f05.jpg",
       "hidden": true,
-      "group": "Base Game",
-      "percent": "14.9"
-    },
-    "UnlockAct3": {
-      "name": "Welcome to Jurassic World",
-      "description": "Branch out into Europe in the campaign",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/baf2de55555474c429a26831dc1526e3a0bc0999.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/dd9755fe4d0aff4dc2987ac8a76104e3be853ecb.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "21.2"
-    },
-    "UnlockAct2": {
-      "name": "We've Entered a New Era",
-      "description": "Branch out into Eastern Asia in the campaign",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/52ff9879ed2bc8212c42a39cc82b48c5507dd59c.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/0c863719ff91030f0a08cf4adc7b7a6e8409e1d1.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "48.1"
+      "percent": "15.4",
+      "group": "Base Game"
     },
     "CompletePark4Objectives": {
       "name": "What Are Her Symptoms?",
@@ -288,17 +36,476 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/2c9bb7473668d4584b1485c7e96800000cebc282.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/d506b47531c926241fd97112da2e703e697018bc.jpg",
       "hidden": true,
-      "group": "Base Game",
-      "percent": "10.9"
+      "percent": "11.2",
+      "group": "Base Game"
     },
-    "CompletePark1Objectives": {
-      "name": "You'll Never Get Him Out of Montana",
-      "description": "Complete all objectives in the Badlands (Campaign)",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/1de478dd3f2db3e320b692c23064d6fa5a4e06ba.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/f78ac8fc4dbd88e309d0b51a651abf767aa753a7.jpg",
+    "CompletePark5Objectives": {
+      "name": "Twenty-Seven Foot Neck",
+      "description": "Complete all objectives in the Sichuan Basin (Campaign)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/1353abdc603009a9c6565a9729c4e60a9ffdc410.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/5813842573be8214792da5584187be21476e48f6.jpg",
+      "hidden": true,
+      "percent": "15.7",
+      "group": "Base Game"
+    },
+    "CompletePark6Objectives": {
+      "name": "Have a Safe and Enjoyable Stay",
+      "description": "Complete all objectives in Katsuyama (Campaign)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/ac3e71f4ae076262bf68c8c52805f2846dd6ee41.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/b573c4dcb8e0007f8d254530136bdff6a71962f9.jpg",
+      "hidden": true,
+      "percent": "15.6",
+      "group": "Base Game"
+    },
+    "CompletePark7Objectives": {
+      "name": "This Must Feel Exotic",
+      "description": "Complete all objectives in San Albertus Island (Campaign)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/2e129e54be0e992627f936f8b25711c9aa3417e1.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/c17079545cbda052bd2dfe387b338b5c1f89dcc8.jpg",
+      "hidden": true,
+      "percent": "12.3",
+      "group": "Base Game"
+    },
+    "CompletePark8Objectives": {
+      "name": "So Much Still to Learn",
+      "description": "Complete all objectives in The Azores Islands (Campaign)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/3aac247f2657d1840d1bff529e1e892337253acf.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/5fc9ade08a223e413ed98e99a48cb1b68bcd09ce.jpg",
+      "hidden": true,
+      "percent": "11.7",
+      "group": "Base Game"
+    },
+    "CompletePark9Objectives": {
+      "name": "Designated Global Sanctuary",
+      "description": "Complete all objectives in the Dolomite Mountains (Campaign)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/f89d131dcb80daa271d1a766c050796d042d3a75.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/b6dabd3b6617018a5861e4c7c760275bb8c941b2.jpg",
+      "hidden": true,
+      "percent": "9.8",
+      "group": "Base Game"
+    },
+    "CompletePark10Objectives": {
+      "name": "Man-Made Cataclysmic Change",
+      "description": "Complete all objectives in Northern California (Campaign)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/acf3e6db0d2b96e73f71ea91eefb63818b717f29.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/fc4105860f423bb148a77913835cb2816345ef6f.jpg",
+      "hidden": true,
+      "percent": "8.0",
+      "group": "Base Game"
+    },
+    "UnlockAct2": {
+      "name": "We've Entered a New Era",
+      "description": "Branch out into Eastern Asia in the campaign",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/52ff9879ed2bc8212c42a39cc82b48c5507dd59c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/0c863719ff91030f0a08cf4adc7b7a6e8409e1d1.jpg",
+      "hidden": true,
+      "percent": "47.0",
+      "group": "Base Game"
+    },
+    "UnlockAct3": {
+      "name": "Welcome to Jurassic World",
+      "description": "Branch out into Europe in the campaign",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/baf2de55555474c429a26831dc1526e3a0bc0999.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/dd9755fe4d0aff4dc2987ac8a76104e3be853ecb.jpg",
+      "hidden": true,
+      "percent": "21.3",
+      "group": "Base Game"
+    },
+    "FinishtheCampaign": {
+      "name": "Extinction? No!",
+      "description": "Finish the main story",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/648bfce937923440f4cdd5aa2911667ba1d82117.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/4eed8b2e540dcac1842f9801d78113903a31ff18.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "13.7"
+      "percent": "11.4",
+      "group": "Base Game"
+    },
+    "5StarAllParks": {
+      "name": "A Golden Bust of Cabot Finch",
+      "description": "Achieve 5 Stars in every park of the main campaign",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/fc249f3f1d77d468ca0e0bf25c319245071c99da.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/50531b64a6062eae783254f80e48697c6adb90b9.jpg",
+      "hidden": false,
+      "percent": "7.0",
+      "group": "Base Game"
+    },
+    "CompleteCampaignTechTree": {
+      "name": "Share Your Research with the World",
+      "description": "Unlock everything on the tech tree in the campaign",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/abd23cd6a0f714a81d39dcec8532f0a04e9291f9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/923c84d73e0caf36a64922e91c4ba78c196b5f09.jpg",
+      "hidden": false,
+      "percent": "3.4",
+      "group": "Base Game"
+    },
+    "JurassicDiffBadlands": {
+      "name": "Dig Deep",
+      "description": "Beat the Badlands challenge on Jurassic Difficulty",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/7c6c6f91a04807d0a245dfd5710f0ab375b590db.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/3d398837b688180520f7909d721b86833c6db9b7.jpg",
+      "hidden": false,
+      "percent": "1.1",
+      "group": "Base Game"
+    },
+    "JurassicDiffKuaii": {
+      "name": "Picture Perfect",
+      "description": "Beat the Kauai challenge on Jurassic Difficulty",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/86c5a0016a749cbffbcae76fb671645731e6a8a9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/17a3bc9fa5156ab0355c96527cf0dd3f0dbfe735.jpg",
+      "hidden": true,
+      "percent": "1.1",
+      "group": "Base Game"
+    },
+    "JurassicDiffClarkCounty": {
+      "name": "Clark County Commander",
+      "description": "Beat the Clark County challenge on Jurassic Difficulty",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/592078db9f8d58e9e1a64ec9035a8ab463d061e0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/10e1fe071e02cf899472f58f7ca5b96ffef6c58c.jpg",
+      "hidden": true,
+      "percent": "1.3",
+      "group": "Base Game"
+    },
+    "JurassicDiffNusaTenggara": {
+      "name": "Indonesian Legend",
+      "description": "Beat the Nusa Tenggara Islands challenge on Jurassic Difficulty",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/350cdafbcbffb5c365a8152c5b59afeb356c4905.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/65e6392389e301c378992c0cf570f332d57aef6f.jpg",
+      "hidden": true,
+      "percent": "1.0",
+      "group": "Base Game"
+    },
+    "JurassicDiffSichuan": {
+      "name": "Sichuan Survivor",
+      "description": "Beat the Sichuan Basin challenge on Jurassic Difficulty",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/fe56deb4dc9e7aa4dec95b801baf9f72d34a0d4d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/2c64343b7dadbab0aac718b9e2de6bb3dd5175de.jpg",
+      "hidden": true,
+      "percent": "1.2",
+      "group": "Base Game"
+    },
+    "JurassicDiffKatsuyama": {
+      "name": "Logistics Master",
+      "description": "Beat the Katsuyama challenge on Jurassic Difficulty",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/19331e18ab15e004a8385346f791e9c2e60b30ae.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/c2244ad3c2cf1a670fb0740277851c28d6fa0896.jpg",
+      "hidden": true,
+      "percent": "1.0",
+      "group": "Base Game"
+    },
+    "JurassicDiffSanAlbertus": {
+      "name": "Maltese Marvel",
+      "description": "Beat the San Albertus Island challenge on Jurassic Difficulty",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/59cad7e58e718b58b44c3f9136ec16c260eaa36a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/8c0061ec8d2b1e1cbad23dad4e680b7e9d98840e.jpg",
+      "hidden": true,
+      "percent": "1.1",
+      "group": "Base Game"
+    },
+    "JurassicDiffAzores": {
+      "name": "Azorean Excellence",
+      "description": "Beat the Azores Islands challenge on Jurassic Difficulty",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/adce21daf0373a569eb0b994e3a9879a90bb6959.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/c2ce6741bd8cbc0a4ea4a031782fa6c3ddab36a0.jpg",
+      "hidden": true,
+      "percent": "1.0",
+      "group": "Base Game"
+    },
+    "JurassicDiffDolomites": {
+      "name": "Scaled the Mountain",
+      "description": "Beat the Dolomite Mountains challenge on Jurassic Difficulty",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/8c52b71860881bd5af03267811137d6261eea629.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/32b18c16af2437c577ae6024fe2b9416fa6e0d0a.jpg",
+      "hidden": true,
+      "percent": "1.4",
+      "group": "Base Game"
+    },
+    "ReleaseTRex": {
+      "name": "Impact Tremor",
+      "description": "Release a Tyrannosaurus rex",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/9057e84279fa118a00b5acaa262453cb2448d328.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/e4fa04d475289dc4c07d3b164368622378febb4f.jpg",
+      "hidden": false,
+      "percent": "45.7",
+      "group": "Base Game"
+    },
+    "BreedJuvenile": {
+      "name": "Not Assets... But Animals!",
+      "description": "Breed a juvenile dinosaur or reptile",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/c3c746c93c4407f76709936ea66a9698f7e9b73b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/7a4d5d8017fbc5430e3bfd8fcaf2c42f4cecbb61.jpg",
+      "hidden": true,
+      "percent": "81.9",
+      "group": "Base Game"
+    },
+    "Gen5Juvenile": {
+      "name": "Fifth Iteration",
+      "description": "Breed a 5th generation of dinosaur or reptile",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/68ee54520242a7976494ecc44e72807fd078ae76.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/3e522702490e121296f07e38cd30eb8a605d91ab.jpg",
+      "hidden": true,
+      "percent": "1.8",
+      "group": "Base Game"
+    },
+    "DestroyHelicopter": {
+      "name": "Look Alive, Boys!",
+      "description": "Have a helicopter be destroyed",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/770688460fdc5d1d54a0e67049901a40788e9b64.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/49648538e5433a1f9027a40ca1a373675061f0ad.jpg",
+      "hidden": false,
+      "percent": "7.9",
+      "group": "Base Game"
+    },
+    "BuildLagoon": {
+      "name": "Include That In The Brochure",
+      "description": "Build a lagoon",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/7f7de6d9af3eb1df8f8b8df7915cc7f02f05317a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/21d40d99ab6fa8ef1e481c9afdba74f968e5d278.jpg",
+      "hidden": false,
+      "percent": "55.4",
+      "group": "Base Game"
+    },
+    "HighValuePhotograph": {
+      "name": "Don't Get Cheap on Me",
+      "description": "Take a photograph worth $200,000",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/1fa46413a830ee9db658c0b76452e4304fef8255.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/4a97924012609f8673599522badefa0507f282aa.jpg",
+      "hidden": false,
+      "percent": "37.5",
+      "group": "Base Game"
+    },
+    "VelociraptorNewAlpha": {
+      "name": "Raptors Got a New Alpha",
+      "description": "Have a Velociraptor win a fight to become alpha",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/16a6708256976fba68f165469d2fc444120647fb.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/961dcbeca1375262b301b92dc301f33bdc01d629.jpg",
+      "hidden": false,
+      "percent": "39.9",
+      "group": "Base Game"
+    },
+    "JWDatabase50": {
+      "name": "If You Knew Enough...",
+      "description": "Complete 50% of the base game's Genome Library (Campaign)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/1bd9b5b4070fafedea6703d3614eb20b16019e43.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/624b128fe269ea295b5f8736d71181229f4d06d4.jpg",
+      "hidden": false,
+      "percent": "11.1",
+      "group": "Base Game"
+    },
+    "JWDatabase100": {
+      "name": "...You Could Predict Anything",
+      "description": "Complete 100% of the base game's Genome Library (Campaign)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/6165c169102f8cd740bb7218b498ebfeed5f9dda.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/2794824db0b41d53a5dc1fbc937a8273dc8e0307.jpg",
+      "hidden": false,
+      "percent": "4.8",
+      "group": "Base Game"
+    },
+    "5StarRebirth": {
+      "name": "That's Kind of Our Specialty",
+      "description": "Achieve 5 Stars on every Île Saint-Hubert Research Site",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/a6196a8edeb0585926cb3ace7536aa3c7fe24141.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/82ea2583a88f3a2dc1a206b067e0b75a40996e12.jpg",
+      "hidden": false,
+      "percent": "1.2",
+      "group": "Base Game"
+    },
+    "UnlockAllSitesRebirth": {
+      "name": "A Laboratory, Of Sorts",
+      "description": "Gain access to all Research Sites on Île Saint-Hubert",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/bc8395be85060e9d04b0128c46b12dc371b478cc.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/590f182581f601b96cb90fe63b6186c63ed0732d.jpg",
+      "hidden": false,
+      "percent": "6.7",
+      "group": "Base Game"
+    },
+    "CompanionAssignment": {
+      "name": "Abnormalities, Deviations",
+      "description": "Enclose 2 Mutadons together (Complete the 'Companion' assignment)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/2be7fbee1887ff32fb3bea1b097ab74469256e66.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/a2fdf9c32df1668ae1c69fe1da17649624cd7220.jpg",
+      "hidden": false,
+      "percent": "3.4",
+      "group": "Base Game"
+    },
+    "ValleyGiantsAssignment": {
+      "name": "A True Colossus",
+      "description": "Analyse a Juvenile Titanosaurus  (Complete the 'Valley Giants' Assignment)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/3800f6ef861ed486fa3d1eafe4cdfea0245de936.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/62f7d199f744e3e333a1bbb3434108040833d308.jpg",
+      "hidden": false,
+      "percent": "5.8",
+      "group": "Base Game"
+    },
+    "AquilopsAssignment": {
+      "name": "May or May Not Be a Terrible Idea",
+      "description": "Release an Aquilops with an Experimental Trait (Complete 'The Aquilops' Assignment)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/8e81bd279a0e3a76ff2b01231d79e85adc1393a9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/c2034d2a488907518f82cab02aae649962d4b20b.jpg",
+      "hidden": false,
+      "percent": "3.7",
+      "group": "Base Game"
+    },
+    "PriorityAssignments": {
+      "name": "This Research is Crucial",
+      "description": "Complete all Priority Assignments",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/c0f117a75421ab83a3832ccea977959e0e81fe03.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/1c5235e384ea7cc4f7d3eb1bdd3a1874c305026f.jpg",
+      "hidden": false,
+      "percent": "3.5",
+      "group": "Base Game"
+    },
+    "StandardAssignments": {
+      "name": "Science Is for All of Us",
+      "description": "Complete all Standard Assignments",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/425cf76ffd32d6e36bbd51b95126b41ced3fde14.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/13417283eb983dd791c6da5249f2430a542167c2.jpg",
+      "hidden": false,
+      "percent": "0.8",
+      "group": "Base Game"
+    },
+    "DRexReveal": {
+      "name": "Alert, Containment Failure",
+      "description": "Reveal the Distortus rex",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/840b8ce4763b10351007ffe342958cbb6a26e064.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/a639caf4baeb60b7380167475c3424b2cfc97412.jpg",
+      "hidden": true,
+      "percent": "3.6",
+      "group": "Base Game"
+    },
+    "3ExperimentalTraits": {
+      "name": "“Engineered Entertainments”",
+      "description": "Release an animal with 3 different Experimental Traits",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/32feaf19a88f06b8d917f5ea569083a4d2db8353.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/0300c6de543147b36d1a7ba9f05ee06771547985.jpg",
+      "hidden": false,
+      "percent": "5.8",
+      "group": "Base Game"
+    },
+    "TRexHandheldFlare": {
+      "name": "Hey!",
+      "description": "Lure a T. rex with the Handheld Flare",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/801744feafd60ab03064471079e9af8e4ee6e95c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/c025c513ef998c9331aff57516cfa585d18efd03.jpg",
+      "hidden": true,
+      "percent": "3.3",
+      "group": "Base Game"
+    },
+    "10DinosHandheldFlare": {
+      "name": "You Want Me?!",
+      "description": "Lure 10 dinosaurs at once with the Handheld Flare",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/5db9329a997f75d0e1788b4ee06ee7d20724ab3a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/5462fb9eb43f1eac01ce6371b6a811a872f56744.jpg",
+      "hidden": false,
+      "percent": "0.8",
+      "group": "Base Game"
+    },
+    "10SpeciesDeepAnalyser": {
+      "name": "Not Your First Expedition, Huh?",
+      "description": "Analyse at least 10 different species with the Deep Analyser",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/ba40cf5195c36fafd4ae6315f01387cd9f4fc099.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/0b297468fcdd4dcf61f28dd3441a0406b21e4f12.jpg",
+      "hidden": false,
+      "percent": "2.2",
+      "group": "Base Game"
+    },
+    "Expansion2Chapter2": {
+      "name": "Tropical Microclimates",
+      "description": "Complete Chapter 2 of the Sanctuary Campaign",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/14ea580f898cf73184c80181d87ebe9ce84d7f84.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/11525b610a1b233327ae808c0c32505da38ee32b.jpg",
+      "hidden": false,
+      "percent": "27.4",
+      "group": "Jurassic World Evolution 3: Sanctuary Expansion"
+    },
+    "Expansion2Chapter4": {
+      "name": "Oxygen Rich",
+      "description": "Complete Chapter 4 of the Sanctuary Campaign",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/e71f09690f6a47bd609d5193b84f4b0d16687054.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/f2f581d59f76f02d42b537b0f80ffd1272358eec.jpg",
+      "hidden": false,
+      "percent": "14.7",
+      "group": "Jurassic World Evolution 3: Sanctuary Expansion"
+    },
+    "Expansion2Chapter6": {
+      "name": "The Neo-Jurassic Age",
+      "description": "Complete Chapter 6 of the Sanctuary Campaign",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/aaae3e16c33549123098f5818bc5839261110f3b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/54ba9e2059c9027faa192872fc6ba25594d11dbd.jpg",
+      "hidden": false,
+      "percent": "10.5",
+      "group": "Jurassic World Evolution 3: Sanctuary Expansion"
+    },
+    "Expansion2All5Stars": {
+      "name": "Save The Dinosaurs!",
+      "description": "Achieve 5 Stars on every Site in the Sanctuary Campaign",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/37cf87d08d192e09f8858f7fdfb85f302fd07fde.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/d7b4e6c08cf2f7211ba13c25142919056cb2d868.jpg",
+      "hidden": false,
+      "percent": "6.9",
+      "group": "Jurassic World Evolution 3: Sanctuary Expansion"
+    },
+    "30Rescues": {
+      "name": "We Are Search and Rescue Now!",
+      "description": "Complete a total of 30 Rescues ",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/bdbbadefebbf543893be5f0925366445974a0afc.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/4e73563c56cc09d78a877c8073a64bf030f10129.jpg",
+      "hidden": false,
+      "percent": "19.2",
+      "group": "Jurassic World Evolution 3: Sanctuary Expansion"
+    },
+    "30Trades": {
+      "name": "A Harmonious Ecosystem",
+      "description": "Complete a total of 30 Trades",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/0b8681b5c02421149320b83dbae4f78fd705ed38.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/a803571632ed234eff17f8a6893f01ccfcf83c54.jpg",
+      "hidden": false,
+      "percent": "5.1",
+      "group": "Jurassic World Evolution 3: Sanctuary Expansion"
+    },
+    "50Rehabilitations": {
+      "name": "Do Something That Matters",
+      "description": "Complete a total of 50 Rehabilitations",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/0a21611d5c6af8d788a9a20d4d974201c62fe651.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/87b29a3ab02ae7cbd32c7d48c51289b35280f0c4.jpg",
+      "hidden": false,
+      "percent": "24.7",
+      "group": "Jurassic World Evolution 3: Sanctuary Expansion"
+    },
+    "LegacyDINRescue": {
+      "name": "Legacy",
+      "description": "Rescue the descendant of DIN's first natural breeding test",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/debd3814731999ed87c3a49f794a5dc6960f4b5d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/703c07fcebc2d58ea3c75872b890c544d43fa5e7.jpg",
+      "hidden": true,
+      "percent": "34.2",
+      "group": "Jurassic World Evolution 3: Sanctuary Expansion"
+    },
+    "2ndGenBreed": {
+      "name": "Bask Away",
+      "description": "Breed a 2nd Generation Archelon or Nothosaurus",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/7e15189da8a4c330fc98e62d9b288afb228d243c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/3c077313fdbd49d695d390f56436b0d8191a55e1.jpg",
+      "hidden": false,
+      "percent": "3.1",
+      "group": "Jurassic World Evolution 3: Sanctuary Expansion"
+    },
+    "3DeathRolls": {
+      "name": "Crikey Mate!",
+      "description": "Have a Sarcosuchus successfully death roll a dinosaur 3 times",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/0ca12f1e3c30fddf2132b037a0960869eca7a64a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/5fd023d019d8109a75aad2b143f15b8b8c84d924.jpg",
+      "hidden": false,
+      "percent": "5.4",
+      "group": "Jurassic World Evolution 3: Sanctuary Expansion"
+    },
+    "ElderlyRugops": {
+      "name": "Wrinkly Wrinkle Face",
+      "description": "Have an elderly Rugops ",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/88f1be7193e72434d0bba359e205b82f9dec7395.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/9c9452136ed6179e4d6fbe4c23a95f707b73a4ed.jpg",
+      "hidden": false,
+      "percent": "10.8",
+      "group": "Jurassic World Evolution 3: Sanctuary Expansion"
     }
   },
   "platform": null,

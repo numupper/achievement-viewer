@@ -1,7 +1,7 @@
 {
   "appid": "287390",
-  "name": "Metro: Last Light Redux",
-  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287390/header.jpg?t=1725444535",
+  "name": "METRO Last Light Redux",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/287390/header.jpg?t=1792681177",
   "achievements": {
     "air": {
       "name": "Air!",
@@ -9,8 +9,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/f093ae771a87ed18df7a15ecf6b41dae0de2a44e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "61.2"
+      "percent": "61.5",
+      "group": "Base Game"
     },
     "antibiotic": {
       "name": "Antibiotic",
@@ -18,8 +18,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/14af650943d49ca9ce964f58e70526d622fbfbe2.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "57.4"
+      "percent": "57.9",
+      "group": "Base Game"
     },
     "back_to_the_past": {
       "name": "Back to the Past",
@@ -27,8 +27,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/87e027d3aa7062536a5448c458a3ff92d32d49cb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "15.9"
+      "percent": "16.1",
+      "group": "Base Game"
     },
     "big_momma": {
       "name": "Big Momma",
@@ -36,8 +36,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/84affe9236e0db6c02e1e8c64685fb53826955ea.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "54.7"
+      "percent": "55.3",
+      "group": "Base Game"
     },
     "cest_la_vie": {
       "name": "C'est la vie",
@@ -45,17 +45,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/965ab39aed09da5db26c40ab25df3a4892ca69c2.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": true,
-      "group": "Base Game",
-      "percent": "42.2"
-    },
-    "max": {
-      "name": "Cheers!",
-      "description": "Drink at every occasion.",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/3493207175fcf7befcd0ef5be77df4f599cd60ea.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "16.0"
+      "percent": "42.7",
+      "group": "Base Game"
     },
     "clean_jailbreak": {
       "name": "Clean Escape",
@@ -63,8 +54,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/101bb01d90356cd5f8ca6ea4c54d8c97bf29c7ff.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "68.9"
+      "percent": "69.0",
+      "group": "Base Game"
     },
     "commando": {
       "name": "Commando",
@@ -72,8 +63,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/c078b816399d9d3bc1e5b6ce8c85f06cbc32fb8c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "28.2"
+      "percent": "28.3",
+      "group": "Base Game"
     },
     "derailed": {
       "name": "Derailed",
@@ -81,17 +72,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/269f58c9e9b442a335bd3684dcbbe0dbe3faeb69.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "12.2"
-    },
-    "developer": {
-      "name": "Developer",
-      "description": "Spend 1 hour on the DEVELOPER level.",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/01fe0ae6832a381cfd9518496f85252fe4f1f8b2.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "5.9"
+      "percent": "12.4",
+      "group": "Base Game"
     },
     "edison": {
       "name": "Edison",
@@ -99,8 +81,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/a909ab4f19330f1676bb720794a511adef3d8c30.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "47.0"
+      "percent": "47.1",
+      "group": "Base Game"
     },
     "engineer": {
       "name": "Engineer",
@@ -108,8 +90,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/fa163f7c7baf1cbe5de9945ef1d68933b23bca3a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "65.8"
+      "percent": "66.1",
+      "group": "Base Game"
     },
     "ever_vigilant": {
       "name": "Ever Vigilant",
@@ -117,8 +99,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/484cbb6b52b57025efec8e82b98344de6826bde4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "14.1"
+      "percent": "14.4",
+      "group": "Base Game"
     },
     "forest_guardian": {
       "name": "Forest Guardian",
@@ -126,8 +108,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/f0591fd4162f62abf0aa7f8836a3ede5825af6f7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "38.6"
+      "percent": "39.3",
+      "group": "Base Game"
     },
     "freedom": {
       "name": "Freedom!",
@@ -135,26 +117,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/eae37ab04fb266c296f9a83056b75a9a466e0b46.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "55.6"
-    },
-    "heil_reich": {
-      "name": "Hail Reich!",
-      "description": "Complete the HEAVY SQUAD level.",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/66ab78ab38061a7c1ab03e5a231582af1b17d103.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "11.4"
-    },
-    "atas": {
-      "name": "Heads Up!",
-      "description": "Complete the PAVEL level.",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/29b0c00ff38c756c5ab0986c374f6d81a76ffc18.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "10.3"
+      "percent": "55.5",
+      "group": "Base Game"
     },
     "invisible_intruder": {
       "name": "Invisible Intruder",
@@ -162,8 +126,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/a2c01e0709d04ddafb13a6fcec57134aa0c0d656.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "10.0"
+      "percent": "10.2",
+      "group": "Base Game"
     },
     "invisible_savior": {
       "name": "Invisible Savior",
@@ -171,8 +135,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/38589f44ee8ccbec5ade3dc716eda3b64d8e0b68.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "13.0"
+      "percent": "13.3",
+      "group": "Base Game"
     },
     "invisible_soldier": {
       "name": "Invisible Soldier",
@@ -180,26 +144,17 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/343a92feec9e1f6740090ed09fc7b46f2817f5e5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "11.2"
+      "percent": "11.4",
+      "group": "Base Game"
     },
-    "kshatriya": {
-      "name": "Kshatriya",
-      "description": "Complete the KSHATRIYA level.",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/1ccce297c2d72aac9af61075872e6f46fbaa4247.jpg",
+    "max": {
+      "name": "Cheers!",
+      "description": "Drink at every occasion.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/3493207175fcf7befcd0ef5be77df4f599cd60ea.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "6.8"
-    },
-    "safecracker": {
-      "name": "Master Thief",
-      "description": "Open 10 locked safe boxes.",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/e8a8e24a25850b2edcdbff3a5d37363a7176cddb.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "15.5"
+      "percent": "16.3",
+      "group": "Base Game"
     },
     "mouse": {
       "name": "Mouse",
@@ -207,8 +162,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/f81fa92da6e93109a6c795891ad0a1972fad2fae.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "55.2"
+      "percent": "55.2",
+      "group": "Base Game"
     },
     "no_shooting_allowed": {
       "name": "No shooting allowed",
@@ -216,17 +171,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/d8fd48d2e61467a6a86a5b6f91a49ef6c0210fc5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "15.6"
-    },
-    "nowayout": {
-      "name": "No Way Out",
-      "description": "Complete the KHAN level.",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/cd5bc718dfa9ffed6896aff20be1e6fe971b2e37.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "10.1"
+      "percent": "15.8",
+      "group": "Base Game"
     },
     "not_a_rabbit": {
       "name": "Not A Rabbit",
@@ -234,8 +180,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/71a94ed3ab9b3ae1ccd47a111db242d22923555f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "29.3"
+      "percent": "29.4",
+      "group": "Base Game"
     },
     "patron_of_the_arts": {
       "name": "Patron of the Arts",
@@ -243,8 +189,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/855ab5c74dc8553381290a059ffdd5bd9d6d8da3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "24.3"
+      "percent": "24.6",
+      "group": "Base Game"
     },
     "published": {
       "name": "Published",
@@ -252,8 +198,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/ae8f1b419e46ee21063003f8b057ad57828ce7e0.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "6.0"
+      "percent": "6.2",
+      "group": "Base Game"
     },
     "pyromaniac": {
       "name": "Pyromaniac",
@@ -261,8 +207,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/72e9ba73a75f763ebc7746319d2fc92203d6782d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "42.8"
+      "percent": "43.2",
+      "group": "Base Game"
     },
     "rabbit": {
       "name": "Rabbit",
@@ -270,8 +216,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/85503a93f75f2384bcecabc2cff9300fed7d41a9.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "83.2"
+      "percent": "83.2",
+      "group": "Base Game"
     },
     "rain_man": {
       "name": "Rain Man",
@@ -279,8 +225,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/fed8eb9bed1bec9b3ad8d7786501f547bfacd479.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "8.6"
+      "percent": "8.8",
+      "group": "Base Game"
     },
     "redemption": {
       "name": "Redemption",
@@ -288,8 +234,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/1424f9015d8daad8f50dbb02e99b0bb2a406d300.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": true,
-      "group": "Base Game",
-      "percent": "14.7"
+      "percent": "15.1",
+      "group": "Base Game"
     },
     "reunion": {
       "name": "Reunion",
@@ -297,8 +243,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/d87d48594760597ed31171e3e07c2c37b04e4eaa.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "34.3"
+      "percent": "34.6",
+      "group": "Base Game"
     },
     "revelation": {
       "name": "Revelation",
@@ -306,8 +252,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/e24eb80db8930b965e1bac6661c728a17c3d1930.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": true,
-      "group": "Base Game",
-      "percent": "50.2"
+      "percent": "50.9",
+      "group": "Base Game"
     },
     "revenge": {
       "name": "Revenge",
@@ -315,17 +261,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/64ba62fe06a00678c2588c0dcafdd78daf7e0304.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": true,
-      "group": "Base Game",
-      "percent": "21.3"
-    },
-    "saboteur": {
-      "name": "Saboteur",
-      "description": "Complete the SNIPER TEAM level.",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/6f2e73153123a35189fb52e677b0ad0074cc5706.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "9.6"
+      "percent": "21.6",
+      "group": "Base Game"
     },
     "savior": {
       "name": "Savior",
@@ -333,8 +270,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/f8bc2458c2647ff96e68914bb354dc23cc48e1fc.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": true,
-      "group": "Base Game",
-      "percent": "16.7"
+      "percent": "17.1",
+      "group": "Base Game"
     },
     "scram": {
       "name": "Scram",
@@ -342,8 +279,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/acf3bc03a5be05b985c5f2a162d1c792efc61a23.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "23.0"
+      "percent": "23.4",
+      "group": "Base Game"
     },
     "secret": {
       "name": "Secret",
@@ -351,8 +288,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/0385bea6e1984f2bb69cd6950f4fe4cd68bb639f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": true,
-      "group": "Base Game",
-      "percent": "52.0"
+      "percent": "52.6",
+      "group": "Base Game"
     },
     "shadow": {
       "name": "Shadow",
@@ -360,8 +297,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/1ba4cdfbb83656c5df5923c59aaaa8aa496b10bf.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "62.2"
+      "percent": "62.2",
+      "group": "Base Game"
     },
     "soldier": {
       "name": "Soldier",
@@ -369,53 +306,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/22a66dc13d7ef9e8532cfba82f99f0d0ff754e00.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "63.6"
-    },
-    "spartan": {
-      "name": "Spartan 2034",
-      "description": "Complete the game in Spartan Mode.",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/627f58066a491121368ec96728da1dd54d1991fe.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "26.1"
-    },
-    "survival": {
-      "name": "Survivor 2034",
-      "description": "Complete the game in Survival Mode.",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/7d65a479163e6e2f7f3d11c9b2d624a6060fef6b.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "31.1"
-    },
-    "testcomplete": {
-      "name": "Test Complete",
-      "description": "Complete the TOWER level.",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/bcc33bd6611b993dcbf454fadb5e7138ca6f1126.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "5.1"
-    },
-    "sunsetofhope": {
-      "name": "The Sunset of Hope",
-      "description": "Complete the ANNA level.",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/25d866ed7d7cdfc2b68a3cdc8623f99d8aa665c6.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "11.1"
-    },
-    "through_fire": {
-      "name": "Through the Fire",
-      "description": "Complete the SPIDER LAIR level.",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/3a085a5b12e9dc0600e00cd886debdb8a584ad02.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "8.8"
+      "percent": "63.8",
+      "group": "Base Game"
     },
     "tortoise": {
       "name": "Tortoise",
@@ -423,8 +315,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/4ec73e4cf6c3f53441e8fe5b60eefaec2570861d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "32.0"
+      "percent": "32.1",
+      "group": "Base Game"
     },
     "veteran": {
       "name": "Veteran",
@@ -432,8 +324,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/03459f040462c9a4635bbfdbec66153cc9caedb1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "73.8"
+      "percent": "74.0",
+      "group": "Base Game"
     },
     "within_a_hair_of_death": {
       "name": "Within a Hair of Death",
@@ -441,8 +333,116 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/a5a761ed85270215e5db3e7b5efe896a34ba0abc.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "66.7"
+      "percent": "67.0",
+      "group": "Base Game"
+    },
+    "survival": {
+      "name": "Survivor 2034",
+      "description": "Complete the game in Survival Mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/7d65a479163e6e2f7f3d11c9b2d624a6060fef6b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "hidden": false,
+      "percent": "31.7",
+      "group": "Base Game"
+    },
+    "spartan": {
+      "name": "Spartan 2034",
+      "description": "Complete the game in Spartan Mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/627f58066a491121368ec96728da1dd54d1991fe.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "hidden": false,
+      "percent": "26.3",
+      "group": "Base Game"
+    },
+    "safecracker": {
+      "name": "Master Thief",
+      "description": "Open 10 locked safe boxes.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/e8a8e24a25850b2edcdbff3a5d37363a7176cddb.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "hidden": false,
+      "percent": "15.8",
+      "group": "Base Game"
+    },
+    "saboteur": {
+      "name": "Saboteur",
+      "description": "Complete the SNIPER TEAM level.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/6f2e73153123a35189fb52e677b0ad0074cc5706.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "hidden": false,
+      "percent": "9.8",
+      "group": "Base Game"
+    },
+    "kshatriya": {
+      "name": "Kshatriya",
+      "description": "Complete the KSHATRIYA level.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/1ccce297c2d72aac9af61075872e6f46fbaa4247.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "hidden": false,
+      "percent": "7.0",
+      "group": "Base Game"
+    },
+    "heil_reich": {
+      "name": "Hail Reich!",
+      "description": "Complete the HEAVY SQUAD level.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/66ab78ab38061a7c1ab03e5a231582af1b17d103.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "hidden": false,
+      "percent": "11.6",
+      "group": "Base Game"
+    },
+    "testcomplete": {
+      "name": "Test Complete",
+      "description": "Complete the TOWER level.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/bcc33bd6611b993dcbf454fadb5e7138ca6f1126.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "hidden": false,
+      "percent": "5.3",
+      "group": "Base Game"
+    },
+    "through_fire": {
+      "name": "Through the Fire",
+      "description": "Complete the SPIDER LAIR level.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/3a085a5b12e9dc0600e00cd886debdb8a584ad02.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "hidden": false,
+      "percent": "8.9",
+      "group": "Base Game"
+    },
+    "developer": {
+      "name": "Developer",
+      "description": "Spend 1 hour on the DEVELOPER level.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/01fe0ae6832a381cfd9518496f85252fe4f1f8b2.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "hidden": false,
+      "percent": "6.0",
+      "group": "Base Game"
+    },
+    "atas": {
+      "name": "Heads Up!",
+      "description": "Complete the PAVEL level.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/29b0c00ff38c756c5ab0986c374f6d81a76ffc18.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "hidden": false,
+      "percent": "10.5",
+      "group": "Base Game"
+    },
+    "nowayout": {
+      "name": "No Way Out",
+      "description": "Complete the KHAN level.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/cd5bc718dfa9ffed6896aff20be1e6fe971b2e37.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "hidden": false,
+      "percent": "10.3",
+      "group": "Base Game"
+    },
+    "sunsetofhope": {
+      "name": "The Sunset of Hope",
+      "description": "Complete the ANNA level.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/25d866ed7d7cdfc2b68a3cdc8623f99d8aa665c6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/287390/955747179aab607d0be0e276cd824f46b2034263.jpg",
+      "hidden": false,
+      "percent": "11.3",
+      "group": "Base Game"
     }
   },
   "platform": null,

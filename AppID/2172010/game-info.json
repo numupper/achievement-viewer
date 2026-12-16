@@ -9,188 +9,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/da14e53816d0f74cfccfe7809c6fb2e2cfbdb28b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "2.5"
-    },
-    "TRP_SURVIVOR": {
-      "name": "An American Survivor in Canada",
-      "description": "Mike successfully escapes the Sanatorium in Chapter 9",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/4413fe239e8491bbf1c4955cc03186e28c3e50b6.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "41.7"
-    },
-    "TRP_OMEN": {
-      "name": "An Omen?",
-      "description": "The group found all 36 totems on the mountain",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/93122ba37a60ee184f206ff0d184ad0a8370cb73.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "4.8"
-    },
-    "TRP_BLACKWOOD": {
-      "name": "Blackwood Country",
-      "description": "The group respected the wildlife of the mountain",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/af07b263a6f81bb2b4e86464ff67a88e61012ed8.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "25.3"
-    },
-    "TRP_CARNIVAL": {
-      "name": "Carnival of Solitude",
-      "description": "Shake the Snow Globe",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/4413fe239e8491bbf1c4955cc03186e28c3e50b6.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "21.1"
-    },
-    "TRP_DRAG": {
-      "name": "Drag Me Through Hell",
-      "description": "Mike saved Jessica from an unknown attacker without failing a quick time event",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/4413fe239e8491bbf1c4955cc03186e28c3e50b6.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "24.4"
-    },
-    "TRP_FATAL": {
-      "name": "Fatal Destination",
-      "description": "Despite Dr. Hill’s warning, you tried changing the past",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/af07b263a6f81bb2b4e86464ff67a88e61012ed8.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "7.1"
-    },
-    "TRP_LASTYEAR": {
-      "name": "I Know What You Did Last Year ",
-      "description": "Complete ‘the Prologue’",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/4413fe239e8491bbf1c4955cc03186e28c3e50b6.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "88.8"
-    },
-    "TRP_SHINING": {
-      "name": "It’s Shining",
-      "description": "Find all the new interactables across Blackwood Mountain",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/af07b263a6f81bb2b4e86464ff67a88e61012ed8.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "7.8"
-    },
-    "TRP_BREATHE": {
-      "name": "Just Breathe",
-      "description": "Emily or Matt used the flare gun to successfully defend themselves against an attacker",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/4413fe239e8491bbf1c4955cc03186e28c3e50b6.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "16.6"
-    },
-    "TRP_LODGE": {
-      "name": "Lodge Fever",
-      "description": "Both Matt and Emily started separate confrontations in the lodge",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/4413fe239e8491bbf1c4955cc03186e28c3e50b6.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "62.8"
-    },
-    "TRP_ASH": {
-      "name": "Nightmare on Ash Street",
-      "description": "Ashley hesitated and failed to let Chris inside in time",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/4413fe239e8491bbf1c4955cc03186e28c3e50b6.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "8.3"
-    },
-    "TRP_SELFIE": {
-      "name": "One Hour Selfie",
-      "description": "Take a bad selfie with Jessica",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/4413fe239e8491bbf1c4955cc03186e28c3e50b6.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "30.3"
-    },
-    "TRP_OTHERS": {
-      "name": "Only Others Left Alive",
-      "description": "Matt and Jessica were the only ones to survive until dawn",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/af07b263a6f81bb2b4e86464ff67a88e61012ed8.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "3.0"
-    },
-    "TRP_HOST": {
-      "name": "Our Host",
-      "description": "The psycho’s identity was revealed",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/4413fe239e8491bbf1c4955cc03186e28c3e50b6.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "57.4"
-    },
-    "TRP_SEMATARY": {
-      "name": "Patient Sematary",
-      "description": "Mike picked up the odd figurine",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/4413fe239e8491bbf1c4955cc03186e28c3e50b6.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "41.8"
-    },
-    "TRP_SAW": {
-      "name": "Saw That Coming",
-      "description": "Mike sawed his fingers off with the broken machete",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/4413fe239e8491bbf1c4955cc03186e28c3e50b6.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "9.2"
-    },
-    "TRP_TALKTOEM": {
-      "name": "Talk to eM",
-      "description": "Emily slapped Ashley after the truth was revealed ",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/af07b263a6f81bb2b4e86464ff67a88e61012ed8.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "41.5"
-    },
-    "TRP_CABIN": {
-      "name": "The Cabin in the Blackwoods",
-      "description": "Complete a full playthrough of Until Dawn",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/af07b263a6f81bb2b4e86464ff67a88e61012ed8.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "52.3"
-    },
-    "TRP_FATEFUL": {
-      "name": "The Fateful Descent",
-      "description": "The group found all the clues from the 1952 Clueline",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/93122ba37a60ee184f206ff0d184ad0a8370cb73.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "7.5"
-    },
-    "TRP_PSYCHOPATH": {
-      "name": "The Psycho Path",
-      "description": "Sam or Ashley attacked the Psycho with a weapon",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/4413fe239e8491bbf1c4955cc03186e28c3e50b6.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "49.9"
+      "percent": "2.8",
+      "group": "Base Game"
     },
     "TRP_WOLFMAN": {
       "name": "The Skillful Wolf Man",
@@ -198,8 +18,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/af07b263a6f81bb2b4e86464ff67a88e61012ed8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "39.0"
+      "percent": "39.4",
+      "group": "Base Game"
     },
     "TRP_TALETWO": {
       "name": "The Tale of The Two Sisters",
@@ -207,17 +27,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/93122ba37a60ee184f206ff0d184ad0a8370cb73.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "6.9"
-    },
-    "TRP_ALLLIVE": {
-      "name": "They All Live",
-      "description": "All eight friends survived until dawn",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/93122ba37a60ee184f206ff0d184ad0a8370cb73.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
-      "hidden": false,
-      "group": "Base Game",
-      "percent": "15.6"
+      "percent": "7.1",
+      "group": "Base Game"
     },
     "TRP_THEEND": {
       "name": "This Is THE End",
@@ -225,35 +36,17 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/93122ba37a60ee184f206ff0d184ad0a8370cb73.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "4.0"
+      "percent": "4.2",
+      "group": "Base Game"
     },
-    "TRP_JOSH": {
-      "name": "We Need To Talk About Josh",
-      "description": "Achieved the best ending for Josh",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/af07b263a6f81bb2b4e86464ff67a88e61012ed8.jpg",
+    "TRP_ALLLIVE": {
+      "name": "They All Live",
+      "description": "All eight friends survived until dawn",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/93122ba37a60ee184f206ff0d184ad0a8370cb73.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "8.3"
-    },
-    "TRP_CALLS": {
-      "name": "When a Psycho Calls",
-      "description": "Sam escapes from the Psycho",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/af07b263a6f81bb2b4e86464ff67a88e61012ed8.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "30.0"
-    },
-    "TRP_WRONGONE": {
-      "name": "You Let The Wrong One In!",
-      "description": "Ashley or Chris opened the trap door",
-      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/4413fe239e8491bbf1c4955cc03186e28c3e50b6.jpg",
-      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
-      "hidden": true,
-      "group": "Base Game",
-      "percent": "15.4"
+      "hidden": false,
+      "percent": "15.7",
+      "group": "Base Game"
     },
     "TRP_OPENED": {
       "name": "You Opened Their Eyes",
@@ -261,8 +54,215 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/93122ba37a60ee184f206ff0d184ad0a8370cb73.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
       "hidden": false,
-      "group": "Base Game",
-      "percent": "4.8"
+      "percent": "5.0",
+      "group": "Base Game"
+    },
+    "TRP_FATEFUL": {
+      "name": "The Fateful Descent",
+      "description": "The group found all the clues from the 1952 Clueline",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/93122ba37a60ee184f206ff0d184ad0a8370cb73.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
+      "hidden": false,
+      "percent": "7.7",
+      "group": "Base Game"
+    },
+    "TRP_PSYCHOPATH": {
+      "name": "The Psycho Path",
+      "description": "Sam or Ashley attacked the Psycho with a weapon",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/4413fe239e8491bbf1c4955cc03186e28c3e50b6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
+      "hidden": true,
+      "percent": "50.5",
+      "group": "Base Game"
+    },
+    "TRP_SAW": {
+      "name": "Saw That Coming",
+      "description": "Mike sawed his fingers off with the broken machete",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/4413fe239e8491bbf1c4955cc03186e28c3e50b6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
+      "hidden": true,
+      "percent": "9.7",
+      "group": "Base Game"
+    },
+    "TRP_ASH": {
+      "name": "Nightmare on Ash Street",
+      "description": "Ashley hesitated and failed to let Chris inside in time",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/4413fe239e8491bbf1c4955cc03186e28c3e50b6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
+      "hidden": true,
+      "percent": "8.7",
+      "group": "Base Game"
+    },
+    "TRP_OTHERS": {
+      "name": "Only Others Left Alive",
+      "description": "Matt and Jessica were the only ones to survive until dawn",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/af07b263a6f81bb2b4e86464ff67a88e61012ed8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
+      "hidden": true,
+      "percent": "3.2",
+      "group": "Base Game"
+    },
+    "TRP_WRONGONE": {
+      "name": "You Let The Wrong One In!",
+      "description": "Ashley or Chris opened the trap door",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/4413fe239e8491bbf1c4955cc03186e28c3e50b6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
+      "hidden": true,
+      "percent": "15.9",
+      "group": "Base Game"
+    },
+    "TRP_FATAL": {
+      "name": "Fatal Destination",
+      "description": "Despite Dr. Hill’s warning, you tried changing the past",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/af07b263a6f81bb2b4e86464ff67a88e61012ed8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
+      "hidden": true,
+      "percent": "7.3",
+      "group": "Base Game"
+    },
+    "TRP_SEMATARY": {
+      "name": "Patient Sematary",
+      "description": "Mike picked up the odd figurine",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/4413fe239e8491bbf1c4955cc03186e28c3e50b6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
+      "hidden": true,
+      "percent": "42.6",
+      "group": "Base Game"
+    },
+    "TRP_BLACKWOOD": {
+      "name": "Blackwood Country",
+      "description": "The group respected the wildlife of the mountain",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/af07b263a6f81bb2b4e86464ff67a88e61012ed8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
+      "hidden": false,
+      "percent": "25.3",
+      "group": "Base Game"
+    },
+    "TRP_CALLS": {
+      "name": "When a Psycho Calls",
+      "description": "Sam escapes from the Psycho",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/af07b263a6f81bb2b4e86464ff67a88e61012ed8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
+      "hidden": true,
+      "percent": "30.3",
+      "group": "Base Game"
+    },
+    "TRP_SURVIVOR": {
+      "name": "An American Survivor in Canada",
+      "description": "Mike successfully escapes the Sanatorium in Chapter 9",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/4413fe239e8491bbf1c4955cc03186e28c3e50b6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
+      "hidden": true,
+      "percent": "42.4",
+      "group": "Base Game"
+    },
+    "TRP_DRAG": {
+      "name": "Drag Me Through Hell",
+      "description": "Mike saved Jessica from an unknown attacker without failing a quick time event",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/4413fe239e8491bbf1c4955cc03186e28c3e50b6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
+      "hidden": true,
+      "percent": "24.7",
+      "group": "Base Game"
+    },
+    "TRP_SELFIE": {
+      "name": "One Hour Selfie",
+      "description": "Take a bad selfie with Jessica",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/4413fe239e8491bbf1c4955cc03186e28c3e50b6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
+      "hidden": true,
+      "percent": "31.1",
+      "group": "Base Game"
+    },
+    "TRP_TALKTOEM": {
+      "name": "Talk to eM",
+      "description": "Emily slapped Ashley after the truth was revealed ",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/af07b263a6f81bb2b4e86464ff67a88e61012ed8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
+      "hidden": true,
+      "percent": "42.1",
+      "group": "Base Game"
+    },
+    "TRP_LODGE": {
+      "name": "Lodge Fever",
+      "description": "Both Matt and Emily started separate confrontations in the lodge",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/4413fe239e8491bbf1c4955cc03186e28c3e50b6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
+      "hidden": false,
+      "percent": "63.7",
+      "group": "Base Game"
+    },
+    "TRP_CABIN": {
+      "name": "The Cabin in the Blackwoods",
+      "description": "Complete a full playthrough of Until Dawn",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/af07b263a6f81bb2b4e86464ff67a88e61012ed8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
+      "hidden": false,
+      "percent": "53.2",
+      "group": "Base Game"
+    },
+    "TRP_LASTYEAR": {
+      "name": "I Know What You Did Last Year ",
+      "description": "Complete ‘the Prologue’",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/4413fe239e8491bbf1c4955cc03186e28c3e50b6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
+      "hidden": false,
+      "percent": "89.5",
+      "group": "Base Game"
+    },
+    "TRP_HOST": {
+      "name": "Our Host",
+      "description": "The psycho’s identity was revealed",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/4413fe239e8491bbf1c4955cc03186e28c3e50b6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
+      "hidden": true,
+      "percent": "58.1",
+      "group": "Base Game"
+    },
+    "TRP_JOSH": {
+      "name": "We Need To Talk About Josh",
+      "description": "Achieved the best ending for Josh",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/af07b263a6f81bb2b4e86464ff67a88e61012ed8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
+      "hidden": true,
+      "percent": "8.5",
+      "group": "Base Game"
+    },
+    "TRP_BREATHE": {
+      "name": "Just Breathe",
+      "description": "Emily or Matt used the flare gun to successfully defend themselves against an attacker",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/4413fe239e8491bbf1c4955cc03186e28c3e50b6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
+      "hidden": true,
+      "percent": "16.9",
+      "group": "Base Game"
+    },
+    "TRP_CARNIVAL": {
+      "name": "Carnival of Solitude",
+      "description": "Shake the Snow Globe",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/4413fe239e8491bbf1c4955cc03186e28c3e50b6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
+      "hidden": true,
+      "percent": "21.5",
+      "group": "Base Game"
+    },
+    "TRP_SHINING": {
+      "name": "It’s Shining",
+      "description": "Find all the new interactables across Blackwood Mountain",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/af07b263a6f81bb2b4e86464ff67a88e61012ed8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
+      "hidden": false,
+      "percent": "8.0",
+      "group": "Base Game"
+    },
+    "TRP_OMEN": {
+      "name": "An Omen?",
+      "description": "The group found all 36 totems on the mountain",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/93122ba37a60ee184f206ff0d184ad0a8370cb73.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
+      "hidden": false,
+      "percent": "5.0",
+      "group": "Base Game"
     }
   },
   "platform": null,

@@ -1,0 +1,451 @@
+{
+  "appid": "3669870",
+  "name": "CONTROL Resonant",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/dea88cff595dbbf2bf6eb2a306dca9b80c6871ee/header_alt_assets_0.jpg?t=1796909401",
+  "achievements": {
+    "NEW_ACHIEVEMENT_1_0": {
+      "name": "Graffiti Artist",
+      "description": "Complete the Mural in the Gap.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/6436b46c08d6e86566cb19b03eb21f0602ba3a3c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/aa8d26f6590207fbfc399eb3b07e9c0f5dbe8501.jpg",
+      "hidden": true,
+      "percent": "36.4",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_1": {
+      "name": "Repeating, Refracting",
+      "description": "Kill the Hedron.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/3bf04bdbbd914c8c823cd0a7442faf88104e02ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/321d431284ab3b98fbb2643af6ee66253e800fd4.jpg",
+      "hidden": true,
+      "percent": "40.6",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_2": {
+      "name": "Stop it at the Source",
+      "description": "Sever all the Hedron Links.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/b802849309380a3f3ee91a4d6281b40220c29a30.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/d2c91343cbfb55ae8861076745e03358c3653b57.jpg",
+      "hidden": true,
+      "percent": "41.8",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_3": {
+      "name": "The First Link",
+      "description": "Sever the first Pattern Link.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/1fd489e23b4e586a919a984aa66bff25e88cdff0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/799816ce84e9582ec6c5a87cecd8ff42bd3a2f02.jpg",
+      "hidden": true,
+      "percent": "48.1",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_4": {
+      "name": "Sibling Reunion",
+      "description": "Complete all Fault Rituals.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/2545c4657471f9d4e0c3ac165ceb24b5d98b8556.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/c66ad3a300c04a229236a58c58276053f1935aa8.jpg",
+      "hidden": true,
+      "percent": "48.6",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_5": {
+      "name": "Enemy of My Enemy",
+      "description": "Help with the CFD.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/28aadab0aee6a0d6058836b62ea79c699234fb1b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/b8d3022ba57e63ba3be9208eb414c764b6274da4.jpg",
+      "hidden": true,
+      "percent": "54.0",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_6": {
+      "name": "Rescue Mission",
+      "description": "Rescue Arish.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/7a7bd75c81605d169601921f5bba5926a99ac569.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/53fccf70eedc233b8471c6dd0216a54eca37a07e.jpg",
+      "hidden": true,
+      "percent": "64.5",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_7": {
+      "name": "Honorable Discharge",
+      "description": "Kill the Resonant in the Unknown.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/4a15e0c49ad26dd547f6d67aac9354ac3cfb497d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/c5efcee1b0b0f2637911a284ef7b0fb0a6caf7f8.jpg",
+      "hidden": true,
+      "percent": "39.1",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_8": {
+      "name": "Astral Reconfiguration",
+      "description": "Kill the Resonant in the Underpass.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/15be19042a23ea2d3da4b174e92a1f47d39d5268.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/d9401f9b70cf3b40e5d320a4f4ab02cd989ae074.jpg",
+      "hidden": true,
+      "percent": "47.8",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_9": {
+      "name": "Insidious Growth",
+      "description": "Kill the Resonant in the Park.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/8f21a7142f7829a9cbd93e8c6102a23b8d2697a5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/7456d80f6646fee5fda9d6debe0f7a24982bac0a.jpg",
+      "hidden": true,
+      "percent": "52.0",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_10": {
+      "name": "Thermal Termination",
+      "description": "Kill the Resonant in Central.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/0d623437cb530f380ed323c31c7fc0115398a65d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/fe557c7d1cd6c92137265441f415e3e3ada2daaf.jpg",
+      "hidden": true,
+      "percent": "65.8",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_11": {
+      "name": "Curtain Fall",
+      "description": "Kill the Resonant in the West Incursion Zone.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/ac25ff2f83c8e91970ebf6111d2160c8154d41f1.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/162789c8b1d5fd15de93874159f2545b9cefc755.jpg",
+      "hidden": true,
+      "percent": "63.6",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_12": {
+      "name": "Artistic Liberation",
+      "description": "Kill the Resonant in Downtown.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/c862b14e8dc80822aaa79cc22abcfcdeb15a7df4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/ae55bbab0c5e79e24eb54343b517ef763561a366.jpg",
+      "hidden": true,
+      "percent": "88.8",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_13": {
+      "name": "Astral Potency",
+      "description": "Reach Aberrant Strength 100.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/e9b942bb965981ffecac09939c0a05843af4117a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/49973c184c8f3a70a62525e62440ee0641f91438.jpg",
+      "hidden": false,
+      "percent": "36.7",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_14": {
+      "name": "Versatile Expert",
+      "description": "Unlock 30 Talents.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/c63d533228a7d4d61ac62f37f976c7840fbeb50c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/43d766179ae6f0c4b73d9d545c45c913dc7d6307.jpg",
+      "hidden": false,
+      "percent": "47.3",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_15": {
+      "name": "Personal Development",
+      "description": "Obtain 4 Health Upgrades.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/11f9189c2ea46bddcd9d9a1c43327b34d7f35e28.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/e56ecf0e66f43b7546d4668864802b77e3b4f457.jpg",
+      "hidden": false,
+      "percent": "57.2",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_16": {
+      "name": "Zone Warden",
+      "description": "Unlock 40 Zone Upgrades.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/8ddad7fa58191b7c1430238a63d737ded4d21649.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/b37ec28cd2f6368131d5f31166360b88620e76c5.jpg",
+      "hidden": false,
+      "percent": "47.2",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_17": {
+      "name": "Astral",
+      "description": "Obtain 4 Power Upgrades.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/11bcc737b1b36fea043f3dccc2533255d56047ef.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/635623549a96999dabb74b8913e4726d088448bf.jpg",
+      "hidden": false,
+      "percent": "42.4",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_18": {
+      "name": "Combat Readiness",
+      "description": "Equip a Combat Ability in every slot.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/c5180b2001194bf1ca1c9cb8e4f55c370941505e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/36a32747c13f3511462afbb9d2fa3fa1d1b8cc34.jpg",
+      "hidden": true,
+      "percent": "26.3",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_19": {
+      "name": "Paranatural Artisan",
+      "description": "Craft 30 Artifacts.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/44e1d898edebd4566a3701154d02cdd2b28495a7.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/8c00624323b4d8ac839c4e2ad78dd0ce57539638.jpg",
+      "hidden": false,
+      "percent": "8.0",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_20": {
+      "name": "Diligent Consultant",
+      "description": "Complete 20 FBC Tasks.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/d9d34ff09c3a44f2f2096452882b26ed162a204d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/f28373dc933967a870816fa637ae7c5cddb02f98.jpg",
+      "hidden": false,
+      "percent": "12.1",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_21": {
+      "name": "Form Over Function",
+      "description": "Obtain 12 outfit items.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/8d25ca3e8422c0b66da060fd63c032ec1d9e40c0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/1378540db6a1b0d6ae10b1407066fa20de87d166.jpg",
+      "hidden": false,
+      "percent": "35.7",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_22": {
+      "name": "Panopticon Intern",
+      "description": "Contain Altered Items and help Langston.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/ac063c84778e9b5fe9ee426e704aba47401a1a79.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/078631cc48a9d66d98dd53571678afdf28c31608.jpg",
+      "hidden": false,
+      "percent": "14.3",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_23": {
+      "name": "Be What You Want to Be",
+      "description": "Save everyone during karaoke.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/f6ccb56a74116ce1fcc5ba2624f22a87656ea4f6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/d225d7e512f3686d01aa16dde318088f2ef37151.jpg",
+      "hidden": true,
+      "percent": "22.3",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_24": {
+      "name": "Threshold Researcher",
+      "description": "Deal with all the Thresholds in Manhattan.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/a9ce5150d6fd9c3844811ce80e4858d2536f6da2.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/ea0074ca125c24460142be8478feb84ae75b0a2a.jpg",
+      "hidden": false,
+      "percent": "21.5",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_25": {
+      "name": "Budding Analyst",
+      "description": "Help Pope finish her research. ",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/7dcfeaff2e8c651bc2a1e0d4fa1d1c72b3eb1074.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/6f60acd87a8dfa972c2d923cb26646443efdefc2.jpg",
+      "hidden": false,
+      "percent": "35.3",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_26": {
+      "name": "Work-Life Balance",
+      "description": "Complete all instances of the Sketchbook.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/8b248a62cdfb2f87498260d80e32d32a039fc68b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/b641e66e5d81750585c3dfda8be77ed22568684b.jpg",
+      "hidden": false,
+      "percent": "11.3",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_27": {
+      "name": "Dog's Best Friend",
+      "description": "Gain a furry friend.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/2fe2ce2b2781502e2857e221550fcc12bd82fb7a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/f85b3830ffbd1ee503e10fccd84840e2f41ed1f6.jpg",
+      "hidden": false,
+      "percent": "21.6",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_28": {
+      "name": "Backroom Espionage",
+      "description": "Visit all the Secret Hideouts.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/980eb43bf77bf1b286ad3835a33ffae8ee04a1a7.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/3e27b8ab6e448af27eac18381200b446c8d2595b.jpg",
+      "hidden": false,
+      "percent": "20.7",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_29": {
+      "name": "Budding Mycologist",
+      "description": "Deal with the major Mold Incidents in Manhattan.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/38a9d7867d64341ee9c87799d926ba6fdfc8f7a0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/1030178d90f98b4c749cb6e795ee0bb3c852e0ab.jpg",
+      "hidden": false,
+      "percent": "32.6",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_30": {
+      "name": "Astral Adept",
+      "description": "Max-out any Aberrant Form.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/fc586c29012c39332d81227ac6e123cfebbef861.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/b4ceb934782f2cb3384f2bbb53a5f1c947f796c2.jpg",
+      "hidden": false,
+      "percent": "42.5",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_31": {
+      "name": "Field Control",
+      "description": "Reach level 5 in every Zone.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/e509bbac4e65a2cde430451234f7209de95f0f1c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/2c6215f7f21db6d20bc78ee5bb731ad6560d9261.jpg",
+      "hidden": false,
+      "percent": "40.0",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_32": {
+      "name": "Paranatural Craftsman",
+      "description": "Equip 3 Artifacts.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/55f4564669d5c3158b3cfd14adea68d7b083a12f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/c2d0065e4cbacf470f92273b9ceb34cf5b149718.jpg",
+      "hidden": false,
+      "percent": "56.3",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_33": {
+      "name": "Psychic Domination",
+      "description": "Command a Breaker enemy.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/a95233f63736f9831bacdbc64a0d4820c2a37ef4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/e6f78a030bc113d657f77cd2629ba1d7e3741301.jpg",
+      "hidden": false,
+      "percent": "16.0",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_34": {
+      "name": "Intense Precision ",
+      "description": "Keep Dominance active for 60 seconds.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/9108b99133816b6018833ad42ff387f1db4a8c26.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/10aa86c993358d2e0f26377273d3e2a02d624efe.jpg",
+      "hidden": false,
+      "percent": "11.6",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_35": {
+      "name": "Paranatural Agility ",
+      "description": "Perform 3 Perfect Dodges in less than 6 seconds.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/593fdd233c5f24173ed38277c58f57669a43bfb3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/d14fe2f38a9b48ea092fb3f716af4b726ca4ab2b.jpg",
+      "hidden": false,
+      "percent": "70.9",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_36": {
+      "name": "Love to Deep Dive",
+      "description": "Visit the Gap 3 times in less than 5 minutes.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/e70fc47b5ffb2784e0c523db09eba96f21600b5d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/21fb41b682b7764742ee41fcce8b1ae91eab33d8.jpg",
+      "hidden": true,
+      "percent": "34.9",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_37": {
+      "name": "SHÜM!",
+      "description": "Play a level in SHÜM!",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/94e5cf4171871dae76d7e3a2e07c8dc9e4aac029.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/19cbce3b8913f3dee06aa87980d722346f8386e6.jpg",
+      "hidden": false,
+      "percent": "55.8",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_38": {
+      "name": "Out of Uniform",
+      "description": "Equip an outfit item in every customization slot.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/68a6fb6a8c7393ce1f4beeafac08d25d14ca93d9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/c1b5580656b36534f7e1730fb885726536dc38de.jpg",
+      "hidden": false,
+      "percent": "50.9",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_39": {
+      "name": "Up to the Task",
+      "description": "Complete a World Feat.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/5edd52f315c65875cf3d17a2ac2360a6836b5bc6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/5badf3b4971c4a33b74828dff81521a9a496376d.jpg",
+      "hidden": false,
+      "percent": "78.7",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_40": {
+      "name": "FBC Recruit",
+      "description": "Complete an FBC Task.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/9303124dd9c05ee4431346c255d8a2f01aa9fe90.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/31124ab9ff05c20d69f1b5e0dcaa8458059998bd.jpg",
+      "hidden": false,
+      "percent": "21.1",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_41": {
+      "name": "Core Competency",
+      "description": "Obtain a Health Upgrade or Power Upgrade.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/e0a8d270547b693cf914a1dbe06208479ab240af.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/13881b3e9cfde105af740542d11a8f1733805597.jpg",
+      "hidden": false,
+      "percent": "75.3",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_42": {
+      "name": "Field Work",
+      "description": "Reach level 3 in any Zone.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/0b16788095adf21084c84f749b6f508ea733768d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/e2584ec02fd867a53ab9c4bf6a655686896cb8a2.jpg",
+      "hidden": false,
+      "percent": "80.7",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_43": {
+      "name": "Finalization Protocol",
+      "description": "Unlock a Combo Finisher.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/168eace4bed393d8fae942fec2ab0946eec25be8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/f1a76159ad8894aca09607d2a44bfd078a95f062.jpg",
+      "hidden": true,
+      "percent": "79.5",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_44": {
+      "name": "Paranatural Apprentice",
+      "description": "Craft an Artifact.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/b997f662ba00a0ba97b03d93edca10b48f38ecf1.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/2c153d400530e8add017ff07aba9a23e3d46ed47.jpg",
+      "hidden": false,
+      "percent": "66.1",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_45": {
+      "name": "Promising Recruit",
+      "description": "Unlock a Talent.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/7df02ac9f2283269fa206b18c79560e66cd0d5ec.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/c50dd739d6c5508f828151ab407efdd020872a49.jpg",
+      "hidden": false,
+      "percent": "83.1",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_46": {
+      "name": "Astral Construction",
+      "description": "Purchase an Aberrant Upgrade.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/4196ce76e63b6478639282c4bb416857f18e77a8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/cc40e37c5821ed38a4fc4e652ec7b630e18e89a5.jpg",
+      "hidden": false,
+      "percent": "86.6",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_47": {
+      "name": "Parautilitarian",
+      "description": "Obtain your first Combat Ability.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/f81c9c3c2745e5de351706762b75d99c38f5aae9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/390a41ca02b2fba28bb493853e4c079c99c338c7.jpg",
+      "hidden": true,
+      "percent": "89.1",
+      "group": "Base Game"
+    },
+    "NEW_ACHIEVEMENT_1_48": {
+      "name": "Assigned to Accept",
+      "description": "Obtain Aberrant.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/7d094eaa9e26a6caef0e24f2e896d12276102291.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3669870/f723c4ec94343c4f70a625104b0d4e1ca9bb0c29.jpg",
+      "hidden": true,
+      "percent": "97.3",
+      "group": "Base Game"
+    }
+  },
+  "platform": null,
+  "blacklist": [],
+  "uses_db": false
+}
