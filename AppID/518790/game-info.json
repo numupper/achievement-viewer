@@ -1,7 +1,7 @@
 {
   "appid": "518790",
   "name": "theHunter: Call of the Wild™",
-  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/518790/2e88f554f349e6846f7c049926d273586a4a6851/header_alt_assets_12.jpg?t=1796731229",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/518790/dcf3bd96b5c4cf14880ea628c8bcb57bd9511cfb/header_alt_assets_12_german.jpg?t=1796731229",
   "achievements": {
     "ach_001": {
       "name": "The Mile",
@@ -297,7 +297,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/518790/c2468b1b6fd5708561bb072fbc98fbb4edf316d0.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/518790/681ada512cb6a35cf31c9de2342abd856111d555.jpg",
       "hidden": false,
-      "percent": "26.0",
+      "percent": "26.1",
       "group": "Base Game"
     },
     "ach_035": {

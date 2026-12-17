@@ -9,7 +9,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/6f0314176c570dfbc06c0f532f59eca4420d09e6.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/274fd6954f0d679f86d4c706ae86df9b5277a727.jpg",
       "hidden": false,
-      "percent": "89.5",
+      "percent": "89.6",
       "group": "Base Game"
     },
     "FRAMED_ACHIEVEMENT": {
@@ -90,7 +90,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/73120b304431feb51c2e5ba6f9b466d9041d008e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/cdc11c720398507efafdc1b30f476a24e1d817ea.jpg",
       "hidden": true,
-      "percent": "45.1",
+      "percent": "45.2",
       "group": "Base Game"
     },
     "ROCK_OUT_ACHIEVEMENT": {
@@ -153,7 +153,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/06b2be761f6b3ed75ac477abea14ff464d705507.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/2e258555a842eecb2ae9116fa1958d139bdfb387.jpg",
       "hidden": false,
-      "percent": "72.0",
+      "percent": "72.1",
       "group": "Base Game"
     },
     "INSULAR_TELEKINESIS_ACHIEVEMENT": {
@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/223408d0cb77330cbfbb4b640014daeaff17f2ca.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/db406482323054c8d1347c1c0c09e6af662d7f8a.jpg",
       "hidden": false,
-      "percent": "56.5",
+      "percent": "56.6",
       "group": "Base Game"
     },
     "PSYCHIC_OCCUPATION_ACHIEVEMENT": {
@@ -180,7 +180,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/206b7a924719dd44fda81413e7c0febda30c80f4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/efaea92c873b6489aba7abb63288cc9b91dce738.jpg",
       "hidden": false,
-      "percent": "39.2",
+      "percent": "39.3",
       "group": "Base Game"
     },
     "RISING_THOUGHT_ACHIEVEMENT": {
@@ -306,7 +306,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/74d19e864269ffc772c5ac431d35fa989b6bd375.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/6aa97896f3185531d683335d52280dc7cd398df9.jpg",
       "hidden": false,
-      "percent": "36.3",
+      "percent": "36.4",
       "group": "Base Game"
     },
     "STAFF_SUPPORT_ACHIEVEMENT": {
@@ -396,7 +396,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/e5bda62eb34b6e9e43e07a4859e9d682f7684bf3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/803626fa24b62136328ad9c6f8cdff2a0d6a9a2d.jpg",
       "hidden": false,
-      "percent": "33.4",
+      "percent": "33.5",
       "group": "Base Game"
     },
     "THE_JOURNEY_OF_1000_MILES_ACHIEVEMENT": {
@@ -423,7 +423,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/3e2c73d19151d76b3a3bd5a837b00e104a8a9994.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/a7244e6b551aac8e812bd385b5438c97d1a4ac02.jpg",
       "hidden": false,
-      "percent": "39.4",
+      "percent": "39.5",
       "group": "Base Game"
     },
     "PUPPET_MASTER_ACHIEVEMENT": {

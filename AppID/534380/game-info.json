@@ -1,7 +1,7 @@
 {
   "appid": "534380",
   "name": "Dying Light 2 Stay Human: Reloaded Edition",
-  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/header.jpg?t=1796909649",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/header.jpg?t=1797517369",
   "achievements": {
     "ACH_1": {
       "name": "Into the Unknown",
@@ -36,7 +36,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/534380/80c0fe9030a80f34a761d719277af5f93d6d25cb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/534380/621a028235ba58c86ddc7b6adf9c6bd073f5f6eb.jpg",
       "hidden": false,
-      "percent": "61.2",
+      "percent": "61.1",
       "group": "Base Game"
     },
     "ACH_5": {
@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/534380/a546200a5d746c4a651fb6eb0541f910fa85248a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/534380/868808855638d6deed8d1623a7e8cf8a1782d49c.jpg",
       "hidden": true,
-      "percent": "57.4",
+      "percent": "57.3",
       "group": "Base Game"
     },
     "ACH_6": {
@@ -90,7 +90,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/534380/1672937fff7f3f038237e2b7fc366e69b19c2d09.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/534380/9c4d1581a4c14ab41820f3229397ef4f32633f9e.jpg",
       "hidden": true,
-      "percent": "37.8",
+      "percent": "37.7",
       "group": "Base Game"
     },
     "ACH_11": {
@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/534380/bc69e5a55448d3a02e0dc4ab0fb478c6e5831f9f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/534380/bc79f3472135038473dbf01e40c49e860b08688e.jpg",
       "hidden": true,
-      "percent": "36.3",
+      "percent": "36.2",
       "group": "Base Game"
     },
     "ACH_12": {
@@ -153,7 +153,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/534380/3274012f2c981b1c686138fd09767c044fa57202.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/534380/afea1c608c95e78c58ce101b50470167847073b4.jpg",
       "hidden": false,
-      "percent": "10.8",
+      "percent": "10.7",
       "group": "Base Game"
     },
     "ACH_18": {
@@ -162,7 +162,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/534380/79e6d776fce9f5fddd7ac8f912b289b16dc7043a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/534380/fc7824e3a653beca7155881ecb2facc2716c0baa.jpg",
       "hidden": false,
-      "percent": "74.9",
+      "percent": "74.8",
       "group": "Base Game"
     },
     "ACH_19": {
@@ -261,7 +261,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/534380/14688f86798af89f9f67c791f635f16cb28f1edd.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/534380/72cecf92fbe5e17e68b0c4181fffee1f27f361a0.jpg",
       "hidden": false,
-      "percent": "3.2",
+      "percent": "3.1",
       "group": "Base Game"
     },
     "ACH_30": {
@@ -333,7 +333,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/534380/d86f3cf88d1314beffd4b3012a3a090b6d2a22a5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/534380/2f7b29dff3d93bfc92c30fc6c74819b27ec61362.jpg",
       "hidden": false,
-      "percent": "78.8",
+      "percent": "78.9",
       "group": "Base Game"
     },
     "ACH_38": {

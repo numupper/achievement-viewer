@@ -153,7 +153,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1715130/ee448a28fe599596f3328d9e972a626fd69c34f9.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1715130/80ccf11e6597a17b99b54b6bb7cef0abae919a03.jpg",
       "hidden": false,
-      "percent": "31.5",
+      "percent": "31.4",
       "group": "Base Game"
     },
     "AchEvt_DeltaActOne": {
@@ -216,7 +216,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1715130/1165e04bd871ee6ce27d89efdf60743c47de6086.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1715130/a2fe347eb5e784e8e0a90a91836a44d24a3d140a.jpg",
       "hidden": false,
-      "percent": "37.5",
+      "percent": "37.4",
       "group": "Base Game"
     },
     "AchEvt_PerfectSoldier": {
@@ -225,7 +225,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1715130/bad5aa4cc25d6195425ea9818efc68e74a4343ce.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1715130/89d004a081a0ad0cbb7c72ed485f16027e60eea6.jpg",
       "hidden": false,
-      "percent": "20.1",
+      "percent": "20.0",
       "group": "Base Game"
     },
     "AchEvt_NoFlyZone": {
@@ -261,7 +261,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1715130/1e171092f2d215ff90a6b3a59d9f19bf62f7ef4d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1715130/58863a789ecf8dfb39dae042d1413a688a9f2f52.jpg",
       "hidden": false,
-      "percent": "47.0",
+      "percent": "46.9",
       "group": "Base Game"
     },
     "AchEvt_TeamRaptor": {
@@ -279,7 +279,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1715130/ffaf7c8504fb58d4edfe3375190aa5c92bfee6fd.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1715130/832d3cd8402bd6a1386485e35618a0b01b9e2b96.jpg",
       "hidden": true,
-      "percent": "29.6",
+      "percent": "29.5",
       "group": "Base Game"
     },
     "AchEvt_WeaponsMaster": {
@@ -288,7 +288,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1715130/e7ce8e6bc2bddfe6248d1e7ab839cc1aa6ff8c55.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1715130/f81d59133e15be609531767d8f6ebedd6dcc7fd8.jpg",
       "hidden": true,
-      "percent": "31.8",
+      "percent": "31.7",
       "group": "Base Game"
     },
     "AchEvt_EveryOccasion": {
@@ -333,7 +333,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1715130/30116214fde52123360a6bc82c1d9c2dd898922b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1715130/d035f30dd8e2d453fec7d1ea9a909ad010fd381c.jpg",
       "hidden": true,
-      "percent": "9.0",
+      "percent": "8.9",
       "group": "Base Game"
     },
     "AchEvt_Zoology": {
@@ -342,7 +342,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1715130/0c0598a6c2821b4d564afaf3cac6b61f3f426ef1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1715130/269acfe935e1d68538ead0fc3bdaf921dc26675a.jpg",
       "hidden": true,
-      "percent": "29.6",
+      "percent": "29.5",
       "group": "Base Game"
     },
     "AchEvt_KeenObserver": {

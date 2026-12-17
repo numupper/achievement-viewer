@@ -135,7 +135,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/1599ef00d2de8e67019d18d49e0c01d7c17e7683.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/6fc5eba2af286babaad25357e4c6e891d0509d09.jpg",
       "hidden": false,
-      "percent": "12.7",
+      "percent": "12.6",
       "group": "Base Game"
     },
     "TreasureHunter": {
@@ -873,7 +873,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/fbc2de6727f4c236a93f97ad662d2c8878f9a890.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/c2d7d01478b50a65ca7f89634e8e4c0421692b7c.jpg",
       "hidden": true,
-      "percent": "7.5",
+      "percent": "7.4",
       "group": "Base Game"
     },
     "MoonlitKnight": {
