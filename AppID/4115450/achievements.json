@@ -170,8 +170,8 @@
     "earned_time": 1797156876
   },
   "ACH_043": {
-    "earned": false,
-    "earned_time": 0,
+    "earned": true,
+    "earned_time": 1797518473,
     "max_progress": 10,
     "progress": 9
   },
@@ -182,10 +182,10 @@
     "progress": 9
   },
   "ACH_045": {
-    "earned": false,
-    "earned_time": 0,
+    "earned": true,
+    "earned_time": 1797518473,
     "max_progress": 10,
-    "progress": 8
+    "progress": 9
   },
   "ACH_046": {
     "earned": true,
@@ -198,8 +198,8 @@
     "progress": 9
   },
   "ACH_048": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1797497472
   },
   "ACH_049": {
     "earned": true,
@@ -218,40 +218,40 @@
     "earned_time": 1793900020
   },
   "ACH_053": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1797502371
   },
   "ACH_054": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1797502149
   },
   "ACH_055": {
     "earned": true,
     "earned_time": 1794159340
   },
   "ACH_056": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1797501272
   },
   "ACH_057": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1797501007
   },
   "ACH_058": {
     "earned": true,
     "earned_time": 1795625170
   },
   "ACH_059": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1797499062
   },
   "ACH_060": {
     "earned": true,
     "earned_time": 1796580681
   },
   "ACH_061": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1797498857
   },
   "ACH_062": {
     "earned": true,
@@ -262,15 +262,15 @@
     "earned_time": 1797171143
   },
   "ACH_064": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1797498376
   },
   "ACH_065": {
     "earned": true,
     "earned_time": 1795624985
   },
   "ACH_066": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1797518473
   }
 }
