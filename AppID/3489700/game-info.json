@@ -9,7 +9,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3489700/6b4a48027864e62ff22d12d5ef19e8b3a77af21c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3489700/df1f2aee5b6e5281b515226d1d1f634a91494d82.jpg",
       "hidden": false,
-      "percent": "8.3",
+      "percent": "8.4",
       "group": "Base Game"
     },
     "02_Activate_FirstCamp": {
@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3489700/238fc74430ec56675cfc291a43723d3c23d2704b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3489700/4273a5161072272d70adb98a55ae3edc657cbbbd.jpg",
       "hidden": true,
-      "percent": "38.0",
+      "percent": "38.1",
       "group": "Base Game"
     },
     "12_CompleteLevel_AbyssLabor": {
@@ -153,7 +153,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3489700/c45187c9c145188f222fd97b9ec2f13790cfea20.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3489700/33e3c7204110210c1bff5fa496d6d02fbd1baa2b.jpg",
       "hidden": true,
-      "percent": "21.9",
+      "percent": "22.0",
       "group": "Base Game"
     },
     "18_Ending_LostMemory": {
@@ -198,7 +198,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3489700/7133085f0facf0a389531773fdd4fc5b41ab6b81.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3489700/046f3dece50939998e49450193f076c652e6a09f.jpg",
       "hidden": false,
-      "percent": "37.3",
+      "percent": "37.4",
       "group": "Base Game"
     },
     "23_Album_AllFish": {
@@ -216,7 +216,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3489700/7d021ab4a8013a58caf864f576e102127139d1ef.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3489700/7fb75b92309d6d43ca00a96ee8e6f2ad28283763.jpg",
       "hidden": false,
-      "percent": "29.5",
+      "percent": "29.6",
       "group": "Base Game"
     },
     "25_KillCharacter_AllNative": {
@@ -270,7 +270,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3489700/43fcddb38a4508ececdacf4df90342065aaf87ef.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3489700/371f6cb3ffbe6b45caa681bdb7cd1bf09bbfe337.jpg",
       "hidden": false,
-      "percent": "27.9",
+      "percent": "28.0",
       "group": "Base Game"
     },
     "31_BetaMaxUpgrade": {
@@ -315,7 +315,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3489700/5ab77cd41fcfeb55fe20d1419d6576d7e9e0dca4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3489700/011bc02b3ccee12bd3d60774de7ed02915ca6a5b.jpg",
       "hidden": true,
-      "percent": "36.4",
+      "percent": "36.5",
       "group": "Base Game"
     },
     "36_JustEvade": {
