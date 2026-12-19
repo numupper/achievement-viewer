@@ -54,7 +54,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/396900/d95e894ba70d0507d320a132442d917b74c84d6f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/396900/563c6151f2151cb198f2b88299d67386fdb98325.jpg",
       "hidden": false,
-      "percent": "1.0",
+      "percent": "1.1",
       "group": "Base Game"
     },
     "ACH_FINISHEDRACE1ST": {
@@ -144,7 +144,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/396900/c381f7b72529aa6551f41aa0c75a63da3507efa7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/396900/de245dca1e8352217f5dd0cdf56393f933d36f66.jpg",
       "hidden": false,
-      "percent": "11.2",
+      "percent": "11.3",
       "group": "Base Game"
     },
     "ACH_KILLSTREAK3": {

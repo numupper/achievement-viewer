@@ -27,7 +27,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3489700/3069db9059a93f10fbdac20083b22da657f09686.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3489700/437995cc4b176fafcabae7c15d9d1c47495f15bc.jpg",
       "hidden": true,
-      "percent": "80.7",
+      "percent": "80.6",
       "group": "Base Game"
     },
     "04_KillCharacter_GrubShooter": {
@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3489700/c7def2d6ec8cd4511142d4bc3ce7d7612a1f6e5a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3489700/cd3d7925fbe3d3f521ce7b185aa35b26745adf61.jpg",
       "hidden": true,
-      "percent": "69.1",
+      "percent": "69.0",
       "group": "Base Game"
     },
     "06_KillCharacter_Brute": {
@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3489700/af5d5562f130eb33f25393ab9330f42017dc53a8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3489700/b773b9b6b9a4e745eb922b01e16d9b9fd8ca696c.jpg",
       "hidden": true,
-      "percent": "60.2",
+      "percent": "60.1",
       "group": "Base Game"
     },
     "08_KillCharacter_Stalker_Kill": {
@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3489700/44ca6fde5ba71e75697a6f47c400335472f40728.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3489700/f85d4cc8f54baece3d7087555a41d5212fa08b11.jpg",
       "hidden": true,
-      "percent": "54.4",
+      "percent": "54.3",
       "group": "Base Game"
     },
     "09_KillCharacter_Juggernaut_Kill": {
@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3489700/238fc74430ec56675cfc291a43723d3c23d2704b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3489700/4273a5161072272d70adb98a55ae3edc657cbbbd.jpg",
       "hidden": true,
-      "percent": "38.1",
+      "percent": "38.0",
       "group": "Base Game"
     },
     "12_CompleteLevel_AbyssLabor": {
@@ -315,7 +315,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3489700/5ab77cd41fcfeb55fe20d1419d6576d7e9e0dca4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3489700/011bc02b3ccee12bd3d60774de7ed02915ca6a5b.jpg",
       "hidden": true,
-      "percent": "36.5",
+      "percent": "36.4",
       "group": "Base Game"
     },
     "36_JustEvade": {

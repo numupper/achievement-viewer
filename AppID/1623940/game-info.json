@@ -135,7 +135,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623940/f47c2d88afbc696d5800dc09a928e57d8cd007d3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623940/983f668632754ceca5c28f41d6eeacb9d1377d32.jpg",
       "hidden": false,
-      "percent": "7.1",
+      "percent": "7.0",
       "group": "Base Game"
     },
     "BREWEDPOTION": {
@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623940/96ea0205c9e7d2d546888ba62a90befd0ab48c11.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623940/93056ff2594e7c6042411481fc8de8f173504ff9.jpg",
       "hidden": false,
-      "percent": "56.1",
+      "percent": "56.0",
       "group": "Base Game"
     },
     "FINDTRICKSTERFIG": {
@@ -252,7 +252,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623940/01bf462682322210c4bd98820d4d1a18f14f3d98.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623940/34d5bd36f6f14bd8f000b63191927b5acd10d481.jpg",
       "hidden": false,
-      "percent": "43.9",
+      "percent": "43.8",
       "group": "Base Game"
     },
     "IRONMAN": {
@@ -270,7 +270,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623940/d61d170ec41ff3d062ba63cde81ecc257e41ecc4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623940/0f695cd892eb09db998c2646250a05fdde33e1f2.jpg",
       "hidden": true,
-      "percent": "44.6",
+      "percent": "44.5",
       "group": "Base Game"
     }
   },
