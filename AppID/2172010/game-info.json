@@ -18,7 +18,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/af07b263a6f81bb2b4e86464ff67a88e61012ed8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
       "hidden": false,
-      "percent": "39.4",
+      "percent": "39.3",
       "group": "Base Game"
     },
     "TRP_TALETWO": {
@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/4413fe239e8491bbf1c4955cc03186e28c3e50b6.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
       "hidden": true,
-      "percent": "50.5",
+      "percent": "50.4",
       "group": "Base Game"
     },
     "TRP_SAW": {
@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/4413fe239e8491bbf1c4955cc03186e28c3e50b6.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
       "hidden": true,
-      "percent": "42.6",
+      "percent": "42.5",
       "group": "Base Game"
     },
     "TRP_BLACKWOOD": {
@@ -198,7 +198,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/af07b263a6f81bb2b4e86464ff67a88e61012ed8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2172010/0ed31e58a17be65d1beffbdafad3a8132cab97c0.jpg",
       "hidden": false,
-      "percent": "53.1",
+      "percent": "53.0",
       "group": "Base Game"
     },
     "TRP_LASTYEAR": {

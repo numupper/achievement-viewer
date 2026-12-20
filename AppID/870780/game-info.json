@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/7089cd9389ee6daea1c31994318cfe3d0e19401e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/c0dd89a9663364fd32f0712b369355242f95cee2.jpg",
       "hidden": true,
-      "percent": "64.1",
+      "percent": "64.0",
       "group": "Base Game"
     },
     "LOCK_DOWN_WITH_YOUR_SOCKS_ON_ACHIEVEMENT": {
@@ -81,7 +81,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/3c8769de243a101bf997461019200f004985c7df.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/ad48f7bfedd991a6e78b69854ce860ecc43b5673.jpg",
       "hidden": true,
-      "percent": "52.1",
+      "percent": "52.0",
       "group": "Base Game"
     },
     "MARSHALL_MARSHALL_MARSHALL_ACHIEVEMENT": {
@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/fa05385239a161c271514aebcdc9dab5b467e369.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/c7f3fcd969edb28fa69749d1ba3a7f344785372e.jpg",
       "hidden": true,
-      "percent": "41.4",
+      "percent": "41.3",
       "group": "Base Game"
     },
     "BROTHERS_KEEPER_ACHIEVEMENT": {
@@ -108,7 +108,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/2b8ea5bf79210b242c5bd0dc4a07cda5ff342599.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/8ff309dacbf7672372c5e0b35fc01e9518845b3d.jpg",
       "hidden": true,
-      "percent": "38.2",
+      "percent": "38.1",
       "group": "Base Game"
     },
     "ORDINARY_WORLD_ACHIEVEMENT": {
@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/239b456c801228c51ff1e7a30fcc948571c125cc.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/ba0e3ae63b2e0d8f7e28a204220481eed24349fe.jpg",
       "hidden": true,
-      "percent": "31.3",
+      "percent": "31.2",
       "group": "Base Game"
     },
     "LARGE_HEDRON_COLLIDER_ACHIEVEMENT": {
@@ -135,7 +135,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/8a19ccde6c938413d23b3b620313be0bffa3abfd.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/61a68833c00a2cc440418f6dd69dffa7edd7a856.jpg",
       "hidden": true,
-      "percent": "30.4",
+      "percent": "30.3",
       "group": "Base Game"
     },
     "WAKE_ACHIEVEMENT": {
@@ -162,7 +162,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/6fb95d49dc9c6447f27533ffa8d0327c0a4d7ce9.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/66d4044c543f12727c5c85e88e51dff14b963c2b.jpg",
       "hidden": false,
-      "percent": "42.7",
+      "percent": "42.6",
       "group": "Base Game"
     },
     "SHIFTING_POSITIONS_ACHIEVEMENT": {
@@ -189,7 +189,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/c6d5576f0d116ef2872cc70837b9285f9097acce.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/925dee7d8c6a7132b54764c526a90c444192a7e0.jpg",
       "hidden": false,
-      "percent": "38.4",
+      "percent": "38.3",
       "group": "Base Game"
     },
     "URBAN_SPELUNKER_ACHIEVEMENT": {
@@ -225,7 +225,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/c3349ccd10a1c1d08a50424d49601030ddc4831d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/048392285bd7034e7c67ec276f22ab89d98315a5.jpg",
       "hidden": true,
-      "percent": "16.4",
+      "percent": "16.3",
       "group": "Base Game"
     },
     "TAKING_THE_HISS_ACHIEVEMENT": {
@@ -333,7 +333,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/229b7695a24522eb3396a3bdcb5d6ab36693d0b2.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/97ebc99ce8baaa99dc660c0b77db21a723f0290b.jpg",
       "hidden": false,
-      "percent": "41.5",
+      "percent": "41.4",
       "group": "Base Game"
     },
     "HISSTERICAL_ACHIEVEMENT": {
@@ -378,7 +378,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/a82e73bbe3faa171c43aa3f5a3b4e3790aa1c6a0.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/5d63b0eb3ca1b98395a3a88cc4f95ab5a7a382bc.jpg",
       "hidden": false,
-      "percent": "58.5",
+      "percent": "58.4",
       "group": "Base Game"
     },
     "BUREAU_BUDDY_ACHIEVEMENT": {
@@ -414,7 +414,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/bed4afbc2bfa42c651da9064d75f3301b1ec2563.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/2e49d0a9b9f88f642ed8f6435708800e41c169d2.jpg",
       "hidden": false,
-      "percent": "47.4",
+      "percent": "47.3",
       "group": "Base Game"
     },
     "ONE_STEP_ACHIEVEMENT": {
@@ -432,7 +432,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/ec75519b652905a29dbd48dc17fdc335b4e52b20.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/547fe74a02f597029a441277659a74825b48e56d.jpg",
       "hidden": false,
-      "percent": "36.0",
+      "percent": "35.9",
       "group": "Base Game"
     },
     "INTERCEPT_TRAJECTORY_ACHIEVEMENT": {
@@ -459,7 +459,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/5c2be1b88a62648fb8201d5fb1be1411069e8799.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/9d8ce5eeeae11006fdcb887e51aba32216f1286e.jpg",
       "hidden": false,
-      "percent": "45.3",
+      "percent": "45.2",
       "group": "Base Game"
     },
     "TRIAL_LEWOUS_ACHIEVEMENT": {
@@ -468,7 +468,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/2a5e2a6f6be2d4138d6dbeb97d61f6e64300dc6b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/8ff1c1ad6bde8b8f2a1114f79b67248c3c0474c3.jpg",
       "hidden": false,
-      "percent": "23.1",
+      "percent": "23.0",
       "group": "Base Game"
     },
     "FIRST_CLASS_DIRECTOR_ACHIEVEMENT": {
@@ -486,7 +486,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/db60dd12d4d7f7b4ec464e7532dbce9850570fe4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/1d7d617f115e69dd46ecdd987f28462894c4e8a5.jpg",
       "hidden": false,
-      "percent": "33.3",
+      "percent": "33.2",
       "group": "Base Game"
     },
     "PROBLEM_SOLVER_ACHIEVEMENT": {
@@ -576,7 +576,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/7946c94e6b877284f30909fcb82c5571a128b04c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/bb3ea8510acc9d4a1ce2e6b35615c8b8c76d2fc4.jpg",
       "hidden": false,
-      "percent": "19.6",
+      "percent": "19.5",
       "group": "Base Game"
     },
     "DLC2_LORE_ACHIEVEMENT": {

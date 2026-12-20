@@ -90,7 +90,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/482400/7766287ee4f4025ad11dc5c2475634f2cf40167a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/482400/69cc16a167db28cfcbd06e2592d4175de54b03c3.jpg",
       "hidden": true,
-      "percent": "18.3",
+      "percent": "18.4",
       "group": "Base Game"
     },
     "StartReactorCountdown": {
@@ -387,7 +387,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/482400/1508f9c452859112c0732fb0491e5250a50eea62.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/482400/69cc16a167db28cfcbd06e2592d4175de54b03c3.jpg",
       "hidden": false,
-      "percent": "14.6",
+      "percent": "14.7",
       "group": "Base Game"
     },
     "CollectWrench": {

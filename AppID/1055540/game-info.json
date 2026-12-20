@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1055540/4bbe1630aac92a82eb5ea1e0f1eeec8e0022da4f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1055540/ed9e1b7fbd63e41598eb1f0547abe0f5664b2732.jpg",
       "hidden": false,
-      "percent": "60.0",
+      "percent": "59.9",
       "group": "Base Game"
     },
     "FastBoat": {
@@ -108,7 +108,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1055540/3d23c7960912a92814001cf359d28b5269c4db78.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1055540/c0e23adc3b2d7fdb12e05dfe0ed8456623a5b969.jpg",
       "hidden": true,
-      "percent": "13.5",
+      "percent": "13.6",
       "group": "Base Game"
     }
   },

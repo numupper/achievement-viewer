@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/63934ddbb8e5b73b197961a43a12b39c76bd7f26.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/89aac935e8ee251b7b1f17926808ed395a13cdbe.jpg",
       "hidden": false,
-      "percent": "64.9",
+      "percent": "65.0",
       "group": "Base Game"
     },
     "TROPHY_NAME_JOURNAL_ENTRY_ALL": {
@@ -162,7 +162,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/b04c13978730c86fa4a3ee968e6dc40c32972eda.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/d4a17d11bf44bda4ad896bfbeeeeef9cd5831b05.jpg",
       "hidden": false,
-      "percent": "66.2",
+      "percent": "66.3",
       "group": "Base Game"
     },
     "TROPHY_NAME_STEALTH_KILL_HIGH": {
@@ -432,7 +432,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/89b81df524563706bd5587d588c1ca95aa7edd51.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/4204f86a6338335dc3640949514c2e58d371332e.jpg",
       "hidden": true,
-      "percent": "41.1",
+      "percent": "41.2",
       "group": "Base Game"
     },
     "TROPHY_NAME_SULLY_PHOTO": {

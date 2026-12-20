@@ -27,7 +27,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/f4b196191a710ba3a7b9f9a702da2b86a51d610f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": true,
-      "percent": "64.4",
+      "percent": "64.3",
       "group": "Base Game"
     },
     "TROPHY_MISSION_DARK_ELF": {
@@ -54,7 +54,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/fc44e38a3909ba4ee00c4d1e432c97694b35e835.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": true,
-      "percent": "50.7",
+      "percent": "50.6",
       "group": "Base Game"
     },
     "TROPHY_MISSION_WIND_MEMORIES": {
@@ -207,7 +207,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/962b3e86aa0356ac53b0d4478abb298aafe2d572.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": false,
-      "percent": "41.9",
+      "percent": "41.8",
       "group": "Base Game"
     },
     "TROPHY_DEFEAT_USAB": {
@@ -216,7 +216,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/3e8ca6665bb7587f698ca308dab7e486a8b1094a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": true,
-      "percent": "78.8",
+      "percent": "78.7",
       "group": "Base Game"
     },
     "TROPHY_DEFEAT_UTON": {
@@ -270,7 +270,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/1fd9ef8bcb8bb501f8b19f2716d8a06663cfea9c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": false,
-      "percent": "21.1",
+      "percent": "21.0",
       "group": "Base Game"
     },
     "TROPHY_UNLOCK_ALL_JOB_BONUS": {
@@ -306,7 +306,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/e2479ff14bdf5435a1a8055d048665c14b7285ef.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": true,
-      "percent": "12.1",
+      "percent": "12.0",
       "group": "Base Game"
     },
     "TROPHY_UNLOCKED_ADVANCED_JOB": {
@@ -351,7 +351,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/9256ff27393fd2eb3ac9ec760c1ef0744e66ef47.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": true,
-      "percent": "29.0",
+      "percent": "28.9",
       "group": "Base Game"
     },
     "TROPHY_UNLOCKED_ASSASSIN": {
@@ -450,7 +450,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/d996e9ecf002eb4f38107d19afe604c3a10f8d2b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": false,
-      "percent": "17.3",
+      "percent": "17.2",
       "group": "Base Game"
     },
     "TROPHY_DLC1_CLEAR_TRIALS_OF_THE_DRAGON_KING": {
@@ -666,7 +666,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/524a6e80eca5a0eba2bf423d6c70341cbde4e0dd.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": false,
-      "percent": "26.3",
+      "percent": "26.2",
       "group": "Base Game"
     },
     "TROPHY_DLC3_UNLOCKED_GAMBLER": {
@@ -747,7 +747,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/e401ea5317240222a7beecd8ec519405abf7f9cf.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": true,
-      "percent": "6.6",
+      "percent": "6.5",
       "group": "Base Game"
     }
   },

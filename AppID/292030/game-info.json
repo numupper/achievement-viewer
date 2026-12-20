@@ -216,7 +216,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/292030/76e5ab1da1c29adf03f4bafe14f1dc098bd3ecc7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/292030/5c617bc94010e4bb7d23eb0db50108a5f2cf233e.jpg",
       "hidden": false,
-      "percent": "51.1",
+      "percent": "51.2",
       "group": "Base Game"
     },
     "TRIPLE_THREAT": {
@@ -225,7 +225,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/292030/2f1359c55f3ead5c6cfcc7ad19d4ffad4b583680.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/292030/a597bfce83b9a58db9a1cd93cf11568c8e279d51.jpg",
       "hidden": true,
-      "percent": "31.6",
+      "percent": "31.7",
       "group": "Base Game"
     },
     "BRAWLER": {
@@ -279,7 +279,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/292030/7259b0914d17ab810cf8d328bde32fee451274af.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/292030/9e93a5012fa1c520d934f5f4836985291284646a.jpg",
       "hidden": false,
-      "percent": "24.6",
+      "percent": "24.7",
       "group": "Base Game"
     },
     "PEST_CONTROL": {
@@ -315,7 +315,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/292030/cc738e3d91875361de309e67d887dab9dd684851.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/292030/47c15cc475e18c34d369d531a9abfb6bfbd99cc1.jpg",
       "hidden": false,
-      "percent": "45.0",
+      "percent": "45.1",
       "group": "Base Game"
     },
     "BOMBARDIER": {
@@ -333,7 +333,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/292030/ac3230e2cf5420c9aec901bab804f59b55421f88.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/292030/c832391d5119195c559a5018c74e709ede2ed1e9.jpg",
       "hidden": false,
-      "percent": "40.2",
+      "percent": "40.3",
       "group": "Base Game"
     },
     "ARMED_AND_DANGEROUS": {

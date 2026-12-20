@@ -234,7 +234,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1715130/c68fc8be886015d3c917ade0d2aa72c0b1d06ae6.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1715130/8ca6f92eeb20aebcbfbc1e5d6e3918f718158b39.jpg",
       "hidden": true,
-      "percent": "36.2",
+      "percent": "36.3",
       "group": "Base Game"
     },
     "AchEvt_BusterOfTanks": {
@@ -360,7 +360,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1715130/32ada1fa3488048a58eb06a05f54ed2e3acb598e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1715130/f26e09c304bea3fa92a591c9e9c8fa4ea3dae1c2.jpg",
       "hidden": true,
-      "percent": "6.6",
+      "percent": "6.7",
       "group": "Base Game"
     }
   },
