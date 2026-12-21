@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/08964daabb218a569bcb3360fdf0436f15447177.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/54fe6d3cebf0e70045d99f98ede527993d864408.jpg",
       "hidden": false,
-      "percent": "36.2",
+      "percent": "36.1",
       "group": "Base Game"
     },
     "GOTHS_VICTORY": {
@@ -144,7 +144,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/b738f8a9a1821e6327aa1589c1d7a08b5b6c638c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/3e9a6ae29375a7400c5dd807663931a0b9d41c13.jpg",
       "hidden": false,
-      "percent": "23.0",
+      "percent": "22.9",
       "group": "Base Game"
     },
     "JAPANESE_VICTORY": {
@@ -153,7 +153,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/e10dd70262588bf57ad11aa5549972190765e66d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/8672d7b10bb9f36d34d32c2829e75105aa62c0ec.jpg",
       "hidden": false,
-      "percent": "23.6",
+      "percent": "23.5",
       "group": "Base Game"
     },
     "KHMER_VICTORY": {
@@ -288,7 +288,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/9e44a69717e70e75f43b9a03e76929f75a07398c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/41d3dee6d445a44f53fdca0c1c174c8ca13ff44f.jpg",
       "hidden": false,
-      "percent": "24.6",
+      "percent": "24.5",
       "group": "Base Game"
     },
     "VIETNAMESE_VICTORY": {
@@ -1215,7 +1215,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/5f1f5d593f36b99f4993998df109ce5ce1c563e5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/936da45bf3f047d172cff63c930672b63a22935d.jpg",
       "hidden": false,
-      "percent": "8.6",
+      "percent": "8.5",
       "group": "Base Game"
     },
     "ACHIEVEMENT_EASY_AI": {
@@ -1467,7 +1467,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/6a8f80f5f6b835263fb7e7f327229ba807060f08.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/2950c7be6cbeee255ae13869ef870bce38f1b15a.jpg",
       "hidden": false,
-      "percent": "3.7",
+      "percent": "3.8",
       "group": "Dawn of the Dukes"
     },
     "ACHIEVEMENT_MALEVOLENT_MARAUDER": {
@@ -1782,7 +1782,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/c155614dc9822b4e94c85d42857db3c7e530c8ae.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/c3b3cc4956b5255219c09f5da88d2d0c837e3eb7.jpg",
       "hidden": false,
-      "percent": "55.4",
+      "percent": "55.5",
       "group": "Base Game"
     },
     "ACHIEVEMENT_BULL_MARKET": {
@@ -1809,7 +1809,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/f7dc89b048533a4c4e61974e26928a4024a0fcca.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/41031701964e7ae0c5a8f9b17410a88b9fcaabd0.jpg",
       "hidden": false,
-      "percent": "53.0",
+      "percent": "53.1",
       "group": "Base Game"
     },
     "ACHIEVEMENT_CAMPAIGN_SUMERIANS_COMPLETED": {
@@ -1980,7 +1980,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/c22c8bf01db92c05a2f430e00e2881a6822fd3d4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/3ce5844207e086f290b59a90caa102c3f7646992.jpg",
       "hidden": false,
-      "percent": "16.2",
+      "percent": "16.1",
       "group": "Return of Rome"
     },
     "POMPEII_HITTITE_VICTORY": {
@@ -2007,7 +2007,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/5fed1f8d72f7a5ee27bfdcde542911aa20997b83.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/a8a98dd9119352a41a0b488d93a876ca52c9796d.jpg",
       "hidden": false,
-      "percent": "20.1",
+      "percent": "20.0",
       "group": "Return of Rome"
     },
     "POMPEII_MINOAN_VICTORY": {
@@ -2043,7 +2043,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/cb57ee1cf8bfac78ede6e82f064d735dc5d5a7ee.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/6c666eba30584a9ec093d06983ab13c08dfa784f.jpg",
       "hidden": false,
-      "percent": "6.5",
+      "percent": "6.4",
       "group": "Return of Rome"
     },
     "POMPEII_ROMAN_VICTORY": {
@@ -2052,7 +2052,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/582d2198da3b08d3c4fdb673042746c7ea06f2c0.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/b352418d975e1b8fb20ffbc71dd3a63a33c0d538.jpg",
       "hidden": false,
-      "percent": "29.0",
+      "percent": "28.9",
       "group": "Return of Rome"
     },
     "POMPEII_SHANG_VICTORY": {
@@ -2196,7 +2196,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/62da816e63711e65db8f962ff7144054df16eb9e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/5f874332721902a72b664d88b1ed1cf17c8ba882.jpg",
       "hidden": false,
-      "percent": "27.4",
+      "percent": "27.3",
       "group": "The Mountain Royals"
     },
     "ACHIEVEMENT_NO_GUNS": {
@@ -2430,7 +2430,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/f5c2076f60afb1e952e9970b2ffb00eb706c4b80.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/1151735a2a3e2e3ad4e4a01f28a3a4587c61fc40.jpg",
       "hidden": false,
-      "percent": "31.3",
+      "percent": "31.2",
       "group": "Victors and Vanquished"
     },
     "ACHIEVEMENT_FASTER_THAN_A_SPEEDING_CANNONBALL": {
@@ -2574,7 +2574,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/7c6c632ede58ef8d1f38c527ea3d2e4f76f5b545.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/44528a86a29a0c01ef3942345abce180e8c01b30.jpg",
       "hidden": false,
-      "percent": "11.5",
+      "percent": "11.4",
       "group": "Chronicles: Battle for Greece"
     },
     "ACHIEVEMENT_THUNDERING_ZEUS": {
@@ -2655,7 +2655,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/40d29d3cf72714d95cbd49ac245cdac246ecf7b1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/e00fee7eae1fe9e2ccba9e7304d753d6660ec3fe.jpg",
       "hidden": false,
-      "percent": "11.7",
+      "percent": "11.6",
       "group": "Chronicles: Battle for Greece"
     },
     "ACHIEVEMENT_BY_AHURAMAZDAS_GRACE": {
@@ -2682,7 +2682,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/eb2d749ff14cfafa6b0607570e54a6779e32d8a7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/d7f73cd31eb0b189cb4067c1b7c12b63af35698c.jpg",
       "hidden": false,
-      "percent": "31.8",
+      "percent": "31.7",
       "group": "Chronicles: Battle for Greece"
     },
     "ACHAEMENIDS_VICTORY": {
@@ -2691,7 +2691,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/d1929357635b3239e458d9a6043d118c5f0e7654.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/a12399d27ce57a844318eac77136812f401d1b1d.jpg",
       "hidden": false,
-      "percent": "46.5",
+      "percent": "46.4",
       "group": "Chronicles: Battle for Greece"
     },
     "ATHENIANS_VICTORY": {
@@ -2718,7 +2718,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/4bc7e5c3379181e146f6191b1d8769cccfecc599.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/73dccb14760f8b73b943a5e8b1c115f0a0c746fb.jpg",
       "hidden": false,
-      "percent": "14.1",
+      "percent": "14.0",
       "group": "Victors and Vanquished"
     },
     "WEI_VICTORY": {
@@ -2826,7 +2826,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/5c18e4be9234b155317408acd2c8a3023d7fa087.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/89d4a82d27edf65ebb1f278cad408b4cc3b92335.jpg",
       "hidden": false,
-      "percent": "10.4",
+      "percent": "10.5",
       "group": "The Three Kingdoms"
     },
     "ACHIEVEMENT_THE_TIGER_OF_JIANGDONG": {
@@ -2862,7 +2862,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/bf93020b5ed774beca7fd75912f2d24afd1a9323.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/d5fd53366735490028ea572e8202c3310ed3ceb9.jpg",
       "hidden": false,
-      "percent": "12.2",
+      "percent": "12.3",
       "group": "The Three Kingdoms"
     },
     "ACHIEVEMENT_SHUING_ENEMIES": {
@@ -2880,7 +2880,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/ea2b4358a28e0029f574ea00d27511dd285005d6.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/3a15cc0872628368dd71d18c15bc50bcfbd9cff3.jpg",
       "hidden": false,
-      "percent": "25.9",
+      "percent": "26.0",
       "group": "The Three Kingdoms"
     },
     "ACHIEVEMENT_WEI_MARCH_ON_OUR_STOMACHS": {
@@ -2934,7 +2934,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/cc5a679dc8c2669c49a8c123e91cdfb819e0bb53.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/4067f9433903a6be01d9e5aeb37f73b192147400.jpg",
       "hidden": false,
-      "percent": "72.1",
+      "percent": "72.0",
       "group": "The Three Kingdoms"
     },
     "ACHIEVEMENT_IM_ON_FIRE": {
@@ -2970,7 +2970,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/aef6f03b217906f508e1f1968a47ff1f4170054c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/29e35ddf8b5d7f8743c89b57a1fcd95b36417325.jpg",
       "hidden": false,
-      "percent": "9.0",
+      "percent": "9.1",
       "group": "The Three Kingdoms"
     },
     "ACHIEVEMENT_MEDIEVAL_SLASHER": {
@@ -2979,7 +2979,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/a01eccdaaa7cceeca580c7949af632124c14315f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/9622ceccc9f2e3f4d11cef97ebb7840e0e04b7a0.jpg",
       "hidden": false,
-      "percent": "13.6",
+      "percent": "13.7",
       "group": "The Three Kingdoms"
     },
     "ACHIEVEMENT_CAMPAIGN_PROVIDENCE_COMPLETED": {
@@ -3006,7 +3006,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/7f74b4b62136b2cae57196f3fd7812bff3a67eb3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/aeb158f66189bc8a31cd88d383826fe4a14ed2e6.jpg",
       "hidden": false,
-      "percent": "25.2",
+      "percent": "25.1",
       "group": "Chronicles: Alexander the Great"
     },
     "ACHIEVEMENT_BLOOD_IN_THE_STREETS": {
@@ -3051,7 +3051,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/de3b35f99af09963cfef26da04fa88cc26f9ae06.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/4c57ee8548f4a1664d166ee45599535fb5cc0330.jpg",
       "hidden": false,
-      "percent": "15.8",
+      "percent": "15.7",
       "group": "Chronicles: Alexander the Great"
     },
     "ACHIEVEMENT_INDICA": {
@@ -3069,7 +3069,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/d137ec82953356f7a8faafe939059d8494bf99eb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/264987d4242c72cdd5e70e6624f87aae445b58ee.jpg",
       "hidden": false,
-      "percent": "19.9",
+      "percent": "19.8",
       "group": "Chronicles: Alexander the Great"
     },
     "MACEDONIAN_VICTORY": {
@@ -3078,7 +3078,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/0ec458249117f83edb3d17d34e8e5c1587959727.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/7743b184a7b5dc50b3c683c2181aabe39c6d8135.jpg",
       "hidden": false,
-      "percent": "43.2",
+      "percent": "43.1",
       "group": "Chronicles: Alexander the Great"
     },
     "THRACIAN_VICTORY": {
@@ -3123,7 +3123,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/0119eb7efae7532d128c59047ad9ab309fc0f3e5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/c97d4c6252ee30859b5bb95881d2656608160b88.jpg",
       "hidden": false,
-      "percent": "20.3",
+      "percent": "20.2",
       "group": "The Last Chieftains"
     },
     "ACHIEVEMENT_CAMPAIGN_MUISCA_COMPLETED": {
@@ -3159,7 +3159,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/b452701cac76d36c95120c9a5385797f30d467ce.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/1dd93140bfe0e259ae6599dfdf05b3a3d8e8a28b.jpg",
       "hidden": false,
-      "percent": "26.0",
+      "percent": "25.9",
       "group": "The Last Chieftains"
     },
     "ACHIEVEMENT_DYNAMITE_DELUXE": {
@@ -3186,7 +3186,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/b058ce511c6c196da103a45b1e56745532407746.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/a8e14cca720d4ff47e3b5dedc65bb5e5df3657f0.jpg",
       "hidden": false,
-      "percent": "50.8",
+      "percent": "50.7",
       "group": "The Last Chieftains"
     },
     "MUISCA_VICTORY": {
@@ -3195,7 +3195,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/9cac85defd2e0a9f2e1c2d5c0f98d5650157baf3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/c51236f24d1472c2c835647d0328950a4d09e1ea.jpg",
       "hidden": false,
-      "percent": "45.6",
+      "percent": "45.5",
       "group": "The Last Chieftains"
     },
     "TUPI_VICTORY": {
@@ -3231,7 +3231,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/b0c85cc634035209359c6722c6d14fe9dae4d155.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/efc436477acb1ae8019343b429822ba7d53c767f.jpg",
       "hidden": false,
-      "percent": "19.6",
+      "percent": "19.5",
       "group": "The Viking Sagas"
     },
     "ACHIEVEMENT_GANG_BACK_TOGETHER": {
@@ -3303,7 +3303,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/57aa8206dbd62adae429b754ebb575ec27e90615.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/bc375c577a6829ed2579a9e1c9b516888e97a9fc.jpg",
       "hidden": false,
-      "percent": "44.3",
+      "percent": "44.4",
       "group": "The Viking Sagas"
     },
     "VARANGIANS_VICTORY": {

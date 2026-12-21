@@ -198,7 +198,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/620/NOT_THE_DROID.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/620/NOT_THE_DROID_BW.jpg",
       "hidden": false,
-      "percent": "34.7",
+      "percent": "34.6",
       "group": "Single Player"
     },
     "ACH.SAVE_REDEMPTION_TURRET": {
@@ -360,7 +360,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/620/PARTY_OF_THREE.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/620/PARTY_OF_THREE_BW.jpg",
       "hidden": false,
-      "percent": "3.6",
+      "percent": "3.5",
       "group": "Cooperative"
     },
     "ACH.PORTAL_TAUNT": {
