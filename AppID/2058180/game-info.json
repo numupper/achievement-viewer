@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/88c875b4f3d21a096d050c98c7a38601fa8d335b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/897c75bb4f1a155fe6fd155df257f52220ef6fb0.jpg",
       "hidden": false,
-      "percent": "52.9",
+      "percent": "53.0",
       "group": "Base Game"
     },
     "JUDGE_MAIN_STORY_02_HIDDEN": {
@@ -54,7 +54,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/610e5deba19e19a5811bc3bcfdf81e2ebb98ea13.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/6a0f22fe5afb40907e577c77c5051605e34bff1c.jpg",
       "hidden": true,
-      "percent": "14.7",
+      "percent": "14.8",
       "group": "Base Game"
     },
     "JUDGE_MAIN_STORY_03": {
@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/a9af8d5c928571f6374b626830acab979a55a318.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/df61363a0b57684e199f399fa1f444c38c1178a0.jpg",
       "hidden": false,
-      "percent": "49.5",
+      "percent": "49.6",
       "group": "Base Game"
     },
     "JUDGE_MAIN_STORY_03_HIDDEN": {
@@ -90,7 +90,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/0e553141a3ea355bd589c8223d1dfe2c6d997714.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/fa017230fa262bcff931f01a38ab93e32ed466f6.jpg",
       "hidden": true,
-      "percent": "39.8",
+      "percent": "39.9",
       "group": "Base Game"
     },
     "JUDGE_MAIN_STORY_05": {
@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/6478caf80efdc5d4122830740b1557dc6f1bdf6f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/b8c39ab1d7bb555f52383d6218400b3c060b92ba.jpg",
       "hidden": false,
-      "percent": "43.7",
+      "percent": "43.8",
       "group": "Base Game"
     },
     "JUDGE_MAIN_STORY_06_HIDDEN": {
@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/b12e6328754654985096cd343fbb4b94717e2f13.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/c21c34b88878adf9602eea87336d8443a73a2e0d.jpg",
       "hidden": true,
-      "percent": "42.8",
+      "percent": "42.9",
       "group": "Base Game"
     },
     "JUDGE_CLEAR": {
@@ -162,7 +162,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/0e3301ef238d76efedfc00f729cb9f6df3b275a0.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/5ef21b50c7c39c4c5a757aa7e5feaee7a85b0cea.jpg",
       "hidden": false,
-      "percent": "31.6",
+      "percent": "31.7",
       "group": "Base Game"
     },
     "JUDGE_SIDE_CASE_ALL": {
@@ -189,7 +189,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/2a3c91d9ae25dbc9fbac17e99de8eecb09566a89.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/8462a96b34d2af442b43e6da6da8994aee3a4a76.jpg",
       "hidden": false,
-      "percent": "27.5",
+      "percent": "27.6",
       "group": "Base Game"
     },
     "JUDGE_FREND_ALL": {
@@ -207,7 +207,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/4823e2790d77ba46ce290ab13169cfdb61b3dc96.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/523806faefeee453731b4af823b6f36855964780.jpg",
       "hidden": false,
-      "percent": "33.6",
+      "percent": "33.7",
       "group": "Base Game"
     },
     "JUDGE_GIRL_FREND_B": {
@@ -234,7 +234,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/fa185566008d27bb7ffd1f161770aca31d07885e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/cf3a26d3009ccf04a8588032578ee5fd2bbc77d5.jpg",
       "hidden": false,
-      "percent": "58.4",
+      "percent": "58.5",
       "group": "Base Game"
     },
     "JUDGE_SKILL_B": {
@@ -243,7 +243,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/fa185566008d27bb7ffd1f161770aca31d07885e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/cf3a26d3009ccf04a8588032578ee5fd2bbc77d5.jpg",
       "hidden": false,
-      "percent": "44.5",
+      "percent": "44.6",
       "group": "Base Game"
     },
     "JUDGE_SKILL_ALL": {
@@ -270,7 +270,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/8001ba6f3bcaf37ea3f2bd27536fb479d64702d8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/2716625e13a4e56b927822d8e04df164845c6d15.jpg",
       "hidden": false,
-      "percent": "21.6",
+      "percent": "21.7",
       "group": "Base Game"
     },
     "JUDGE_KAMGO_SHOP_ALL": {
@@ -288,7 +288,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/8001ba6f3bcaf37ea3f2bd27536fb479d64702d8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/2716625e13a4e56b927822d8e04df164845c6d15.jpg",
       "hidden": false,
-      "percent": "55.4",
+      "percent": "55.5",
       "group": "Base Game"
     },
     "JUDGE_KAMGO_COMPLETE_B": {
@@ -297,7 +297,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/8001ba6f3bcaf37ea3f2bd27536fb479d64702d8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/2716625e13a4e56b927822d8e04df164845c6d15.jpg",
       "hidden": false,
-      "percent": "35.8",
+      "percent": "35.9",
       "group": "Base Game"
     },
     "JUDGE_KAMGO_COMPLETE_ALL": {
@@ -414,7 +414,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/37021cb81b8a275e9477e23ac82db12678e0704b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2058180/621691de9c2e64d3dcd7c24c1ef7e1d08e1bd27f.jpg",
       "hidden": true,
-      "percent": "14.3",
+      "percent": "14.4",
       "group": "Base Game"
     },
     "JUDGE_ALL_COMPLETE": {

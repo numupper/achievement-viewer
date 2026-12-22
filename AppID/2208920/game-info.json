@@ -9,7 +9,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2208920/8723ae33fa74d0f87453042b9743f51e815069bd.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2208920/3de0d5968ed31abe0570802ec1dbd429e44c2624.jpg",
       "hidden": true,
-      "percent": "64.1",
+      "percent": "64.0",
       "group": "Base Game"
     },
     "ACValhalla_Ach_2": {
@@ -18,7 +18,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2208920/65d06594fd0cd4c463ae66d7b43c5c176a51fd2e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2208920/020ebc4f57cf456898e321798f2c0737403a6ad5.jpg",
       "hidden": true,
-      "percent": "43.2",
+      "percent": "43.1",
       "group": "Base Game"
     },
     "ACValhalla_Ach_3": {
@@ -54,7 +54,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2208920/a1c7032e69f6561e7ba17f85456adacca74c4db2.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2208920/9d449631f6f0968095b168dd08dcb37d01f1e431.jpg",
       "hidden": true,
-      "percent": "16.0",
+      "percent": "16.1",
       "group": "Base Game"
     },
     "ACValhalla_Ach_7": {
@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2208920/d58ea0ea943062a258304cd016594fb2d4f714c8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2208920/0fd9a329869535ee0edbb097f76b960ff2367c96.jpg",
       "hidden": true,
-      "percent": "14.2",
+      "percent": "14.3",
       "group": "Base Game"
     },
     "ACValhalla_Ach_8": {
@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2208920/9b790bdd6fa4d7753c894120069e0419a4f26e6a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2208920/495258467920decc83ef6a2bcf881a8833025650.jpg",
       "hidden": true,
-      "percent": "11.7",
+      "percent": "11.8",
       "group": "Base Game"
     },
     "ACValhalla_Ach_9": {
@@ -261,7 +261,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2208920/e2cfe4ce8242c2b7fa92c1b4636f1d95eea5d30d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2208920/e1019191e83f8c08087e160bf90fe420b2e4f5ed.jpg",
       "hidden": false,
-      "percent": "5.6",
+      "percent": "5.7",
       "group": "Base Game"
     },
     "ACValhalla_Ach_30": {
@@ -297,7 +297,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2208920/9d4758e3fb9341ce5a0ea73fe222dfcd77c0c686.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2208920/daaa6f4909ddfc78b9d058886cd902470364bf48.jpg",
       "hidden": false,
-      "percent": "26.5",
+      "percent": "26.6",
       "group": "Base Game"
     },
     "ACValhalla_Ach_34": {
@@ -423,7 +423,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2208920/4d02480064e90f556b71250c715300cf02314215.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2208920/23400e1f49c11b1f45815cf5e0dac323257133c1.jpg",
       "hidden": false,
-      "percent": "3.6",
+      "percent": "3.7",
       "group": "Base Game"
     },
     "ACValhalla_Ach_48": {
@@ -441,7 +441,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2208920/1ecd3ce0c93d19cbf8f87463f704df070478cf56.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2208920/0a0b9def1897da4bc91a56a50c34fe874e10c916.jpg",
       "hidden": true,
-      "percent": "9.4",
+      "percent": "9.5",
       "group": "Base Game"
     },
     "ACValhalla_Ach_50": {
@@ -513,7 +513,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2208920/9f99c0c5a8e506a2f7ae318f039bb7d93a687eed.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2208920/9017ba0293ee13072700f0857b23604c2c3ad4c1.jpg",
       "hidden": false,
-      "percent": "2.8",
+      "percent": "2.9",
       "group": "Base Game"
     },
     "ACValhalla_Ach_58": {
@@ -648,7 +648,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2208920/6dbf7ab6adbbc3f463a7209f73771fe91814413b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2208920/9a148f2bc29f3a61fc4514f1fb6c436f04d91577.jpg",
       "hidden": false,
-      "percent": "4.1",
+      "percent": "4.2",
       "group": "Base Game"
     },
     "ACValhalla_Ach_73": {
@@ -729,7 +729,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2208920/14c7ca8ece8a874ef997e61ccbc046dff8f282df.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2208920/05410ebe4448e47b4b2bb88517f0b953eb6c9aee.jpg",
       "hidden": false,
-      "percent": "2.4",
+      "percent": "2.5",
       "group": "Base Game"
     },
     "ACValhalla_Ach_82": {

@@ -81,7 +81,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/3c8769de243a101bf997461019200f004985c7df.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/ad48f7bfedd991a6e78b69854ce860ecc43b5673.jpg",
       "hidden": true,
-      "percent": "52.0",
+      "percent": "52.1",
       "group": "Base Game"
     },
     "MARSHALL_MARSHALL_MARSHALL_ACHIEVEMENT": {
@@ -108,7 +108,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/2b8ea5bf79210b242c5bd0dc4a07cda5ff342599.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/8ff309dacbf7672372c5e0b35fc01e9518845b3d.jpg",
       "hidden": true,
-      "percent": "38.1",
+      "percent": "38.2",
       "group": "Base Game"
     },
     "ORDINARY_WORLD_ACHIEVEMENT": {
@@ -135,7 +135,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/8a19ccde6c938413d23b3b620313be0bffa3abfd.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/61a68833c00a2cc440418f6dd69dffa7edd7a856.jpg",
       "hidden": true,
-      "percent": "30.3",
+      "percent": "30.4",
       "group": "Base Game"
     },
     "WAKE_ACHIEVEMENT": {
@@ -189,7 +189,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/c6d5576f0d116ef2872cc70837b9285f9097acce.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/925dee7d8c6a7132b54764c526a90c444192a7e0.jpg",
       "hidden": false,
-      "percent": "38.3",
+      "percent": "38.4",
       "group": "Base Game"
     },
     "URBAN_SPELUNKER_ACHIEVEMENT": {
@@ -333,7 +333,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/229b7695a24522eb3396a3bdcb5d6ab36693d0b2.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/97ebc99ce8baaa99dc660c0b77db21a723f0290b.jpg",
       "hidden": false,
-      "percent": "41.4",
+      "percent": "41.5",
       "group": "Base Game"
     },
     "HISSTERICAL_ACHIEVEMENT": {
@@ -459,7 +459,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/5c2be1b88a62648fb8201d5fb1be1411069e8799.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/9d8ce5eeeae11006fdcb887e51aba32216f1286e.jpg",
       "hidden": false,
-      "percent": "45.2",
+      "percent": "45.3",
       "group": "Base Game"
     },
     "TRIAL_LEWOUS_ACHIEVEMENT": {

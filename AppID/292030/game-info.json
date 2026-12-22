@@ -225,7 +225,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/292030/2f1359c55f3ead5c6cfcc7ad19d4ffad4b583680.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/292030/a597bfce83b9a58db9a1cd93cf11568c8e279d51.jpg",
       "hidden": true,
-      "percent": "31.7",
+      "percent": "31.6",
       "group": "Base Game"
     },
     "BRAWLER": {
@@ -279,7 +279,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/292030/7259b0914d17ab810cf8d328bde32fee451274af.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/292030/9e93a5012fa1c520d934f5f4836985291284646a.jpg",
       "hidden": false,
-      "percent": "24.7",
+      "percent": "24.6",
       "group": "Base Game"
     },
     "PEST_CONTROL": {
