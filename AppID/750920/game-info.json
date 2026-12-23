@@ -27,7 +27,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/04dabb25f0f08043ee19b5f19eea1d59f60816dc.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/4530c1dc49596e39847e342d7dc3d6f845ca0f21.jpg",
       "hidden": false,
-      "percent": "35.2",
+      "percent": "35.1",
       "group": "Base Game"
     },
     "TombRaider": {
@@ -54,7 +54,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/53fe837554d39ba0ab21e540e14370307ad7e05f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/f078f4423c2bf0fe066cdb7f86ed82f2c21cc095.jpg",
       "hidden": false,
-      "percent": "51.1",
+      "percent": "51.0",
       "group": "Base Game"
     },
     "ToTheNines": {
@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/b2b2a7b9fa41488387fed2419328f3b5530d4dee.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/23679392bc420ee914c20b5e675781efdc3f834d.jpg",
       "hidden": false,
-      "percent": "45.3",
+      "percent": "45.2",
       "group": "Base Game"
     },
     "UpToTheChallenge": {
@@ -153,7 +153,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/46ac9b5e557f145c5cd30cb7cc36ad8246995ff1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/87d30ed77c18041baf509cd97473a234cf1b54e3.jpg",
       "hidden": false,
-      "percent": "59.5",
+      "percent": "59.4",
       "group": "Base Game"
     },
     "TurnTables": {
@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/62bd2a8a75a321c3c76c41a20363efb801ef5811.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/c4b0e1e4272bdbac555cd06f09086216bd9fc911.jpg",
       "hidden": false,
-      "percent": "67.7",
+      "percent": "67.6",
       "group": "Base Game"
     },
     "Teamkill": {
@@ -207,7 +207,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/db2fcbd1bd313230d8467ea25f60283b95ad5cfc.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/be703b15c68e15b785375486ffa6ac007dc106c8.jpg",
       "hidden": false,
-      "percent": "31.1",
+      "percent": "31.0",
       "group": "Base Game"
     },
     "BeastOfLegend": {
@@ -216,7 +216,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/b664fe782f319dca927ab99c26e003b074fde244.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/517cb0c4332e8207392f2cf60f044a040a1ce919.jpg",
       "hidden": true,
-      "percent": "22.0",
+      "percent": "21.9",
       "group": "Base Game"
     },
     "SixthSense": {
@@ -306,7 +306,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/b31ec784e34460673d0057543bdf0323dcf65fa1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/760cdf540c57ce0d473c64d2c4d1ab5025e4141a.jpg",
       "hidden": false,
-      "percent": "51.2",
+      "percent": "51.1",
       "group": "Base Game"
     },
     "Marksman": {
@@ -351,7 +351,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/8cf2cb17379dd775a87d96d511c02f394838c434.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/bd8376716078f63ef42a89673a42fb4f6e824257.jpg",
       "hidden": true,
-      "percent": "32.8",
+      "percent": "32.7",
       "group": "Base Game"
     },
     "OnTheGo": {
@@ -414,7 +414,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/2249d179ac9e47db6cb00dacdc0b84110a03a45f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/d189b34e637e9fec45bee1ab57ba18aee00dda78.jpg",
       "hidden": true,
-      "percent": "79.7",
+      "percent": "79.6",
       "group": "Base Game"
     },
     "SurvivalInstincts": {
@@ -423,7 +423,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/68ca9d80741b249c55b035762ace456d04c70166.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/09e1d352c88e2807ff40388ee83655e0ecd963c2.jpg",
       "hidden": true,
-      "percent": "71.8",
+      "percent": "71.7",
       "group": "Base Game"
     },
     "FireOflife": {
@@ -432,7 +432,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/db5c9a2fe01d0e4682ad3aa064723db02f64185a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/78b5f0dd1467200ddc2c89a5ce4457d88c43568c.jpg",
       "hidden": true,
-      "percent": "63.7",
+      "percent": "63.6",
       "group": "Base Game"
     },
     "TheHiddenCity": {
@@ -495,7 +495,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/9baa83cc0041ff88044ba22ac9acb8af98d4bd4e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/e1817d7d4375c92925659e5a886a20ef5bad2423.jpg",
       "hidden": true,
-      "percent": "41.6",
+      "percent": "41.5",
       "group": "Base Game"
     },
     "TheLesserEvil": {
@@ -540,7 +540,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/97b6f50f8b27fa32181a677107abfc84e9eed1ca.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/b6c0a66645319cc56e88cb4eaa19ed91f7dedd08.jpg",
       "hidden": false,
-      "percent": "50.4",
+      "percent": "50.3",
       "group": "Base Game"
     },
     "RestingPlaces": {
@@ -873,7 +873,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/fbc2de6727f4c236a93f97ad662d2c8878f9a890.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/c2d7d01478b50a65ca7f89634e8e4c0421692b7c.jpg",
       "hidden": true,
-      "percent": "7.5",
+      "percent": "7.4",
       "group": "Base Game"
     },
     "MoonlitKnight": {

@@ -54,7 +54,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1954200/d48e9ca9461b09b8e5b76183669746ee5ca57aac.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1954200/780b7bc1d68b7f3ddb3ad6ec3915622b3a47307f.jpg",
       "hidden": false,
-      "percent": "65.4",
+      "percent": "65.3",
       "group": "Base Game"
     },
     "ACH_LOCATION_FARM": {
@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1954200/add54b0f2deefdab3588f5df6730d8624aa69a0c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1954200/780b7bc1d68b7f3ddb3ad6ec3915622b3a47307f.jpg",
       "hidden": false,
-      "percent": "24.7",
+      "percent": "24.6",
       "group": "Base Game"
     },
     "ACH_RELIC_KNIFE": {
