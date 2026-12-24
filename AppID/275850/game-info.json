@@ -1,7 +1,7 @@
 {
   "appid": "275850",
-  "name": "No Man's Sky",
-  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/84d0df065c36eb8ded7bdf0d8fccd19d43b6c005/header.jpg?t=1795617043",
+  "name": "No Man's Sky 无人深空",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/0a96c6929d3dcb8a86916ff91e399df7b67fc2d5/header_schinese.jpg?t=1795617043",
   "achievements": {
     "NATURALIST": {
       "name": "A Scanner Darkly",
@@ -27,7 +27,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/275850/19042a7f38333541ae531f9696e5565222f0a107.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/275850/eb69d4b2aea0c1a80eb254f240bd7983e666a269.jpg",
       "hidden": false,
-      "percent": "60.7",
+      "percent": "60.6",
       "group": "Base Game"
     },
     "CONFUSED": {
@@ -216,7 +216,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/275850/1974ae21eb7c029066e2f551e7776509a8d7f49d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/275850/81fe59885f65d9bfa2609d02799ed1a9f3841dbe.jpg",
       "hidden": false,
-      "percent": "31.2",
+      "percent": "31.1",
       "group": "Base Game"
     },
     "REUNION": {

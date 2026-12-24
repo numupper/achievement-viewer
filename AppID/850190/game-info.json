@@ -54,7 +54,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/850190/3314cd1ab8f74892ffe9ff5e0d279c5e5189bc54.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/850190/1fb55ca4e56eb89831f2763779dd8a22008599c2.jpg",
       "hidden": true,
-      "percent": "50.9",
+      "percent": "50.8",
       "group": "Base Game"
     },
     "AchievementThroneID": {
@@ -108,7 +108,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/850190/17a6deb957ab08b9efa30ba7dcda4c148f233f3a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/850190/08acb75234c963fa6c256dd7ad1374e6ac79da12.jpg",
       "hidden": false,
-      "percent": "27.4",
+      "percent": "27.3",
       "group": "Base Game"
     },
     "AchievementBananaLickerID": {
@@ -279,7 +279,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/850190/281304d33907d1d660a1d8610ca661f65ac82044.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/850190/f419fb069a2150e1355f1d02ea03f452155d94c2.jpg",
       "hidden": true,
-      "percent": "24.8",
+      "percent": "24.7",
       "group": "Base Game"
     },
     "AchievementMovieID": {
@@ -468,7 +468,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/850190/3fc4aa11076eecb5c81339e9d3512d4920d279d9.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/850190/48839d701d89834d5f628c1dceeb9cbf598f882e.jpg",
       "hidden": false,
-      "percent": "8.8",
+      "percent": "8.7",
       "group": "Multiverse of Nonsense DLC"
     },
     "AchivementMultiverseDrPhilgorID": {
@@ -522,7 +522,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/850190/5c3255e781e70cd1ec6f984bcbe1b6bc044ec1e6.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/850190/9dbc37acbacfcd0e14d4152913dce7110a1a3a73.jpg",
       "hidden": false,
-      "percent": "23.8",
+      "percent": "23.7",
       "group": "Baadlands: Furry Road DLC"
     },
     "AchievementApocOpenVaultID": {
@@ -549,7 +549,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/850190/f5663090005fa0e9e2266d39c9b711f4d8e8951b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/850190/c1f3e6a54c7e00868d7caa5cfde0159e7c8cac67.jpg",
       "hidden": false,
-      "percent": "15.2",
+      "percent": "15.1",
       "group": "Baadlands: Furry Road DLC"
     },
     "AchievementApocTrinketsID": {
@@ -576,7 +576,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/850190/88ffd3717fa11da20076fae5c53cc0151c1487ea.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/850190/78c65362cf015a3e925d656e3615f2d2a188328a.jpg",
       "hidden": false,
-      "percent": "15.8",
+      "percent": "15.7",
       "group": "Baadlands: Furry Road DLC"
     },
     "AchievementThemeParkPrizeWallID": {
@@ -585,7 +585,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/850190/6ec1dfa74340df0f21dafa7d2695acab9c4d9528.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/850190/51d07cbdba2d4b4f89f50921ad4772837d9cdcdd.jpg",
       "hidden": false,
-      "percent": "33.6",
+      "percent": "33.7",
       "group": "Ticket to Dizzyworld DLC"
     },
     "AchievementThemeParkInstinctsID": {

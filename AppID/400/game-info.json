@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/400/portal_infinitefall.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/400/portal_infinitefall_bw.jpg",
       "hidden": false,
-      "percent": "9.1",
+      "percent": "9.0",
       "group": "Base Game"
     },
     "PORTAL_LONGJUMP": {
@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/400/portal_beat_4advancedmaps.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/400/portal_beat_4advancedmaps_bw.jpg",
       "hidden": false,
-      "percent": "12.1",
+      "percent": "12.0",
       "group": "Base Game"
     },
     "PORTAL_BEAT_6ADVANCEDMAPS": {

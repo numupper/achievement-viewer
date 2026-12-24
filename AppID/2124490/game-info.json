@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/8e29452f0398869f97d927f95b6ab556d41fafc4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/c640942571b40a5805442129281f613bc5bdec70.jpg",
       "hidden": true,
-      "percent": "55.3",
+      "percent": "55.2",
       "group": "Base Game"
     },
     "SH3Reference": {
@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/a369bca92c41d9d72394f0031ff6f52e857b198b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/56573c768ad8de1bd1ef417657c5f021b60fcab0.jpg",
       "hidden": true,
-      "percent": "13.0",
+      "percent": "12.9",
       "group": "Base Game"
     },
     "PizzaInBowling": {
@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/b0e8939712bffbd18a72a8b80b197c38d78fdbb2.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/8fa7a5704fefa57a73fe27f0156a5f22fadb7c93.jpg",
       "hidden": true,
-      "percent": "49.7",
+      "percent": "49.6",
       "group": "Base Game"
     },
     "SurvivePyramidHeadChase": {
@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/9f800747cc43d3818a6ff88345dcc43723de2dbd.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/7e87c5a4ef078f100484c538a79cf6072d7bffe4.jpg",
       "hidden": true,
-      "percent": "43.4",
+      "percent": "43.3",
       "group": "Base Game"
     },
     "FindPyramindHeadRoom": {
@@ -135,7 +135,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/ba01acee9bd043298cd7a529f94d9f3dc10bd061.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/e5cdc78471196c3c75cd3ca53e5356908ac496b1.jpg",
       "hidden": true,
-      "percent": "42.1",
+      "percent": "42.0",
       "group": "Base Game"
     },
     "DefeatEddy": {
@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/d09255d4dc6b355acc7245f52c0db1716994ef21.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/f90ab08613541662c3a67c996d87a4c1135d5be6.jpg",
       "hidden": true,
-      "percent": "40.6",
+      "percent": "40.5",
       "group": "Base Game"
     },
     "InteractWithBread": {
@@ -225,7 +225,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/ef7e3c84e4ee0b65699157d3a50b1e8fc625a5e6.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/474425970f2aa46cb1da3fb1edd1fb79e89dfc7d.jpg",
       "hidden": false,
-      "percent": "40.9",
+      "percent": "40.8",
       "group": "Base Game"
     },
     "KillEnemiesMelee": {
@@ -234,7 +234,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/79603ba615953bbf18f52bc91bf6f722eb089bd4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/06b1a4e4049db78bc6ded330df15f4c23265f6ac.jpg",
       "hidden": false,
-      "percent": "54.9",
+      "percent": "54.8",
       "group": "Base Game"
     },
     "TryToOpenClosedDoors": {
@@ -243,7 +243,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/592daa6c8a5c541d59a1d80c9fa7ca2147209ac4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/a1749888ac0c269abbe2335ce3eac175be737920.jpg",
       "hidden": false,
-      "percent": "70.7",
+      "percent": "70.6",
       "group": "Base Game"
     },
     "SelfLoathing": {
@@ -279,7 +279,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/fed28e3b00286e5981d146b06ebfdfc0dbbbb1a9.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/a689e03039f9a3f837eb17341301e3a91ab55e66.jpg",
       "hidden": true,
-      "percent": "18.2",
+      "percent": "18.1",
       "group": "Base Game"
     },
     "EndingRebirth": {
@@ -333,7 +333,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/1c9f1599330699cd2c66a0fdf813797bdc7e2da6.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/3ad391bd1f83058d466c31ae7f242d2633f9c2dc.jpg",
       "hidden": true,
-      "percent": "40.3",
+      "percent": "40.2",
       "group": "Base Game"
     },
     "FindPhotos": {
