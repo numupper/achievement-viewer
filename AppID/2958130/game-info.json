@@ -9,7 +9,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/1de478dd3f2db3e320b692c23064d6fa5a4e06ba.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/f78ac8fc4dbd88e309d0b51a651abf767aa753a7.jpg",
       "hidden": false,
-      "percent": "13.9",
+      "percent": "13.8",
       "group": "Base Game"
     },
     "CompletePark2Objectives": {
@@ -18,7 +18,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/6b25cdfb794759c6d0821072b2b0350f516a11fb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/b04dfd57e6bf8551a9007bc814694a59e39ac7ad.jpg",
       "hidden": true,
-      "percent": "13.0",
+      "percent": "12.9",
       "group": "Base Game"
     },
     "CompletePark3Objectives": {
@@ -36,7 +36,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/2c9bb7473668d4584b1485c7e96800000cebc282.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/d506b47531c926241fd97112da2e703e697018bc.jpg",
       "hidden": true,
-      "percent": "11.2",
+      "percent": "11.1",
       "group": "Base Game"
     },
     "CompletePark5Objectives": {
@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/1353abdc603009a9c6565a9729c4e60a9ffdc410.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/5813842573be8214792da5584187be21476e48f6.jpg",
       "hidden": true,
-      "percent": "15.7",
+      "percent": "15.6",
       "group": "Base Game"
     },
     "CompletePark6Objectives": {
@@ -54,7 +54,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/ac3e71f4ae076262bf68c8c52805f2846dd6ee41.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/b573c4dcb8e0007f8d254530136bdff6a71962f9.jpg",
       "hidden": true,
-      "percent": "15.6",
+      "percent": "15.5",
       "group": "Base Game"
     },
     "CompletePark7Objectives": {
@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/2e129e54be0e992627f936f8b25711c9aa3417e1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/c17079545cbda052bd2dfe387b338b5c1f89dcc8.jpg",
       "hidden": true,
-      "percent": "12.3",
+      "percent": "12.2",
       "group": "Base Game"
     },
     "CompletePark8Objectives": {
@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/3aac247f2657d1840d1bff529e1e892337253acf.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/5fc9ade08a223e413ed98e99a48cb1b68bcd09ce.jpg",
       "hidden": true,
-      "percent": "11.7",
+      "percent": "11.6",
       "group": "Base Game"
     },
     "CompletePark9Objectives": {
@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/52ff9879ed2bc8212c42a39cc82b48c5507dd59c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/0c863719ff91030f0a08cf4adc7b7a6e8409e1d1.jpg",
       "hidden": true,
-      "percent": "47.0",
+      "percent": "46.8",
       "group": "Base Game"
     },
     "UnlockAct3": {
@@ -108,7 +108,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/baf2de55555474c429a26831dc1526e3a0bc0999.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/dd9755fe4d0aff4dc2987ac8a76104e3be853ecb.jpg",
       "hidden": true,
-      "percent": "21.2",
+      "percent": "21.1",
       "group": "Base Game"
     },
     "FinishtheCampaign": {
@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/648bfce937923440f4cdd5aa2911667ba1d82117.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/4eed8b2e540dcac1842f9801d78113903a31ff18.jpg",
       "hidden": false,
-      "percent": "11.4",
+      "percent": "11.3",
       "group": "Base Game"
     },
     "5StarAllParks": {
@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/fc249f3f1d77d468ca0e0bf25c319245071c99da.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/50531b64a6062eae783254f80e48697c6adb90b9.jpg",
       "hidden": false,
-      "percent": "7.0",
+      "percent": "6.9",
       "group": "Base Game"
     },
     "CompleteCampaignTechTree": {
@@ -225,7 +225,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/9057e84279fa118a00b5acaa262453cb2448d328.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/e4fa04d475289dc4c07d3b164368622378febb4f.jpg",
       "hidden": false,
-      "percent": "45.6",
+      "percent": "45.4",
       "group": "Base Game"
     },
     "BreedJuvenile": {
@@ -234,7 +234,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/c3c746c93c4407f76709936ea66a9698f7e9b73b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/7a4d5d8017fbc5430e3bfd8fcaf2c42f4cecbb61.jpg",
       "hidden": true,
-      "percent": "81.8",
+      "percent": "81.6",
       "group": "Base Game"
     },
     "Gen5Juvenile": {
@@ -261,7 +261,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/7f7de6d9af3eb1df8f8b8df7915cc7f02f05317a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/21d40d99ab6fa8ef1e481c9afdba74f968e5d278.jpg",
       "hidden": false,
-      "percent": "55.3",
+      "percent": "55.1",
       "group": "Base Game"
     },
     "HighValuePhotograph": {
@@ -270,7 +270,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/1fa46413a830ee9db658c0b76452e4304fef8255.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/4a97924012609f8673599522badefa0507f282aa.jpg",
       "hidden": false,
-      "percent": "37.4",
+      "percent": "37.3",
       "group": "Base Game"
     },
     "VelociraptorNewAlpha": {
@@ -279,7 +279,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/16a6708256976fba68f165469d2fc444120647fb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/961dcbeca1375262b301b92dc301f33bdc01d629.jpg",
       "hidden": false,
-      "percent": "39.9",
+      "percent": "39.7",
       "group": "Base Game"
     },
     "JWDatabase50": {
@@ -288,7 +288,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/1bd9b5b4070fafedea6703d3614eb20b16019e43.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/624b128fe269ea295b5f8736d71181229f4d06d4.jpg",
       "hidden": false,
-      "percent": "11.1",
+      "percent": "11.0",
       "group": "Base Game"
     },
     "JWDatabase100": {
@@ -405,7 +405,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/ba40cf5195c36fafd4ae6315f01387cd9f4fc099.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/0b297468fcdd4dcf61f28dd3441a0406b21e4f12.jpg",
       "hidden": false,
-      "percent": "2.2",
+      "percent": "2.3",
       "group": "Base Game"
     },
     "Expansion2Chapter2": {
@@ -414,7 +414,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/14ea580f898cf73184c80181d87ebe9ce84d7f84.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/11525b610a1b233327ae808c0c32505da38ee32b.jpg",
       "hidden": false,
-      "percent": "27.3",
+      "percent": "26.5",
       "group": "Jurassic World Evolution 3: Sanctuary Expansion"
     },
     "Expansion2Chapter4": {
@@ -423,7 +423,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/e71f09690f6a47bd609d5193b84f4b0d16687054.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/f2f581d59f76f02d42b537b0f80ffd1272358eec.jpg",
       "hidden": false,
-      "percent": "15.1",
+      "percent": "15.7",
       "group": "Jurassic World Evolution 3: Sanctuary Expansion"
     },
     "Expansion2Chapter6": {
@@ -432,7 +432,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/aaae3e16c33549123098f5818bc5839261110f3b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/54ba9e2059c9027faa192872fc6ba25594d11dbd.jpg",
       "hidden": false,
-      "percent": "11.0",
+      "percent": "12.0",
       "group": "Jurassic World Evolution 3: Sanctuary Expansion"
     },
     "Expansion2All5Stars": {
@@ -441,7 +441,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/37cf87d08d192e09f8858f7fdfb85f302fd07fde.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/d7b4e6c08cf2f7211ba13c25142919056cb2d868.jpg",
       "hidden": false,
-      "percent": "7.2",
+      "percent": "8.0",
       "group": "Jurassic World Evolution 3: Sanctuary Expansion"
     },
     "30Rescues": {
@@ -450,7 +450,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/bdbbadefebbf543893be5f0925366445974a0afc.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/4e73563c56cc09d78a877c8073a64bf030f10129.jpg",
       "hidden": false,
-      "percent": "19.6",
+      "percent": "20.1",
       "group": "Jurassic World Evolution 3: Sanctuary Expansion"
     },
     "30Trades": {
@@ -459,7 +459,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/0b8681b5c02421149320b83dbae4f78fd705ed38.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/a803571632ed234eff17f8a6893f01ccfcf83c54.jpg",
       "hidden": false,
-      "percent": "5.4",
+      "percent": "6.0",
       "group": "Jurassic World Evolution 3: Sanctuary Expansion"
     },
     "50Rehabilitations": {
@@ -468,7 +468,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/0a21611d5c6af8d788a9a20d4d974201c62fe651.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/87b29a3ab02ae7cbd32c7d48c51289b35280f0c4.jpg",
       "hidden": false,
-      "percent": "24.8",
+      "percent": "24.6",
       "group": "Jurassic World Evolution 3: Sanctuary Expansion"
     },
     "LegacyDINRescue": {
@@ -477,7 +477,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/debd3814731999ed87c3a49f794a5dc6960f4b5d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/703c07fcebc2d58ea3c75872b890c544d43fa5e7.jpg",
       "hidden": true,
-      "percent": "34.1",
+      "percent": "32.7",
       "group": "Jurassic World Evolution 3: Sanctuary Expansion"
     },
     "2ndGenBreed": {
@@ -486,7 +486,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/7e15189da8a4c330fc98e62d9b288afb228d243c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/3c077313fdbd49d695d390f56436b0d8191a55e1.jpg",
       "hidden": false,
-      "percent": "3.3",
+      "percent": "3.7",
       "group": "Jurassic World Evolution 3: Sanctuary Expansion"
     },
     "3DeathRolls": {
@@ -495,7 +495,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/0ca12f1e3c30fddf2132b037a0960869eca7a64a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/5fd023d019d8109a75aad2b143f15b8b8c84d924.jpg",
       "hidden": false,
-      "percent": "5.6",
+      "percent": "6.2",
       "group": "Jurassic World Evolution 3: Sanctuary Expansion"
     },
     "ElderlyRugops": {
@@ -504,7 +504,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/88f1be7193e72434d0bba359e205b82f9dec7395.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2958130/9c9452136ed6179e4d6fbe4c23a95f707b73a4ed.jpg",
       "hidden": false,
-      "percent": "11.2",
+      "percent": "11.9",
       "group": "Jurassic World Evolution 3: Sanctuary Expansion"
     }
   },

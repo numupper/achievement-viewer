@@ -90,7 +90,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/73120b304431feb51c2e5ba6f9b466d9041d008e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/cdc11c720398507efafdc1b30f476a24e1d817ea.jpg",
       "hidden": true,
-      "percent": "45.1",
+      "percent": "45.0",
       "group": "Base Game"
     },
     "ROCK_OUT_ACHIEVEMENT": {
@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/69d5f21aa029268ab97ba638764141fa1c6e7a2a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/a94bd9afa66fb4f8a42beea4b8503d69ddf6a78c.jpg",
       "hidden": true,
-      "percent": "33.7",
+      "percent": "33.6",
       "group": "Base Game"
     },
     "THE_FISHER_KING_ACHIEVEMENT": {
@@ -144,7 +144,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/a0f5be3a009a7ede5e0a962d63939839ef2897e6.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/a01a45b90fd2498e26b358a0d97d31b8caae34e3.jpg",
       "hidden": true,
-      "percent": "30.0",
+      "percent": "29.9",
       "group": "Base Game"
     },
     "PARANATURAL_POWERHOUSE_ACHIEVEMENT": {
@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/223408d0cb77330cbfbb4b640014daeaff17f2ca.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/db406482323054c8d1347c1c0c09e6af662d7f8a.jpg",
       "hidden": false,
-      "percent": "56.5",
+      "percent": "56.4",
       "group": "Base Game"
     },
     "PSYCHIC_OCCUPATION_ACHIEVEMENT": {
@@ -180,7 +180,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/206b7a924719dd44fda81413e7c0febda30c80f4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/efaea92c873b6489aba7abb63288cc9b91dce738.jpg",
       "hidden": false,
-      "percent": "39.2",
+      "percent": "39.1",
       "group": "Base Game"
     },
     "RISING_THOUGHT_ACHIEVEMENT": {
@@ -234,7 +234,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/9c9321514c98998331fa2f00b27ca15386019ce5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/cb5e06092b77145c44814135545194fea20253eb.jpg",
       "hidden": true,
-      "percent": "21.1",
+      "percent": "21.0",
       "group": "Base Game"
     },
     "URBAN_SPELUNKER_AGAIN_ACHIEVEMENT": {
@@ -288,7 +288,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/8bf6a0700e2c0f2192a2706079796a611b46f7c6.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/0ceba759244384cda56ca519ac4b7c8486d0e200.jpg",
       "hidden": false,
-      "percent": "30.5",
+      "percent": "30.4",
       "group": "Base Game"
     },
     "TRINARY_ACHIEVEMENT": {
@@ -342,7 +342,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/5c9ddc17cb8b4ef8004a6266494bbfd3f22b8737.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/1d21ac52cbcb498014034f65829ff62e277ff62a.jpg",
       "hidden": false,
-      "percent": "29.1",
+      "percent": "29.0",
       "group": "Base Game"
     },
     "EMPOWERED_ACHIEVEMENT": {
@@ -423,7 +423,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/3e2c73d19151d76b3a3bd5a837b00e104a8a9994.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/a7244e6b551aac8e812bd385b5438c97d1a4ac02.jpg",
       "hidden": false,
-      "percent": "39.4",
+      "percent": "39.3",
       "group": "Base Game"
     },
     "PUPPET_MASTER_ACHIEVEMENT": {

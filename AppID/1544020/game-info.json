@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/8bb1f0d0fd76c50344a6cd3eb0fd389f2ac070db.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/57192eb8971b821f62fb5ca2dfd578c8db246dd3.jpg",
       "hidden": true,
-      "percent": "35.8",
+      "percent": "35.9",
       "group": "Base Game"
     },
     "DISARM_ENEMY": {
@@ -162,7 +162,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/7bcc29fb14bc96f897bcd5daeb0230a5fc761b64.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/f5cc5aa14798453759a8b32e0ca35a313b518899.jpg",
       "hidden": true,
-      "percent": "88.0",
+      "percent": "88.1",
       "group": "Base Game"
     },
     "STORY_ESCAPE": {
@@ -189,7 +189,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/b8fe3b1d6ad5722959a31fd54c31a22e603770d3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/d0ca15c8ea16b5069101f74545d70be3d625a5b6.jpg",
       "hidden": true,
-      "percent": "48.3",
+      "percent": "48.4",
       "group": "Base Game"
     },
     "STORY_HANGAR": {
@@ -225,7 +225,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/b7e0c20807c35fb73aaf5c88257d06f6779f903e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/0c6ee6024d9f10ffbbc70fc98ac9ddca9dc9e610.jpg",
       "hidden": true,
-      "percent": "42.3",
+      "percent": "42.4",
       "group": "Base Game"
     },
     "PRINT_WEAPON": {
@@ -342,7 +342,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/8839933ab70178b87d3c5d50bc9f922cc2b13d72.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/bcd28f9211dab751d6fffc54eb3f5102f8fe1bd6.jpg",
       "hidden": false,
-      "percent": "2.1",
+      "percent": "2.0",
       "group": "Base Game"
     },
     "FINISH_RIOT_MODE": {

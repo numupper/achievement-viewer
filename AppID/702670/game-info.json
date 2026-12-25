@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/702670/decfa00bf5f2fdd6351410803731ca19d3032cb9.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/702670/46e89da08176a051f6a3a660a87ddd27a45be84c.jpg",
       "hidden": true,
-      "percent": "73.4",
+      "percent": "73.3",
       "group": "Base Game"
     },
     "CATAPULT_COMPLETE": {
@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/702670/21294c71f0590f98cb259827e450bdfdf09b0f28.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/702670/5919865e1752f7864207d43afba582973544199f.jpg",
       "hidden": true,
-      "percent": "18.9",
+      "percent": "19.0",
       "group": "Base Game"
     },
     "LOSE_BOSS_FIGHT": {

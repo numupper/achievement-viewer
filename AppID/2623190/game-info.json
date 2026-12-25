@@ -18,7 +18,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/fc96d1bd09994b482788f7f47157604a505be926.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/49f027812dba95c1caaab2da192def8308689a01.jpg",
       "hidden": false,
-      "percent": "56.1",
+      "percent": "56.0",
       "group": "Base Game"
     },
     "Main_LocatedTheShrineOfDragon": {
@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/e1b38044e8c0267117b5f8836a887b532d8e1aa0.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/0a4d4a11d1b820bcc4c07fc88b0a636b566a21e6.jpg",
       "hidden": false,
-      "percent": "33.9",
+      "percent": "33.8",
       "group": "Base Game"
     },
     "Arena_Brawler": {
@@ -225,7 +225,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/27fef97ca9090d01d37006a7c2233d96f00363a0.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/9688ed30602b88e3383e59ecd0e4fc6c70f79825.jpg",
       "hidden": false,
-      "percent": "16.4",
+      "percent": "16.3",
       "group": "Base Game"
     },
     "Thief_Prowler": {
@@ -324,7 +324,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/449c78af43ab6c3bc4c9cecd4cbb67f1cafa6ad2.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/306c48b11223ea4e1424e5efadb2d5ed82fe6bff.jpg",
       "hidden": false,
-      "percent": "13.4",
+      "percent": "13.3",
       "group": "Base Game"
     },
     "Mage_Warlock": {
@@ -396,7 +396,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/b980efba473b4ccef95ed95ed8bdcea3c4871574.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/297a95963c157ae935db9318877043b63f42e503.jpg",
       "hidden": false,
-      "percent": "12.2",
+      "percent": "12.1",
       "group": "Base Game"
     },
     "Fighter_Protector": {
@@ -414,7 +414,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/a81f36651ffb518e6d6770dfa3641f7bfde0c598.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/e9ad9e7711a3ccad42dfb050171ad02bf4a73724.jpg",
       "hidden": false,
-      "percent": "9.7",
+      "percent": "9.6",
       "group": "Base Game"
     },
     "Fighter_Warder": {
