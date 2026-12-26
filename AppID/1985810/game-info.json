@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1985810/e2de0712668ec7df47255ba87ad02109c0d27f27.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1985810/c9af62e2b00c68ff9e208236387948b3fac5a2ea.jpg",
       "hidden": false,
-      "percent": "45.6",
+      "percent": "45.7",
       "group": "Base Game"
     },
     "CP_ACHIEVEMENT_CP_RUS_AMERIKA": {
@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1985810/7d150979d393ebda2df9471f9c3eebec5853decd.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1985810/8fb0ad92366001171102d55dd37e86040465796a.jpg",
       "hidden": false,
-      "percent": "42.2",
+      "percent": "42.3",
       "group": "Base Game"
     },
     "CP_ACHIEVEMENT_CP_RUS_KGB": {
@@ -81,7 +81,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1985810/1fd5d34a716247d01e5b9f1e0762913369c6763a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1985810/c44299446b52f83cd9634d36753db4398bbf0f72.jpg",
       "hidden": false,
-      "percent": "36.9",
+      "percent": "37.0",
       "group": "Base Game"
     },
     "CP_ACHIEVEMENT_CP_NAM_PRISONER": {
@@ -108,7 +108,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1985810/4824582fe5990a99c3e9f7dc54a1a3253934d4c8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1985810/034edfbe4433a48dc726b54b4317d3d127a69e3c.jpg",
       "hidden": false,
-      "percent": "18.6",
+      "percent": "18.7",
       "group": "Base Game"
     },
     "CP_ACHIEVEMENT_CP_SIDEMISSION_TAKEDOWN": {
@@ -180,7 +180,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1985810/db809b8ae6ef5c5094256ea9f7716dceccf69b05.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1985810/9d14c6520c8fc35cc254ab0c015dc10b7acc3626.jpg",
       "hidden": false,
-      "percent": "25.5",
+      "percent": "25.6",
       "group": "Base Game"
     },
     "CP_ACHIEVEMENT_RED_DOOR": {
@@ -207,7 +207,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1985810/f7181296a98171e5912249e7d77cb95ad270cc1e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1985810/ca940806ca30750a38d27d9a2bdd93a8cfd1e0f5.jpg",
       "hidden": false,
-      "percent": "35.6",
+      "percent": "35.7",
       "group": "Base Game"
     },
     "CP_ACHIEVEMENT_SCORCHED_EARTH": {
@@ -234,7 +234,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1985810/e4338ea08f8c883e6dcd54e3277ef3511f3162d1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1985810/d2ca12defc3ac8d579a190292feba1f0edc386ba.jpg",
       "hidden": false,
-      "percent": "29.8",
+      "percent": "29.9",
       "group": "Base Game"
     },
     "MP_ACHIEVEMENT_SQUAD_WIPES": {
@@ -270,7 +270,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1985810/f5a5d8301f5c4de3e7f4e536d76a3a5b166cba28.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1985810/7ebad2ac02d47077a5fd4419153fd770038e404e.jpg",
       "hidden": false,
-      "percent": "13.7",
+      "percent": "13.8",
       "group": "Base Game"
     },
     "ZM_SILVER_PAP": {
@@ -297,7 +297,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1985810/2b89bd4ea452e6b03afde1c553653ef8f51f2e1c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1985810/4b9e121763e7eaf80cb152acee6549c868bc74d0.jpg",
       "hidden": true,
-      "percent": "6.4",
+      "percent": "6.5",
       "group": "Base Game"
     },
     "ZM_SILVER_MEGA": {
@@ -369,7 +369,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1985810/601f58aecad655ecb2a2329231e362cd2869f8b3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1985810/938158a43480943f128cf60e8d79b69aee0368ad.jpg",
       "hidden": false,
-      "percent": "7.0",
+      "percent": "7.1",
       "group": "Base Game"
     },
     "DOA_ACHIEVEMENT_FIDOLINA": {

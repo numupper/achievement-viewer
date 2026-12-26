@@ -135,7 +135,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/223470/20345c86eac7e540af22eccbaae9ccb97c6635bc.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/223470/554d213fb3e4dae87bd72b883c5e83f602e57225.jpg",
       "hidden": false,
-      "percent": "20.1",
+      "percent": "20.0",
       "group": "Base Game"
     },
     "CarsDestroyedAchievement": {
@@ -774,7 +774,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/223470/659bdd593f6bac1b0c6c6a48a88bf4b2e4f05534.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/223470/cca782f7953129c2bd7db9a3151aa1b1cdd72cdf.jpg",
       "hidden": false,
-      "percent": "4.8",
+      "percent": "4.7",
       "group": "Base Game"
     },
     "PLSnowmanAchievement": {

@@ -9,7 +9,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/24ffcfd2367b913e0e81a38ca4e9781cf8a5060a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/3761ae3819b6671f765501be2d81bc52ba606f35.jpg",
       "hidden": false,
-      "percent": "39.0",
+      "percent": "39.1",
       "group": "Base Game"
     },
     "TROPHY_NAME_FINISH_EASY": {
@@ -81,7 +81,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/0ecbb5fe5449799630b745155c1486d3eb41c14a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/f06e08b4354936f6a04e7addee1a71ae2f457c19.jpg",
       "hidden": false,
-      "percent": "2.1",
+      "percent": "2.2",
       "group": "Base Game"
     },
     "TROPHY_NAME_TREASURE_RELIC": {
@@ -288,7 +288,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/02b1578612e289ba178ee6af6ca3191eaba69108.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/36ccc2d94d0e13f5b5146d6bbcd1c6a289173138.jpg",
       "hidden": false,
-      "percent": "5.7",
+      "percent": "5.8",
       "group": "Base Game"
     },
     "TROPHY_NAME_COMBAT_NO_KILL_HARD": {
@@ -477,7 +477,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/f3fed3107bea30fd8fb21b4621ebfc1c090cbc28.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/a4d02d01f2f27d842f744401835b4ac25fc51b5b.jpg",
       "hidden": false,
-      "percent": "34.5",
+      "percent": "34.6",
       "group": "Base Game"
     },
     "TROPHY_NAME_TREASURE_HUNTER": {
@@ -513,7 +513,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/6cb316c3b2e65001b6057ba3724f7f72735bfbaa.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/bc8438c94e58395350e9a9d46e3a9f2bb136e4f5.jpg",
       "hidden": true,
-      "percent": "32.6",
+      "percent": "32.7",
       "group": "Base Game"
     },
     "TROPHY_NAME_TREASURE_FINDER": {
@@ -648,7 +648,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/a85c68521de4b2524ec964945ddc72786d5b86c8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/e30cecd18f23474448f778ce2290c3f62301af11.jpg",
       "hidden": false,
-      "percent": "12.1",
+      "percent": "12.2",
       "group": "Base Game"
     },
     "TROPHY_NAME_PICK_LOCK_DANGER": {
@@ -684,7 +684,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/dc9aaeb3ff043870a71a3a5848139780b807e52a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/b29dc1af4a98161d103bdfdef8ee8f612bbd7301.jpg",
       "hidden": true,
-      "percent": "34.7",
+      "percent": "34.8",
       "group": "Base Game"
     },
     "TROPHY_NAME_BUDDY_MELEE": {
@@ -828,7 +828,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/f0b72a8d0039144e090ea3bf8e9ab7e96f2bc5a6.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/81714899fb72fe521eb92afe0a4863457824cde9.jpg",
       "hidden": true,
-      "percent": "20.4",
+      "percent": "20.5",
       "group": "Base Game"
     },
     "TROPHY_NAME_C4_APC_EXPLOSIONS": {

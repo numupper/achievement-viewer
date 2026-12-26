@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/21719f2f5dcbdd115063e31479593f5179415d03.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": true,
-      "percent": "47.4",
+      "percent": "47.5",
       "group": "Base Game"
     },
     "TROPHY_MISSION_POISON_MEMORIES": {
@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/c10c3be3ab8e30138e8fda109621cd3ecd4aa857.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": true,
-      "percent": "43.6",
+      "percent": "43.7",
       "group": "Base Game"
     },
     "TROPHY_MISSION_FIRE_MEMORIES": {
@@ -144,7 +144,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/8ffd1ecb7081d6c85048556eb2bc9165399b4360.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": true,
-      "percent": "31.8",
+      "percent": "31.9",
       "group": "Base Game"
     },
     "TROPHY_MISSION_FRAUGHT_JOURNEY": {
@@ -252,7 +252,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6cac6de1a6ac738ce1cf471b1f5eba4470ca9c36.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": true,
-      "percent": "25.8",
+      "percent": "25.9",
       "group": "Base Game"
     },
     "TROPHY_USE_JOB_CREST": {
@@ -324,7 +324,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/e5acad9a11c25128bf7e31053bf86ba339ad1534.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": false,
-      "percent": "19.6",
+      "percent": "19.7",
       "group": "Base Game"
     },
     "TROPHY_UNLOCKED_DARK_KNIGHT": {
@@ -387,7 +387,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/c2e8bc3053e2da5ddc25db650e6f82929a25d73e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": true,
-      "percent": "29.9",
+      "percent": "30.0",
       "group": "Base Game"
     },
     "TROPHY_UNLOCKED_TYRANT": {
@@ -486,7 +486,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/356940e3fe193424908dd98ee163f3b4b90adfe5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": false,
-      "percent": "36.2",
+      "percent": "36.3",
       "group": "Base Game"
     },
     "TROPHY_DLC1_UNLOCKED_CLASS_TREE": {
@@ -639,7 +639,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/82d0d770812e8e6a5e998eb6aa8bd1ca3cc85883.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": true,
-      "percent": "8.7",
+      "percent": "8.8",
       "group": "Base Game"
     },
     "TROPHY_DLC3_ACQUIRED_GUN": {

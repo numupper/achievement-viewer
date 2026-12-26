@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1049410/80cc7d1951f5ea1742388cc31706b04b12750fc9.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1049410/90ece9272b1a7d4ef99a2222252c80c0e76cc15f.jpg",
       "hidden": true,
-      "percent": "29.0",
+      "percent": "29.1",
       "group": "Base Game"
     },
     "TrashCanReject": {
@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1049410/a04e316c84f044d61614871aee7a59e16d0ab6a4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1049410/9651638aa9914f9f806594338fc1e42641845a55.jpg",
       "hidden": false,
-      "percent": "58.7",
+      "percent": "58.8",
       "group": "Base Game"
     },
     "WinChessGame": {

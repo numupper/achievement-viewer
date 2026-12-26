@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1715130/7f68fbd11b604db60761e474468b5c069b903104.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1715130/eefc6f4c620ee889095de003b2dee6a78be955f4.jpg",
       "hidden": false,
-      "percent": "40.7",
+      "percent": "40.8",
       "group": "Base Game"
     },
     "AchEvt_EmptyPlatform": {
@@ -180,7 +180,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1715130/48ec287bf3890add300028dd288c889d67d0c7b5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1715130/f60496643c5d37d49e973011f336977ffd294891.jpg",
       "hidden": false,
-      "percent": "7.8",
+      "percent": "7.9",
       "group": "Base Game"
     },
     "AchEvt_CrysisControlled": {
