@@ -54,7 +54,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/8870/a468c6467ace14cc972c9aab583995210f19ec60.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/8870/ac11aafc1c7bc44ee85b57b28f839cc4d2e01a89.jpg",
       "hidden": true,
-      "percent": "55.8",
+      "percent": "55.9",
       "group": "Base Game"
     },
     "Achievement_7": {
@@ -90,7 +90,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/8870/174e97d44d8f8fcd299897d5da1fc2e7107b78c2.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/8870/4ae0bf11842a42b1399028425ef4391780e11812.jpg",
       "hidden": true,
-      "percent": "47.0",
+      "percent": "47.1",
       "group": "Base Game"
     },
     "Achievement_11": {
@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/8870/001fcf0fa357ac158758c509a58403901e00c56e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/8870/b6785381914a6b0660a216909930f6f59a2243b9.jpg",
       "hidden": true,
-      "percent": "37.6",
+      "percent": "37.7",
       "group": "Base Game"
     },
     "Achievement_12": {
@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/8870/0e1ec150fc7142e3bce2a4492f74df4ee3cf2f1d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/8870/80b15773b614ec189246509769ad54a113450157.jpg",
       "hidden": true,
-      "percent": "47.1",
+      "percent": "47.2",
       "group": "Base Game"
     },
     "Achievement_15": {
@@ -729,7 +729,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/8870/72a2b9006b702ae211f518dd279c9a86c0272895.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/8870/59812665e636a7396199602e480d31696f7a1c61.jpg",
       "hidden": true,
-      "percent": "0.1",
+      "percent": "0.0",
       "group": "Legacy Edition"
     },
     "ACHIEVEMENT_1162": {
