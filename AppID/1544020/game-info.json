@@ -18,7 +18,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/5bc8195dfee29b0ea917d7cd99a19878531f6554.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/15a480b0150c9ca0ce632285340e56cb22ae2544.jpg",
       "hidden": true,
-      "percent": "35.0",
+      "percent": "34.9",
       "group": "Base Game"
     },
     "FINISH_GAME_HARD": {
@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/d14a6478616b41d7f587df7393cd2752771aa036.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/3b15f6b9dd423ea685eff93e8c9ed20e3811e15e.jpg",
       "hidden": true,
-      "percent": "44.6",
+      "percent": "44.5",
       "group": "Base Game"
     },
     "GRP_MELEE_KILL": {
@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/05aa23da5ded03bb9ca00b95aea6f486c200554e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/e017df6bcdf5015461474436170014e8e7ce3145.jpg",
       "hidden": true,
-      "percent": "86.7",
+      "percent": "86.6",
       "group": "Base Game"
     },
     "KILLMANYWITHHAZARD": {
@@ -135,7 +135,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/17f58c2fabb1b326db53f119b206cd227ed1837b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/e6ea9712984eb43250062124809af6f81139d79c.jpg",
       "hidden": true,
-      "percent": "59.4",
+      "percent": "59.3",
       "group": "Base Game"
     },
     "KILL_WITH_GRP_HAZARD": {
@@ -216,7 +216,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/36f7b902a74b4d9b14b57c0f5c200f0cd1c65353.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/cc86c5464c5151c4c9a1fa2a09f45c2d353a57f5.jpg",
       "hidden": true,
-      "percent": "42.5",
+      "percent": "42.4",
       "group": "Base Game"
     },
     "STORY_TOWER": {
@@ -225,7 +225,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/b7e0c20807c35fb73aaf5c88257d06f6779f903e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/0c6ee6024d9f10ffbbc70fc98ac9ddca9dc9e610.jpg",
       "hidden": true,
-      "percent": "42.3",
+      "percent": "42.2",
       "group": "Base Game"
     },
     "PRINT_WEAPON": {

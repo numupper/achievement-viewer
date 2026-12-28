@@ -27,7 +27,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/529b8941a5fbd020493dc07045dc894011adc3fb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/6df1aaff3537ee392ba24d023c30eac9a0267cca.jpg",
       "hidden": false,
-      "percent": "29.9",
+      "percent": "29.8",
       "group": "Base Game"
     },
     "TROPHY_NAME_FINISH_HARD": {
@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/63934ddbb8e5b73b197961a43a12b39c76bd7f26.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/89aac935e8ee251b7b1f17926808ed395a13cdbe.jpg",
       "hidden": false,
-      "percent": "64.9",
+      "percent": "64.8",
       "group": "Base Game"
     },
     "TROPHY_NAME_JOURNAL_ENTRY_ALL": {
@@ -153,7 +153,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/7b68028c32b45044fda8c20c6324157f3d6b033a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/f543b2ffbfab1a851ce2b9d26bdbf635a30a00e7.jpg",
       "hidden": false,
-      "percent": "2.3",
+      "percent": "2.2",
       "group": "Base Game"
     },
     "TROPHY_NAME_STEALTH_KILL_LOW": {
@@ -315,7 +315,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/027970104da80d2285587e8736c95d24f4d20976.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/ed03ddb76fef72c0bf35bd8854952a8d79bd2051.jpg",
       "hidden": false,
-      "percent": "8.8",
+      "percent": "8.7",
       "group": "Base Game"
     },
     "TROPHY_NAME_LUDONARRATIVE": {
@@ -585,7 +585,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/34f08b4e3f906b4edd55fba2d5eda6abfdea1f45.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/fd56bdf6c945532d0acb9b9af5cf9868b10c0603.jpg",
       "hidden": true,
-      "percent": "27.4",
+      "percent": "27.3",
       "group": "Base Game"
     },
     "TROPHY_NAME_HEAD_CHAIN": {
@@ -891,7 +891,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/d34654f519054292b0d3332277135fd8a40da85c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1659420/a278e25f9222f77934806cfc9a13a82928cec75d.jpg",
       "hidden": false,
-      "percent": "9.2",
+      "percent": "9.1",
       "group": "Base Game"
     },
     "TROPHY_NAME_PLATINUM_SP": {
