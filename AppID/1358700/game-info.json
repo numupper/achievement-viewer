@@ -81,7 +81,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/b60b3ebff6c71faca71e19e54c5bc314fed21d1f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": true,
-      "percent": "42.1",
+      "percent": "42.0",
       "group": "Base Game"
     },
     "TROPHY_MISSION_PAST_PHANTOM": {
@@ -162,7 +162,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/90f665f533c4b0b423ae29c9d29a0c8d5ad8172c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": true,
-      "percent": "22.0",
+      "percent": "21.9",
       "group": "Base Game"
     },
     "TROPHY_CLEAR_LEVEL200_ON_CHAOS": {
@@ -396,7 +396,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/988f9f98a6e6eb8b7fd37c4080b5cb1e8fc1b82f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": true,
-      "percent": "29.8",
+      "percent": "29.7",
       "group": "Base Game"
     },
     "TROPHY_UNLOCKED_SAGE": {
@@ -423,7 +423,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/d2e2a8236e3414d86ad7f8e26f6d78c94a94d426.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": false,
-      "percent": "18.7",
+      "percent": "18.6",
       "group": "Base Game"
     },
     "TROPHY_DLC1_MISSION_CORNELIAS_HOPE": {
@@ -567,7 +567,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/13ecd7fb29275774571a54f272dfaa1d2e740235.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": false,
-      "percent": "8.4",
+      "percent": "8.3",
       "group": "Base Game"
     },
     "TROPHY_DLC2_UGIL_GIVE_ME_ACCESSORY": {
@@ -603,7 +603,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6676e3f1b8110738bb1036c9807e165b33ffb37b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": false,
-      "percent": "4.9",
+      "percent": "4.8",
       "group": "Base Game"
     },
     "TROPHY_DLC2_ENCOUNTERED_RAID_CHAOS_EVENT": {
