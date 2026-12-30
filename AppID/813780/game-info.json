@@ -2250,7 +2250,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/3c19626a4570f70351ad441a03d243f93c500284.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/fb5c78c835d34349e92c781b1fd072ca8da9b991.jpg",
       "hidden": false,
-      "percent": "27.2",
+      "percent": "27.1",
       "group": "The Mountain Royals"
     },
     "ACHIEVEMENT_GAME_OVER_YURY": {
@@ -2511,7 +2511,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/bc5824e3917bf1b1e85ea28a111c8ea4e45e2c1f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/8bedda0dcd27553310ae03dcc9ea7c48f14683da.jpg",
       "hidden": false,
-      "percent": "17.7",
+      "percent": "17.6",
       "group": "Chronicles: Battle for Greece"
     },
     "ACHIEVEMENT_FIRST_CITIZEN": {
@@ -2520,7 +2520,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/4d6c2e4b118524e65de0bd327a12942bd442c2c3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/0cc483a816909051a876d8540b62f109557b72f0.jpg",
       "hidden": false,
-      "percent": "5.5",
+      "percent": "5.4",
       "group": "Chronicles: Battle for Greece"
     },
     "ACHIEVEMENT_ALL_ACCOUNTED_FOR": {
@@ -2952,7 +2952,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/15d7420bddae9f18bdbd5f0babf20b1dfea4a9fe.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/fa7c91f43324feb18a946811e731f85b46b6c4c8.jpg",
       "hidden": false,
-      "percent": "9.5",
+      "percent": "9.6",
       "group": "The Three Kingdoms"
     },
     "ACHIEVEMENT_STEPPE_PEOPLE": {
@@ -3015,7 +3015,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/21d0cd9b2153f396cbdb165101d798c293fc4a73.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/8a68df9aeae771290c838dcbd7b8f15241df9001.jpg",
       "hidden": false,
-      "percent": "6.9",
+      "percent": "6.8",
       "group": "Chronicles: Alexander the Great"
     },
     "ACHIEVEMENT_AN_ARMY_MARCHES_ON_ITS_STOMACH": {
@@ -3168,7 +3168,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/2811230edcb914a1853edcf570c233ef8e398517.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/0075b258168ceea69c4ad51b70e174ae6a33746e.jpg",
       "hidden": false,
-      "percent": "18.6",
+      "percent": "18.5",
       "group": "The Last Chieftains"
     },
     "ACHIEVEMENT_TUPI_OR_NOT_TUPI": {
@@ -3222,7 +3222,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/6e3fae75508e62a69eb7be7706b4d4ab2d0ad3c0.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/62c7d441430331812b8e0ce13ec7bfadcfe6cad2.jpg",
       "hidden": false,
-      "percent": "33.8",
+      "percent": "33.7",
       "group": "The Viking Sagas"
     },
     "ACHIEVEMENT_THE_STUFF_OF_LEGEND": {
@@ -3330,7 +3330,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/0a1529540928156d619cb399ee1048afdf6b160b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/813780/15e4bf278a08c7df7ece0fb57597a0e97afc68eb.jpg",
       "hidden": false,
-      "percent": "35.6",
+      "percent": "35.5",
       "group": "The Viking Sagas"
     }
   },

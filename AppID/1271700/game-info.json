@@ -54,7 +54,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1271700/e7255cf2d09e84a31f1a923ba0590f7720dd5fb4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1271700/8548cd4525620779a47466495da6849b213a13bf.jpg",
       "hidden": false,
-      "percent": "32.1",
+      "percent": "32.0",
       "group": "Base Game"
     },
     "ML_ACHIEVEMENT_07": {
@@ -477,7 +477,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1271700/383099e845b5a1cd47b14126aa373e31ff3437ff.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1271700/e9ab7256d825bff17ed2a15d60fc679c80b23020.jpg",
       "hidden": false,
-      "percent": "4.2",
+      "percent": "4.3",
       "group": "Base Game"
     }
   },

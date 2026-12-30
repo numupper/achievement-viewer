@@ -81,7 +81,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/703080/33538e72d69c9273d30c7bdbd11e21deea510e98.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/703080/5996b1270acf66a344899611bffa261f3cd32794.jpg",
       "hidden": false,
-      "percent": "1.0",
+      "percent": "1.1",
       "group": "Base Game"
     },
     "Game_TrackLength": {
@@ -144,7 +144,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/703080/e9d05203eb0f4611aaa9640a89c71438083d2ed5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/703080/7de4921d37ab1016b826b98fce8c2ce54428e5d0.jpg",
       "hidden": false,
-      "percent": "82.6",
+      "percent": "82.7",
       "group": "Base Game"
     },
     "Game_StaffMaxLevel": {
