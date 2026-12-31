@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/46abab8d779ebaaaa1d5dd5f1df5cc2830890c44.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/57870b8d927dddddd74553845c2f74e27b057eb7.jpg",
       "hidden": false,
-      "percent": "23.3",
+      "percent": "23.4",
       "group": "Base Game"
     },
     "Brother_Slayer": {
@@ -90,7 +90,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/da18a4c882ff9d5052eefe8d5e2e5d362397d5e7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/94d93d1e4c8db93805a155251c28d6e8db2cec6f.jpg",
       "hidden": false,
-      "percent": "13.4",
+      "percent": "13.5",
       "group": "Base Game"
     },
     "Brother_Silencer": {
@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/cc66953eb46a26b4a3725f03a7bd0d65dabcb0e3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/ef2bd94f494fc411932873d80c5b6a8c20a5395f.jpg",
       "hidden": false,
-      "percent": "12.9",
+      "percent": "13.0",
       "group": "Base Game"
     },
     "Brother_Speaker": {
@@ -135,7 +135,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/b05efe82edf2f774734d5d13eead155e2e9ec7b9.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/e97b8bd419a9f8fe8ea55cc7774d97469f650efc.jpg",
       "hidden": false,
-      "percent": "29.6",
+      "percent": "29.7",
       "group": "Base Game"
     },
     "Arena_Bloodletter": {
@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/e68b668cb887392e916fdffc724d85f747f5c1c5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/b74d45bdb69f8deb860e902bace64a90f5ca0c0e.jpg",
       "hidden": false,
-      "percent": "23.7",
+      "percent": "23.8",
       "group": "Base Game"
     },
     "Arena_Hero": {
@@ -180,7 +180,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/644dd64ad8449a72a481a0318cb9bc2df0a17319.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/4220a4ad6d410e43ac38ad79b0eafcc82beb2187.jpg",
       "hidden": false,
-      "percent": "22.2",
+      "percent": "22.3",
       "group": "Base Game"
     },
     "Arena_Champion": {
@@ -198,7 +198,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/b7d4ca5149e904224c131c334c523f42de6ddd4d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/4d3a524c78434f736b4753b6ea152f3e8b34af19.jpg",
       "hidden": false,
-      "percent": "20.9",
+      "percent": "21.0",
       "group": "Base Game"
     },
     "Thief_Pickpocket": {
@@ -243,7 +243,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/1d36ab44f20d13ec235bcc927b5e721acaf7e134.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/7a1cdcda90427701fe9c4088ff82107fec1e7be1.jpg",
       "hidden": false,
-      "percent": "13.1",
+      "percent": "13.2",
       "group": "Base Game"
     },
     "Thief_Shadowfoot": {
@@ -315,7 +315,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/6243d180e1da928b5064b9d9d2afa26cb314c5ad.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/f476e63ed7636f4cf0c85da17aa4952d4315b9e3.jpg",
       "hidden": false,
-      "percent": "14.0",
+      "percent": "14.1",
       "group": "Base Game"
     },
     "Mage_Magician": {
@@ -378,7 +378,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/a733b04eacea1d2d087d19a045188eb9d9c5ca9d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/626bb4d5148b08cf9f29367f9e998ba01c6fb425.jpg",
       "hidden": false,
-      "percent": "21.5",
+      "percent": "21.6",
       "group": "Base Game"
     },
     "Fighter_Journeyman": {
@@ -423,7 +423,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/11b2e123c1c9dd86ab17fdf34704a4b8b0e342be.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2623190/cc83c6e5f6891600933b74f8e576c9436958310b.jpg",
       "hidden": false,
-      "percent": "9.2",
+      "percent": "9.3",
       "group": "Base Game"
     },
     "Fighter_Guardian": {

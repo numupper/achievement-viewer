@@ -27,7 +27,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1778820/6de909809ba9c53b1885b721de068eb591b1de22.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1778820/b69a5fb3ddfb3a6416f26370322edf60b8b13ebd.jpg",
       "hidden": false,
-      "percent": "15.8",
+      "percent": "15.7",
       "group": "Base Game"
     },
     "OnlineBattle10wins": {
@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1778820/4f1a10a50999290e271075065a7bbf5a3497b011.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1778820/73b07759a629e7d3ac756d657a5de13d7367cb5c.jpg",
       "hidden": false,
-      "percent": "79.2",
+      "percent": "79.1",
       "group": "Base Game"
     },
     "BattleGreat": {
@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1778820/f9d0fdeef40bc4aea05e044e14272ca9f3098b3f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1778820/7ec7c67a0933fe19f96866d7f8a2562c34768261.jpg",
       "hidden": false,
-      "percent": "86.5",
+      "percent": "86.4",
       "group": "Base Game"
     },
     "BattleRageArts": {
@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1778820/7462bb089913773f59f3f38eba4a725475132506.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1778820/9242252153a6ac942eb36ccb1b098e6392e98a46.jpg",
       "hidden": false,
-      "percent": "61.3",
+      "percent": "61.2",
       "group": "Base Game"
     },
     "FloorBlast": {
@@ -261,7 +261,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1778820/5088eb682247d44fe69785ecab93daf1d0849988.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1778820/92d7717dbb5f63c9a3058f25b36500f188f9ca7e.jpg",
       "hidden": true,
-      "percent": "28.0",
+      "percent": "27.9",
       "group": "Base Game"
     },
     "StoryModeClearKazuya": {
@@ -405,7 +405,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1778820/aeb98bf5e3499eeb0ebdaffacbcd2e28af6e84f2.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1778820/5e8a8b827216f64b45a51102f1c1c12956a5ec75.jpg",
       "hidden": false,
-      "percent": "69.4",
+      "percent": "69.3",
       "group": "Base Game"
     },
     "FightMoney": {
