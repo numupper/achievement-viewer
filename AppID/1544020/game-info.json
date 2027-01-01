@@ -9,7 +9,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/373dd32c32f78705dd916d2aba4521cb37a770df.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/44956d7cf4fc73c172bc6c677adb5e105b008610.jpg",
       "hidden": true,
-      "percent": "39.4",
+      "percent": "39.5",
       "group": "Base Game"
     },
     "BUY_ALL_WEAPONS": {
@@ -189,7 +189,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/b8fe3b1d6ad5722959a31fd54c31a22e603770d3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/d0ca15c8ea16b5069101f74545d70be3d625a5b6.jpg",
       "hidden": true,
-      "percent": "48.2",
+      "percent": "48.3",
       "group": "Base Game"
     },
     "STORY_HANGAR": {
@@ -234,7 +234,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/1dc31a366b396f3f674ae9262e87c5ce5417c120.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/1d8d8af4f8fde9a41a966e93c7aa507f8e90ee2a.jpg",
       "hidden": false,
-      "percent": "75.5",
+      "percent": "75.6",
       "group": "Base Game"
     },
     "FINISH_NEW_GAME_PLUS": {

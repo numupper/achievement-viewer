@@ -18,7 +18,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244460/104850a0fecb34b45de9be8057f5b785fc47c04a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244460/12a9af2f7935b4b39008a40ab7f62af23711e95e.jpg",
       "hidden": false,
-      "percent": "50.2",
+      "percent": "50.1",
       "group": "Base Game"
     },
     "ThirdStoryLocationCompleted": {
@@ -27,7 +27,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244460/92e88ef5424f1eded46ce9226a3d6365aa856d87.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244460/f3bae6d8fb96df999a7d10e70c0144397921a640.jpg",
       "hidden": false,
-      "percent": "40.1",
+      "percent": "40.0",
       "group": "Base Game"
     },
     "FourthStoryLocationCompleted": {
@@ -387,7 +387,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244460/16f35647518535ed910dfbf5a077ca97fee82830.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1244460/386e2d67bdcc05e3003c3db26dc22f7af3b0b3a4.jpg",
       "hidden": true,
-      "percent": "5.4",
+      "percent": "5.5",
       "group": "Base Game"
     },
     "LongShot": {

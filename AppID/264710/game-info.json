@@ -54,7 +54,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/264710/66edf908be6a6173f888b5310cf2428a0b40a4e8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/264710/680214ffd7727865ea404b897aecbc0f667a9377.jpg",
       "hidden": true,
-      "percent": "18.5",
+      "percent": "18.4",
       "group": "Base Game"
     },
     "CureInfection": {
@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/264710/5d53afaee44fab645a077d1fcb9ad4bfde5b1e55.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/264710/680214ffd7727865ea404b897aecbc0f667a9377.jpg",
       "hidden": true,
-      "percent": "17.4",
+      "percent": "17.3",
       "group": "Base Game"
     },
     "DeployTimeCapsule": {
@@ -81,7 +81,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/264710/3c47b1e46f21afed1a296d4fe383722a7d312223.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/264710/680214ffd7727865ea404b897aecbc0f667a9377.jpg",
       "hidden": true,
-      "percent": "41.9",
+      "percent": "41.8",
       "group": "Base Game"
     },
     "FindDegasiJellyshroomCavesBase": {
@@ -108,7 +108,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/264710/21fa099607c13201052f4ff3069586b03acc060f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/264710/680214ffd7727865ea404b897aecbc0f667a9377.jpg",
       "hidden": true,
-      "percent": "53.0",
+      "percent": "52.9",
       "group": "Base Game"
     },
     "BuildSeamoth": {
@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/264710/86ebd72e1995e5e028d3349210a0a7edd35eb74a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/264710/680214ffd7727865ea404b897aecbc0f667a9377.jpg",
       "hidden": true,
-      "percent": "52.3",
+      "percent": "52.2",
       "group": "Base Game"
     },
     "BuildCyclops": {
@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/264710/05ff8c856aff58c01afdc178391cf91d23590c46.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/264710/680214ffd7727865ea404b897aecbc0f667a9377.jpg",
       "hidden": true,
-      "percent": "33.6",
+      "percent": "33.5",
       "group": "Base Game"
     },
     "BuildExosuit": {
@@ -153,7 +153,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/264710/7e5b3420b69b9077e7d068dc6f9c646725577599.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/264710/680214ffd7727865ea404b897aecbc0f667a9377.jpg",
       "hidden": true,
-      "percent": "12.0",
+      "percent": "11.9",
       "group": "Base Game"
     }
   },

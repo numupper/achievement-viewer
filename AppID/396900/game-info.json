@@ -1,7 +1,7 @@
 {
   "appid": "396900",
   "name": "GRIP: Combat Racing",
-  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/396900/5199ed76062146738bd1742f4660171cb33d6263/header_alt_assets_4.jpg?t=1797508971",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/396900/header.jpg?t=1797508971",
   "achievements": {
     "ACH_FINISHEDPRIMER": {
       "name": "Got a GRIP",
@@ -9,7 +9,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/396900/2a1bb1ab752f127c9ce01b96a3cddd153f2d95ea.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/396900/3c3bba4d9ab4d3a08c54aeac7d407e712014f32c.jpg",
       "hidden": false,
-      "percent": "52.6",
+      "percent": "52.5",
       "group": "Base Game"
     },
     "ACH_FINISHEDRACE": {
