@@ -27,7 +27,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/04dabb25f0f08043ee19b5f19eea1d59f60816dc.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/4530c1dc49596e39847e342d7dc3d6f845ca0f21.jpg",
       "hidden": false,
-      "percent": "35.0",
+      "percent": "34.9",
       "group": "Base Game"
     },
     "TombRaider": {
@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/a7b702062558d94faae6b4c2bbabbc794b796de3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/6ddbb1c0ba08cafc53064091ad978b7b3e83c6cc.jpg",
       "hidden": false,
-      "percent": "21.4",
+      "percent": "21.3",
       "group": "Base Game"
     },
     "MakeshiftArsenal": {
@@ -144,7 +144,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/3fc65e8bedc115d30481be6a778bff2b45dc19bc.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/18a12e556069bd4b0fc887b34d2d118cc0f9777d.jpg",
       "hidden": false,
-      "percent": "8.2",
+      "percent": "8.1",
       "group": "Base Game"
     },
     "AskingPrice": {
@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/62bd2a8a75a321c3c76c41a20363efb801ef5811.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/c4b0e1e4272bdbac555cd06f09086216bd9fc911.jpg",
       "hidden": false,
-      "percent": "67.5",
+      "percent": "67.4",
       "group": "Base Game"
     },
     "Teamkill": {
@@ -180,7 +180,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/3df7021481d34fc7e8220f93ebe9897595feca6a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/4c468db81fc0982e6e6f1147a876a38b7c50b6c1.jpg",
       "hidden": false,
-      "percent": "26.7",
+      "percent": "26.6",
       "group": "Base Game"
     },
     "PlayingWithFire": {
@@ -189,7 +189,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/f8e0795f2e42f2f3877cc29d334cd07bfadf8c9b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/0f33bfbc9c5cdd6dfc0de115609457daea22607e.jpg",
       "hidden": false,
-      "percent": "42.3",
+      "percent": "42.2",
       "group": "Base Game"
     },
     "Gunslinger": {
@@ -225,7 +225,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/dda603c74f2018edaebacc8047c7fe5270cc77a5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/1c904e59bca2f1b897b44cb7e4ef34bae334bfe0.jpg",
       "hidden": false,
-      "percent": "14.1",
+      "percent": "14.0",
       "group": "Base Game"
     },
     "InTheMoment": {
@@ -279,7 +279,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/39d140efd6d1017317aad9819c5388f5a6e2f6d0.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/d4de8dcc691fd4ca7ed81d3e53a25427b6c4aa4f.jpg",
       "hidden": false,
-      "percent": "27.6",
+      "percent": "27.5",
       "group": "Base Game"
     },
     "BugCollection": {
@@ -306,7 +306,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/b31ec784e34460673d0057543bdf0323dcf65fa1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/760cdf540c57ce0d473c64d2c4d1ab5025e4141a.jpg",
       "hidden": false,
-      "percent": "51.0",
+      "percent": "50.9",
       "group": "Base Game"
     },
     "Marksman": {
@@ -342,7 +342,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/14ac87ae1e17a8d2697fffb6d329263a0e92f5db.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/27c22f6453f2305816502871416e651db8f3a2f2.jpg",
       "hidden": true,
-      "percent": "33.3",
+      "percent": "33.2",
       "group": "Base Game"
     },
     "HeartsAndMinds": {
@@ -351,7 +351,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/8cf2cb17379dd775a87d96d511c02f394838c434.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/bd8376716078f63ef42a89673a42fb4f6e824257.jpg",
       "hidden": true,
-      "percent": "32.6",
+      "percent": "32.5",
       "group": "Base Game"
     },
     "OnTheGo": {
@@ -432,7 +432,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/db5c9a2fe01d0e4682ad3aa064723db02f64185a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/78b5f0dd1467200ddc2c89a5ce4457d88c43568c.jpg",
       "hidden": true,
-      "percent": "63.5",
+      "percent": "63.4",
       "group": "Base Game"
     },
     "TheHiddenCity": {
@@ -477,7 +477,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/004d8260d4cb6c8565e7852f08c4de6eadfb915d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/f202ef49d9a1aea5550ca76f3934ac93eea51420.jpg",
       "hidden": true,
-      "percent": "44.2",
+      "percent": "44.1",
       "group": "Base Game"
     },
     "BackToPaititi": {
@@ -495,7 +495,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/9baa83cc0041ff88044ba22ac9acb8af98d4bd4e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/e1817d7d4375c92925659e5a886a20ef5bad2423.jpg",
       "hidden": true,
-      "percent": "41.4",
+      "percent": "41.3",
       "group": "Base Game"
     },
     "TheLesserEvil": {
@@ -666,7 +666,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/8956ea5390701b31c026f9ae2561854e1c9470ad.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/750920/3fde7834fceb9e342279fe3005e1310591b557a9.jpg",
       "hidden": true,
-      "percent": "16.6",
+      "percent": "16.5",
       "group": "Base Game"
     },
     "MonkeyDo": {

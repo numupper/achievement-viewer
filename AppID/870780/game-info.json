@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/fa05385239a161c271514aebcdc9dab5b467e369.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/c7f3fcd969edb28fa69749d1ba3a7f344785372e.jpg",
       "hidden": true,
-      "percent": "41.3",
+      "percent": "41.2",
       "group": "Base Game"
     },
     "BROTHERS_KEEPER_ACHIEVEMENT": {
@@ -108,7 +108,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/2b8ea5bf79210b242c5bd0dc4a07cda5ff342599.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/8ff309dacbf7672372c5e0b35fc01e9518845b3d.jpg",
       "hidden": true,
-      "percent": "38.1",
+      "percent": "38.0",
       "group": "Base Game"
     },
     "ORDINARY_WORLD_ACHIEVEMENT": {
@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/239b456c801228c51ff1e7a30fcc948571c125cc.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/ba0e3ae63b2e0d8f7e28a204220481eed24349fe.jpg",
       "hidden": true,
-      "percent": "31.2",
+      "percent": "31.1",
       "group": "Base Game"
     },
     "LARGE_HEDRON_COLLIDER_ACHIEVEMENT": {
@@ -189,7 +189,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/c6d5576f0d116ef2872cc70837b9285f9097acce.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/870780/925dee7d8c6a7132b54764c526a90c444192a7e0.jpg",
       "hidden": false,
-      "percent": "38.3",
+      "percent": "38.2",
       "group": "Base Game"
     },
     "URBAN_SPELUNKER_ACHIEVEMENT": {
